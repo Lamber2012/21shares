@@ -12,7 +12,6 @@ AI use (original submission): Tests were primarily developed through prompting; 
 
 The supplementary study adds order-capacity forecasts, waiting risk, flow controls and literature-motivated daily momentum. The frozen new-sample evaluation runs through 2 December 2026.
 
-- [Trading-desk brief (PDF)](output/pdf/BTC_Trading_Desk_Brief_EN.pdf)
 - [Historical results](results/desk_v2/VALIDATION_NOTE.md) and [frozen holdout results](results/holdout/VALIDATION_NOTE.md)
 - [Research design and literature](docs/RESEARCH_DESIGN_V2.md)
 
