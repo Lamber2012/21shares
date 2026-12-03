@@ -1,0 +1,104 @@
+{
+  "recorded_at": "2026-12-03T08:27:31.651690Z",
+  "design_version": "1.0",
+  "git_commit": "f9a9a61f7b0ff9efc7cb37e468e3360fcff72336",
+  "working_tree_dirty": true,
+  "code_sha256": {
+    "desk.py": "081fd7309a9938dbf5de35edb09b6ad5f028c4725aec253dea9c31e70bd02607",
+    "desk_data.py": "95c1910b67703626fe825011568bb22839ebc6e6059175da0db6cd16f7682275",
+    "desk_flow.py": "9a529e890aee4b292b30f8ea9cc399613c4be04000bc3d8779ac1210db886a42",
+    "desk_charts.py": "09b07f2fe770c52e15256401a4de9babef7d1c9f2ed9ec94ab81b564812d7efd",
+    "analysis.py": "b856a726f96d3d4ffb642ad12eeedd6c1817d2c1c22b2d450fdc6e0205732ea5",
+    "quality.py": "dc368557ed50da4f1723b0f637dff262a3e8a856d490e0bae6bdcafaa9a21657",
+    "download.py": "3539c703912dc66a48c96eb4a49881126fbd5e267f2d3aecc3f35b7694920cc1",
+    "run.py": "c29d93afa7d2fb93e39b218393d732018d3de67a9199bd428505dd722100d06d"
+  },
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "pyarrow": "14.0.2",
+    "matplotlib": "3.9.2",
+    "requests": "2.32.3"
+  },
+  "settings": {
+    "design_version": "1.0",
+    "historical_end_exclusive": "2026-11-06T00:00:00Z",
+    "decision_step_minutes": 5,
+    "horizons_minutes": [
+      5,
+      15,
+      30,
+      60
+    ],
+    "primary_horizon_minutes": 15,
+    "order_notionals_usdt": [
+      100000,
+      500000,
+      1000000,
+      5000000,
+      10000000
+    ],
+    "participation_rates": [
+      0.01,
+      0.03,
+      0.05,
+      0.1
+    ],
+    "primary_order_notional_usdt": 1000000,
+    "primary_participation_rate": 0.05,
+    "fit_days": 180,
+    "calibration_days": 28,
+    "min_fit_rows": 200,
+    "min_calibration_rows": 100,
+    "seasonal_shrinkage": 30,
+    "capacity_models": [
+      "unconditional",
+      "seasonal",
+      "seasonal_recent",
+      "seasonal_activity"
+    ],
+    "risk_models": [
+      "unconditional",
+      "seasonal",
+      "recent",
+      "ewma",
+      "har",
+      "har_activity"
+    ],
+    "capacity_state_model": "seasonal_recent",
+    "risk_state_model": "har_activity",
+    "state_threshold_quantiles": [
+      0.4,
+      0.5,
+      0.6
+    ],
+    "flow_horizons_seconds": [
+      5,
+      15,
+      30,
+      60,
+      300
+    ],
+    "delays_seconds": [
+      1,
+      5,
+      15,
+      30,
+      60
+    ],
+    "round_trip_costs_bps": [
+      0,
+      1,
+      2,
+      5,
+      10
+    ],
+    "economic_horizon_seconds": 60,
+    "bootstrap_draws": 1999,
+    "block_days": [
+      7,
+      28
+    ],
+    "seed": 42
+  }
+}

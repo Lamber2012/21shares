@@ -1,0 +1,1876 @@
+stage,factor,horizon_seconds,state,historical_bucket,pairs,mean_return_bps,median_return_bps
+All,persistent_flow,5,All,1,67850,0.03189550198144707,0.0
+All,persistent_flow,5,All,2,66967,0.024264677260315667,0.0
+All,persistent_flow,5,All,3,67520,0.013925687634665665,0.0
+All,persistent_flow,5,All,4,69208,-0.02021757755667302,0.0
+All,persistent_flow,5,All,5,72039,-0.011924455793421036,0.0
+2023,persistent_flow,5,All,1,7335,-0.020738691097250794,0.0
+2023,persistent_flow,5,All,2,8648,-0.009979052545876877,0.0
+2023,persistent_flow,5,All,3,9187,0.011963953911379418,0.0
+2023,persistent_flow,5,All,4,9498,0.0369587220545918,0.0
+2023,persistent_flow,5,All,5,9396,0.07729841532691867,0.0
+2024,persistent_flow,5,All,1,21486,0.02772506727083651,0.0
+2024,persistent_flow,5,All,2,21044,0.006883973129578574,0.0
+2024,persistent_flow,5,All,3,20720,0.027028355673222853,0.0
+2024,persistent_flow,5,All,4,20970,-0.046676144340082895,0.0
+2024,persistent_flow,5,All,5,21188,0.003239525622569879,0.0
+2025,persistent_flow,5,All,1,22058,0.03931335484106814,0.0
+2025,persistent_flow,5,All,2,20459,0.044221551548877074,0.0
+2025,persistent_flow,5,All,3,20302,-0.011221097702421329,0.0
+2025,persistent_flow,5,All,4,20777,0.02076622055311126,0.0
+2025,persistent_flow,5,All,5,21524,-0.02388995434879178,0.0
+2026,persistent_flow,5,All,1,16971,0.05028303177031671,0.0
+2026,persistent_flow,5,All,2,16816,0.03934564907415409,0.0
+2026,persistent_flow,5,All,3,17311,0.028775505777491953,0.0
+2026,persistent_flow,5,All,4,17963,-0.06696615639020172,0.0
+2026,persistent_flow,5,All,5,19931,-0.05718496175814572,0.0
+All,persistent_flow,5,High capacity / Low risk,1,6051,0.0010262554950526512,0.0
+All,persistent_flow,5,High capacity / Low risk,2,4544,0.047497162695347664,0.0
+All,persistent_flow,5,High capacity / Low risk,3,4461,0.010610436896280589,0.0
+All,persistent_flow,5,High capacity / Low risk,4,4689,-0.01563195575887181,0.0
+All,persistent_flow,5,High capacity / Low risk,5,6676,-0.02259237162970903,0.0
+2023,persistent_flow,5,High capacity / Low risk,1,634,-0.03431674234610634,0.0
+2023,persistent_flow,5,High capacity / Low risk,2,599,0.04198593005408701,0.0
+2023,persistent_flow,5,High capacity / Low risk,3,574,0.01781239893764796,0.0
+2023,persistent_flow,5,High capacity / Low risk,4,612,-0.018222989844298133,0.0
+2023,persistent_flow,5,High capacity / Low risk,5,754,0.0623135494298526,0.0
+2024,persistent_flow,5,High capacity / Low risk,1,1525,-0.020717758404431966,0.0
+2024,persistent_flow,5,High capacity / Low risk,2,1261,0.08153254628094378,0.0
+2024,persistent_flow,5,High capacity / Low risk,3,1150,-0.016347265657198497,0.0
+2024,persistent_flow,5,High capacity / Low risk,4,1184,-0.016729183169636095,0.0
+2024,persistent_flow,5,High capacity / Low risk,5,1650,0.011735801636189322,0.0
+2025,persistent_flow,5,High capacity / Low risk,1,1803,0.04609666312731802,0.0
+2025,persistent_flow,5,High capacity / Low risk,2,1043,0.053885425003688356,0.0
+2025,persistent_flow,5,High capacity / Low risk,3,1002,0.08425171330287928,0.0
+2025,persistent_flow,5,High capacity / Low risk,4,1117,-0.01590411643315034,0.0
+2025,persistent_flow,5,High capacity / Low risk,5,1650,0.00996643426545106,0.0
+2026,persistent_flow,5,High capacity / Low risk,1,2089,-0.011273822596362192,0.0
+2026,persistent_flow,5,High capacity / Low risk,2,1641,0.01929463500679133,0.0
+2026,persistent_flow,5,High capacity / Low risk,3,1735,-0.016433440472397136,0.0
+2026,persistent_flow,5,High capacity / Low risk,4,1776,-0.013836441351329621,0.0
+2026,persistent_flow,5,High capacity / Low risk,5,2622,-0.08909983924780815,0.0
+All,persistent_flow,5,High capacity / High risk,1,21428,0.11533643392198448,0.0
+All,persistent_flow,5,High capacity / High risk,2,29182,0.07252705104442432,0.0
+All,persistent_flow,5,High capacity / High risk,3,32375,0.042588825204756965,0.0
+All,persistent_flow,5,High capacity / High risk,4,33587,-0.02819270203561628,0.0
+All,persistent_flow,5,High capacity / High risk,5,30042,-0.01570792561881038,0.0
+2023,persistent_flow,5,High capacity / High risk,1,2320,-0.022250481942604174,0.0
+2023,persistent_flow,5,High capacity / High risk,2,4203,-0.023451520107981634,0.0
+2023,persistent_flow,5,High capacity / High risk,3,5187,0.004339048252947323,0.0
+2023,persistent_flow,5,High capacity / High risk,4,5574,0.05867558674404981,0.0
+2023,persistent_flow,5,High capacity / High risk,5,4969,0.10775368785489486,0.0
+2024,persistent_flow,5,High capacity / High risk,1,6469,0.12868541411781004,0.0
+2024,persistent_flow,5,High capacity / High risk,2,9823,0.06821644998223372,0.0
+2024,persistent_flow,5,High capacity / High risk,3,10734,0.07078550816343032,0.0
+2024,persistent_flow,5,High capacity / High risk,4,11071,-0.06821320175843452,0.0
+2024,persistent_flow,5,High capacity / High risk,5,9449,0.007860197247543397,0.0
+2025,persistent_flow,5,High capacity / High risk,1,6816,0.09882713595406192,0.0
+2025,persistent_flow,5,High capacity / High risk,2,8336,0.10074397762645093,0.0
+2025,persistent_flow,5,High capacity / High risk,3,9092,0.018763469153209825,0.0
+2025,persistent_flow,5,High capacity / High risk,4,9416,0.01826482487947776,0.0
+2025,persistent_flow,5,High capacity / High risk,5,8810,-0.043651983788104934,0.0
+2026,persistent_flow,5,High capacity / High risk,1,5823,0.1746485525667398,0.0
+2026,persistent_flow,5,High capacity / High risk,2,6820,0.10339577080977418,0.0
+2026,persistent_flow,5,High capacity / High risk,3,7362,0.057850783285618594,0.0
+2026,persistent_flow,5,High capacity / High risk,4,7526,-0.09178305051542807,0.0
+2026,persistent_flow,5,High capacity / High risk,5,6814,-0.10229272131055288,0.0
+All,persistent_flow,5,Low capacity / Low risk,1,35840,-0.01189486580737704,0.0
+All,persistent_flow,5,Low capacity / Low risk,2,27621,-0.01484373380353865,0.0
+All,persistent_flow,5,Low capacity / Low risk,3,25036,-0.01928580882805795,0.0
+All,persistent_flow,5,Low capacity / Low risk,4,25278,-0.006598107433725024,0.0
+All,persistent_flow,5,Low capacity / Low risk,5,30151,0.003770578211297523,0.0
+2023,persistent_flow,5,Low capacity / Low risk,1,3787,-0.0067206440091021405,0.0
+2023,persistent_flow,5,Low capacity / Low risk,2,3084,0.003263366556398045,0.0
+2023,persistent_flow,5,Low capacity / Low risk,3,2688,0.026863255404430776,0.0
+2023,persistent_flow,5,Low capacity / Low risk,4,2620,0.009133911980380466,0.0
+2023,persistent_flow,5,Low capacity / Low risk,5,2988,0.028850895772603656,0.0
+2024,persistent_flow,5,Low capacity / Low risk,1,12165,-0.028291074254803008,0.0
+2024,persistent_flow,5,Low capacity / Low risk,2,8495,-0.04490673371324394,0.0
+2024,persistent_flow,5,Low capacity / Low risk,3,7462,-0.04054639380069652,0.0
+2024,persistent_flow,5,Low capacity / Low risk,4,7362,-0.022220890690920175,0.0
+2024,persistent_flow,5,Low capacity / Low risk,5,8788,0.013977435161331809,0.0
+2025,persistent_flow,5,Low capacity / Low risk,1,12059,0.008231380902302203,0.0
+2025,persistent_flow,5,Low capacity / Low risk,2,9290,0.006310623384211998,0.0
+2025,persistent_flow,5,Low capacity / Low risk,3,8356,-0.04236192710675478,0.0
+2025,persistent_flow,5,Low capacity / Low risk,4,8303,0.028720681498991516,0.0
+2025,persistent_flow,5,Low capacity / Low risk,5,9241,-0.009146084961349856,0.0
+2026,persistent_flow,5,Low capacity / Low risk,1,7829,-0.0199210902624993,0.0
+2026,persistent_flow,5,Low capacity / Low risk,2,6752,-0.014396620585425764,0.0
+2026,persistent_flow,5,Low capacity / Low risk,3,6530,0.015541426201909904,0.0
+2026,persistent_flow,5,Low capacity / Low risk,4,6993,-0.037980184515639955,0.0
+2026,persistent_flow,5,Low capacity / Low risk,5,9134,-0.0011861727599800746,0.0
+All,persistent_flow,5,Low capacity / High risk,1,4524,0.02488975466398774,0.0
+All,persistent_flow,5,Low capacity / High risk,2,5610,-0.05300068973745889,0.0
+All,persistent_flow,5,Low capacity / High risk,3,5637,-0.0009108331737793365,0.0
+All,persistent_flow,5,Low capacity / High risk,4,5630,-0.03737603571286082,0.0
+All,persistent_flow,5,Low capacity / High risk,5,5142,-0.06836558471818888,0.0
+2023,persistent_flow,5,Low capacity / High risk,1,594,-0.08971260535621492,0.0
+2023,persistent_flow,5,Low capacity / High risk,2,761,-0.030152302188207702,0.0
+2023,persistent_flow,5,Low capacity / High risk,3,736,0.0067624483602757805,0.0
+2023,persistent_flow,5,Low capacity / High risk,4,690,0.022743210146916902,0.0
+2023,persistent_flow,5,Low capacity / High risk,5,680,0.09085821147434696,0.0
+2024,persistent_flow,5,Low capacity / High risk,1,1324,0.10593840746630062,0.0
+2024,persistent_flow,5,Low capacity / High risk,2,1461,-0.16713704622523215,0.0
+2024,persistent_flow,5,Low capacity / High risk,3,1368,0.08707418788281579,0.0
+2024,persistent_flow,5,Low capacity / High risk,4,1347,-0.03106765394578044,0.0
+2024,persistent_flow,5,Low capacity / High risk,5,1296,-0.1149872328149737,0.0
+2025,persistent_flow,5,Low capacity / High risk,1,1379,0.008116443426681011,0.0
+2025,persistent_flow,5,Low capacity / High risk,2,1788,-0.027908984269460563,0.0
+2025,persistent_flow,5,Low capacity / High risk,3,1850,-0.0690258599855296,0.0
+2025,persistent_flow,5,Low capacity / High risk,4,1930,0.019920182700843392,0.0
+2025,persistent_flow,5,Low capacity / High risk,5,1815,-0.03543919416064877,0.0
+2026,persistent_flow,5,Low capacity / High risk,1,1227,0.011764882404806117,0.0
+2026,persistent_flow,5,Low capacity / High risk,2,1600,0.012312825591838373,0.0
+2026,persistent_flow,5,Low capacity / High risk,3,1683,-0.0009097900440994568,0.0
+2026,persistent_flow,5,Low capacity / High risk,4,1663,-0.13392526687458842,0.0
+2026,persistent_flow,5,Low capacity / High risk,5,1351,-0.14801911864818632,0.0
+All,persistent_flow,15,All,1,67850,0.12781684966440857,0.0
+All,persistent_flow,15,All,2,66967,0.08110685033946612,0.0
+All,persistent_flow,15,All,3,67520,0.03427343604799519,0.0
+All,persistent_flow,15,All,4,69208,-0.04804221948128161,0.0
+All,persistent_flow,15,All,5,72039,-0.08528055672537406,0.0
+2023,persistent_flow,15,All,1,7335,0.02336354760491367,0.0
+2023,persistent_flow,15,All,2,8648,0.0180098161506635,0.0
+2023,persistent_flow,15,All,3,9187,0.07461967480238686,0.0
+2023,persistent_flow,15,All,4,9498,0.044031317390962395,0.0
+2023,persistent_flow,15,All,5,9396,0.07110108276108348,0.0
+2024,persistent_flow,15,All,1,21486,0.09069083252910354,0.0
+2024,persistent_flow,15,All,2,21044,0.0445506628257085,0.0
+2024,persistent_flow,15,All,3,20720,0.06400090692552866,0.0
+2024,persistent_flow,15,All,4,20970,-0.01444256991837418,0.0
+2024,persistent_flow,15,All,5,21188,-0.02717152618462286,0.0
+2025,persistent_flow,15,All,1,22058,0.23215673491580197,0.0
+2025,persistent_flow,15,All,2,20459,0.1516168435139593,0.0
+2025,persistent_flow,15,All,3,20302,-0.020746197108277988,0.0
+2025,persistent_flow,15,All,4,20777,-0.06325139371054508,0.0
+2025,persistent_flow,15,All,5,21524,-0.19435928537777108,0.0
+2026,persistent_flow,15,All,1,16971,0.08435007610364746,0.0
+2026,persistent_flow,15,All,2,16816,0.07351810220360294,0.0
+2026,persistent_flow,15,All,3,17311,0.04180590097316227,0.0
+2026,persistent_flow,15,All,4,17963,-0.11835887547333947,0.0
+2026,persistent_flow,15,All,5,19931,-0.10297989284488626,0.0
+All,persistent_flow,15,High capacity / Low risk,1,6051,0.09623777257452107,0.0
+All,persistent_flow,15,High capacity / Low risk,2,4544,0.07129413457710355,0.0
+All,persistent_flow,15,High capacity / Low risk,3,4461,-0.02532826144561266,0.0
+All,persistent_flow,15,High capacity / Low risk,4,4689,-0.006395962973805659,0.0
+All,persistent_flow,15,High capacity / Low risk,5,6676,-0.06663930818530227,0.0
+2023,persistent_flow,15,High capacity / Low risk,1,634,0.034024982390730284,0.0
+2023,persistent_flow,15,High capacity / Low risk,2,599,0.04176797491353391,0.0
+2023,persistent_flow,15,High capacity / Low risk,3,574,-0.007785803031219365,0.0
+2023,persistent_flow,15,High capacity / Low risk,4,612,0.07678567781018444,0.0
+2023,persistent_flow,15,High capacity / Low risk,5,754,0.14150293001778977,0.0
+2024,persistent_flow,15,High capacity / Low risk,1,1525,0.0445867979132183,0.0
+2024,persistent_flow,15,High capacity / Low risk,2,1261,0.007967006719434547,0.0
+2024,persistent_flow,15,High capacity / Low risk,3,1150,-0.008136293049264895,0.0
+2024,persistent_flow,15,High capacity / Low risk,4,1184,-0.003780809450972637,0.0
+2024,persistent_flow,15,High capacity / Low risk,5,1650,-0.05334273548864258,0.0
+2025,persistent_flow,15,High capacity / Low risk,1,1803,0.2326071388114942,0.0
+2025,persistent_flow,15,High capacity / Low risk,2,1043,0.2435831355943083,0.0
+2025,persistent_flow,15,High capacity / Low risk,3,1002,0.04983430230109511,0.0
+2025,persistent_flow,15,High capacity / Low risk,4,1117,-0.017590564643826107,0.0
+2025,persistent_flow,15,High capacity / Low risk,5,1650,-0.020433168136957128,0.0
+2026,persistent_flow,15,High capacity / Low risk,1,2089,0.03512560312011582,0.0
+2026,persistent_flow,15,High capacity / Low risk,2,1641,0.021229692045753326,0.0
+2026,persistent_flow,15,High capacity / Low risk,3,1735,-0.08593519150893421,0.0
+2026,persistent_flow,15,High capacity / Low risk,4,1776,-0.029762593528661178,0.0
+2026,persistent_flow,15,High capacity / Low risk,5,2622,-0.1639385925614996,0.0
+All,persistent_flow,15,High capacity / High risk,1,21428,0.31583043888358975,0.0010561772220828206
+All,persistent_flow,15,High capacity / High risk,2,29182,0.17955692331524412,0.0
+All,persistent_flow,15,High capacity / High risk,3,32375,0.07471727598575503,0.0
+All,persistent_flow,15,High capacity / High risk,4,33587,-0.08059104561469044,0.0
+All,persistent_flow,15,High capacity / High risk,5,30042,-0.1568253866851551,0.0
+2023,persistent_flow,15,High capacity / High risk,1,2320,0.1545164011470627,0.0
+2023,persistent_flow,15,High capacity / High risk,2,4203,0.031232248511537213,0.0
+2023,persistent_flow,15,High capacity / High risk,3,5187,0.08716014772175312,0.0
+2023,persistent_flow,15,High capacity / High risk,4,5574,0.04457446506640313,0.0
+2023,persistent_flow,15,High capacity / High risk,5,4969,0.04486368311150823,0.0
+2024,persistent_flow,15,High capacity / High risk,1,6469,0.29752364948637855,0.001599800215342377
+2024,persistent_flow,15,High capacity / High risk,2,9823,0.15462179765694783,0.0
+2024,persistent_flow,15,High capacity / High risk,3,10734,0.10728024323442861,0.0
+2024,persistent_flow,15,High capacity / High risk,4,11071,-0.03606614788408789,0.0
+2024,persistent_flow,15,High capacity / High risk,5,9449,-0.07072544236193139,0.0
+2025,persistent_flow,15,High capacity / High risk,1,6816,0.4527086616581292,0.08555705419032295
+2025,persistent_flow,15,High capacity / High risk,2,8336,0.26770711670611275,0.0010188893575893436
+2025,persistent_flow,15,High capacity / High risk,3,9092,0.003683403931053736,0.0
+2025,persistent_flow,15,High capacity / High risk,4,9416,-0.12712756717659332,0.0
+2025,persistent_flow,15,High capacity / High risk,5,8810,-0.32659250874056595,-0.0008752235841605978
+2026,persistent_flow,15,High capacity / High risk,1,5823,0.24021876478570925,0.0
+2026,persistent_flow,15,High capacity / High risk,2,6820,0.19913556487464926,0.001228740094121712
+2026,persistent_flow,15,High capacity / High risk,3,7362,0.10619892480122095,0.0
+2026,persistent_flow,15,High capacity / High risk,4,7526,-0.18056710358506498,0.0
+2026,persistent_flow,15,High capacity / High risk,5,6814,-0.20380264181013175,-0.0012735296045983386
+All,persistent_flow,15,Low capacity / Low risk,1,35840,0.026291199364983697,0.0
+All,persistent_flow,15,Low capacity / Low risk,2,27621,-0.003923870904569898,0.0
+All,persistent_flow,15,Low capacity / Low risk,3,25036,-0.010535385852129063,0.0
+All,persistent_flow,15,Low capacity / Low risk,4,25278,-0.010071342316542813,0.0
+All,persistent_flow,15,Low capacity / Low risk,5,30151,-0.014204226518924936,0.0
+2023,persistent_flow,15,Low capacity / Low risk,1,3787,-0.024621451786304285,0.0
+2023,persistent_flow,15,Low capacity / Low risk,2,3084,-0.0013341777520408972,0.0
+2023,persistent_flow,15,Low capacity / Low risk,3,2688,0.0668821212386175,0.0
+2023,persistent_flow,15,Low capacity / Low risk,4,2620,0.03647130090821664,0.0
+2023,persistent_flow,15,Low capacity / Low risk,5,2988,0.07769885306891545,0.0
+2024,persistent_flow,15,Low capacity / Low risk,1,12165,-0.0052423323469255705,0.0
+2024,persistent_flow,15,Low capacity / Low risk,2,8495,-0.03575242025112004,0.0
+2024,persistent_flow,15,Low capacity / Low risk,3,7462,-0.0065681125251394416,0.0
+2024,persistent_flow,15,Low capacity / Low risk,4,7362,0.015383432485493854,0.0
+2024,persistent_flow,15,Low capacity / Low risk,5,8788,0.028051880028144113,0.0
+2025,persistent_flow,15,Low capacity / Low risk,1,12059,0.09398659325692646,0.0
+2025,persistent_flow,15,Low capacity / Low risk,2,9290,0.04441828494662941,0.0
+2025,persistent_flow,15,Low capacity / Low risk,3,8356,-0.053122648097320556,0.0
+2025,persistent_flow,15,Low capacity / Low risk,4,8303,-0.01691967360804964,0.0
+2025,persistent_flow,15,Low capacity / Low risk,5,9241,-0.09634499137816437,0.0
+2026,persistent_flow,15,Low capacity / Low risk,1,7829,-0.004354749256504837,0.0
+2026,persistent_flow,15,Low capacity / Low risk,2,6752,-0.03157519123056183,0.0
+2026,persistent_flow,15,Low capacity / Low risk,3,6530,0.007559118082770934,0.0
+2026,persistent_flow,15,Low capacity / Low risk,4,6993,-0.046175744236760546,0.0
+2026,persistent_flow,15,Low capacity / Low risk,5,9134,-0.0018208521024456726,0.0
+All,persistent_flow,15,Low capacity / High risk,1,4524,0.08242108254830058,0.0
+All,persistent_flow,15,Low capacity / High risk,2,5610,-0.005199227415747807,0.0
+All,persistent_flow,15,Low capacity / High risk,3,5637,0.04754991778454108,0.0
+All,persistent_flow,15,Low capacity / High risk,4,5630,-0.05727702064176194,0.0
+All,persistent_flow,15,Low capacity / High risk,5,5142,-0.10966532228280548,0.0
+2023,persistent_flow,15,Low capacity / High risk,1,594,-0.1943380974749702,0.0
+2023,persistent_flow,15,Low capacity / High risk,2,761,0.004698208661017528,0.0
+2023,persistent_flow,15,Low capacity / High risk,3,736,0.07896395104544403,0.0
+2023,persistent_flow,15,Low capacity / High risk,4,690,0.050192692374409736,0.0
+2023,persistent_flow,15,Low capacity / High risk,5,680,0.15886397783826098,0.0
+2024,persistent_flow,15,Low capacity / High risk,1,1324,0.014922828761772594,0.0
+2024,persistent_flow,15,Low capacity / High risk,2,1461,-0.1977114118518343,-0.00154411525718929
+2024,persistent_flow,15,Low capacity / High risk,3,1368,0.16716165589646642,0.0
+2024,persistent_flow,15,Low capacity / High risk,4,1347,-0.009737088830489625,-0.001541236118706041
+2024,persistent_flow,15,Low capacity / High risk,5,1296,-0.052608175039195584,0.0
+2025,persistent_flow,15,Low capacity / High risk,1,1379,0.3498730098128832,0.0011980406060094469
+2025,persistent_flow,15,Low capacity / High risk,2,1788,0.11353104593146388,0.0
+2025,persistent_flow,15,Low capacity / High risk,3,1850,-0.03219714243291313,0.0
+2025,persistent_flow,15,Low capacity / High risk,4,1930,0.0241075203172946,0.0
+2025,persistent_flow,15,Low capacity / High risk,5,1815,-0.21371711615136424,-0.0008356732533197659
+2026,persistent_flow,15,Low capacity / High risk,1,1227,-0.01134710551255808,0.0
+2026,persistent_flow,15,Low capacity / High risk,2,1600,0.03319991249793306,0.0
+2026,persistent_flow,15,Low capacity / High risk,3,1683,0.024247764002694287,0.0
+2026,persistent_flow,15,Low capacity / High risk,4,1663,-0.23482515905542484,0.0
+2026,persistent_flow,15,Low capacity / High risk,5,1351,-0.15977041557563265,0.0
+All,persistent_flow,30,All,1,67850,0.17104267237032245,0.0
+All,persistent_flow,30,All,2,66967,0.09748099123950323,0.0
+All,persistent_flow,30,All,3,67520,0.023707441611057967,0.0
+All,persistent_flow,30,All,4,69208,-0.06274261333185008,0.0
+All,persistent_flow,30,All,5,72039,-0.13457121641373587,0.0
+2023,persistent_flow,30,All,1,7335,0.06405534586246174,0.0
+2023,persistent_flow,30,All,2,8648,0.02520900728588314,0.0
+2023,persistent_flow,30,All,3,9187,0.07193865844844866,0.0
+2023,persistent_flow,30,All,4,9498,-0.011705665584034167,0.0
+2023,persistent_flow,30,All,5,9396,0.0030475844435753235,0.0
+2024,persistent_flow,30,All,1,21486,0.16969860229128111,0.0
+2024,persistent_flow,30,All,2,21044,0.08894491485821526,0.0
+2024,persistent_flow,30,All,3,20720,0.06938953231406968,0.0
+2024,persistent_flow,30,All,4,20970,-0.05787948143200046,0.0
+2024,persistent_flow,30,All,5,21188,-0.11674835645573672,0.0
+2025,persistent_flow,30,All,1,22058,0.28785337548145373,0.0
+2025,persistent_flow,30,All,2,20459,0.19701616077391712,0.0
+2025,persistent_flow,30,All,3,20302,-0.022205707935479328,0.0
+2025,persistent_flow,30,All,4,20777,-0.02965367776699057,0.0
+2025,persistent_flow,30,All,5,21524,-0.23698405928972965,0.0
+2026,persistent_flow,30,All,1,16971,0.06716077032731424,0.0
+2026,persistent_flow,30,All,2,16816,0.02423237534358005,0.0
+2026,persistent_flow,30,All,3,17311,-0.0027210920587305847,0.0
+2026,persistent_flow,30,All,4,17963,-0.13367829333405948,0.0
+2026,persistent_flow,30,All,5,19931,-0.10779699432665991,0.0
+All,persistent_flow,30,High capacity / Low risk,1,6051,0.1276917144790684,0.0
+All,persistent_flow,30,High capacity / Low risk,2,4544,0.0761175789770142,0.0
+All,persistent_flow,30,High capacity / Low risk,3,4461,-0.004341075816335894,0.0
+All,persistent_flow,30,High capacity / Low risk,4,4689,-0.048596537474985796,0.0
+All,persistent_flow,30,High capacity / Low risk,5,6676,-0.08657058153670799,0.0
+2023,persistent_flow,30,High capacity / Low risk,1,634,0.11750459115617415,0.0
+2023,persistent_flow,30,High capacity / Low risk,2,599,0.06282396118252158,0.0
+2023,persistent_flow,30,High capacity / Low risk,3,574,-0.09370453388487085,0.0
+2023,persistent_flow,30,High capacity / Low risk,4,612,0.06240851392026261,0.0
+2023,persistent_flow,30,High capacity / Low risk,5,754,0.15550412976546923,0.0
+2024,persistent_flow,30,High capacity / Low risk,1,1525,0.04068542071402989,0.0
+2024,persistent_flow,30,High capacity / Low risk,2,1261,-0.010939783074680208,0.0
+2024,persistent_flow,30,High capacity / Low risk,3,1150,0.03514924655671298,0.0
+2024,persistent_flow,30,High capacity / Low risk,4,1184,-0.012862203478665053,0.0
+2024,persistent_flow,30,High capacity / Low risk,5,1650,-0.08846770518908297,0.0
+2025,persistent_flow,30,High capacity / Low risk,1,1803,0.3294033561506742,0.0009159255867290553
+2025,persistent_flow,30,High capacity / Low risk,2,1043,0.2941935153623783,0.0009194079607983417
+2025,persistent_flow,30,High capacity / Low risk,3,1002,0.07546825468977068,0.0
+2025,persistent_flow,30,High capacity / Low risk,4,1117,-0.17828591111532677,0.0
+2025,persistent_flow,30,High capacity / Low risk,5,1650,-0.06608105472745844,0.0
+2026,persistent_flow,30,High capacity / Low risk,1,2089,0.0202035116281797,0.0
+2026,persistent_flow,30,High capacity / Low risk,2,1641,0.009261399181860568,0.0
+2026,persistent_flow,30,High capacity / Low risk,3,1735,-0.0470432054790367,0.0
+2026,persistent_flow,30,High capacity / Low risk,4,1776,-0.029104145892370346,0.0
+2026,persistent_flow,30,High capacity / Low risk,5,2622,-0.16788324268494778,0.0
+All,persistent_flow,30,High capacity / High risk,1,21428,0.4188208126312438,0.2576094324774125
+All,persistent_flow,30,High capacity / High risk,2,29182,0.2092347978841448,0.02617268577614717
+All,persistent_flow,30,High capacity / High risk,3,32375,0.04629176623310102,0.0
+All,persistent_flow,30,High capacity / High risk,4,33587,-0.08702601513259636,-0.000879745207633322
+All,persistent_flow,30,High capacity / High risk,5,30042,-0.2486989137508782,-0.05842403399176721
+2023,persistent_flow,30,High capacity / High risk,1,2320,0.35151861392161327,0.002920203482305609
+2023,persistent_flow,30,High capacity / High risk,2,4203,0.07329282824087853,0.0
+2023,persistent_flow,30,High capacity / High risk,3,5187,0.07097686829455384,0.0
+2023,persistent_flow,30,High capacity / High risk,4,5574,-0.03170988554113988,0.0
+2023,persistent_flow,30,High capacity / High risk,5,4969,-0.11227775923692256,-0.0028863473324701634
+2024,persistent_flow,30,High capacity / High risk,1,6469,0.48933219137686473,0.3315573024122877
+2024,persistent_flow,30,High capacity / High risk,2,9823,0.22137000969281106,0.1336942058290712
+2024,persistent_flow,30,High capacity / High risk,3,10734,0.09098242056787526,0.002894412352756768
+2024,persistent_flow,30,High capacity / High risk,4,11071,-0.09247639575321061,0.0
+2024,persistent_flow,30,High capacity / High risk,5,9449,-0.21801194939217924,-0.0069432992801466715
+2025,persistent_flow,30,High capacity / High risk,1,6816,0.5251422548675005,0.3779603967390527
+2025,persistent_flow,30,High capacity / High risk,2,8336,0.3286769810998587,0.12199573419446613
+2025,persistent_flow,30,High capacity / High risk,3,9092,-0.008959460523784825,0.0
+2025,persistent_flow,30,High capacity / High risk,4,9416,-0.02328600090787949,0.0
+2025,persistent_flow,30,High capacity / High risk,5,8810,-0.37350771428236457,-0.24552489408018863
+2026,persistent_flow,30,High capacity / High risk,1,5823,0.24284898395506238,0.15351356651825535
+2026,persistent_flow,30,High capacity / High risk,2,6820,0.12954123095275585,0.0015593600849261975
+2026,persistent_flow,30,High capacity / High risk,3,7362,0.03197405985594588,-0.0034772323219207646
+2026,persistent_flow,30,High capacity / High risk,4,7526,-0.19972425010893075,-0.1507992008429721
+2026,persistent_flow,30,High capacity / High risk,5,6814,-0.2293669956884767,-0.06261698005978358
+All,persistent_flow,30,Low capacity / Low risk,1,35840,0.036332983250838946,0.0
+All,persistent_flow,30,Low capacity / Low risk,2,27621,0.00203883198303899,0.0
+All,persistent_flow,30,Low capacity / Low risk,3,25036,0.00037050672855458097,0.0
+All,persistent_flow,30,Low capacity / Low risk,4,25278,-0.03024569695594753,0.0
+All,persistent_flow,30,Low capacity / Low risk,5,30151,-0.0234770172359699,0.0
+2023,persistent_flow,30,Low capacity / Low risk,1,3787,-0.07551652030927636,0.0
+2023,persistent_flow,30,Low capacity / Low risk,2,3084,-0.04322347892709486,0.0
+2023,persistent_flow,30,Low capacity / Low risk,3,2688,0.09668834643415689,0.0
+2023,persistent_flow,30,Low capacity / Low risk,4,2620,0.03257563311509773,0.0
+2023,persistent_flow,30,Low capacity / Low risk,5,2988,0.14334733797079832,0.0
+2024,persistent_flow,30,Low capacity / Low risk,1,12165,0.016728390544584623,0.0
+2024,persistent_flow,30,Low capacity / Low risk,2,8495,-0.017342606542521587,0.0
+2024,persistent_flow,30,Low capacity / Low risk,3,7462,0.027683859775990454,0.0
+2024,persistent_flow,30,Low capacity / Low risk,4,7362,-0.02883064949117716,0.0
+2024,persistent_flow,30,Low capacity / Low risk,5,8788,-0.014351670565363997,0.0
+2025,persistent_flow,30,Low capacity / Low risk,1,12059,0.13335385994315263,0.0
+2025,persistent_flow,30,Low capacity / Low risk,2,9290,0.07527460953111416,0.0
+2025,persistent_flow,30,Low capacity / Low risk,3,8356,-0.01719907094381599,0.0
+2025,persistent_flow,30,Low capacity / Low risk,4,8303,-0.03050858492526471,0.0
+2025,persistent_flow,30,Low capacity / Low risk,5,9241,-0.1261114513163017,0.0
+2026,persistent_flow,30,Low capacity / Low risk,1,7829,-0.028542583459963314,0.0
+2026,persistent_flow,30,Low capacity / Low risk,2,6752,-0.053667045727288115,0.0
+2026,persistent_flow,30,Low capacity / Low risk,3,6530,-0.04800670652386454,0.0
+2026,persistent_flow,30,Low capacity / Low risk,4,6993,-0.054959940544183974,0.0
+2026,persistent_flow,30,Low capacity / Low risk,5,9134,0.017006898402002292,0.0
+All,persistent_flow,30,Low capacity / High risk,1,4524,0.12165279700413928,0.0
+All,persistent_flow,30,Low capacity / High risk,2,5610,0.0023157720409502777,0.0
+All,persistent_flow,30,Low capacity / High risk,3,5637,0.01879782192714854,0.0
+All,persistent_flow,30,Low capacity / High risk,4,5630,-0.07301187207631332,0.0
+All,persistent_flow,30,Low capacity / High risk,5,5142,-0.18111807373638614,-0.0015794157108259131
+2023,persistent_flow,30,Low capacity / High risk,1,594,-0.22591594407200485,0.0
+2023,persistent_flow,30,Low capacity / High risk,2,761,0.005371924469943124,0.0
+2023,persistent_flow,30,Low capacity / High risk,3,736,0.11770593282194176,0.0
+2023,persistent_flow,30,Low capacity / High risk,4,690,-0.07324994543931315,0.0
+2023,persistent_flow,30,Low capacity / High risk,5,680,0.06312683524015232,0.0
+2024,persistent_flow,30,Low capacity / High risk,1,1324,0.16185159975142877,0.22916687347440118
+2024,persistent_flow,30,Low capacity / High risk,2,1461,-0.09542680497300406,0.0
+2024,persistent_flow,30,Low capacity / High risk,3,1368,0.15229677252472112,0.004657348295606802
+2024,persistent_flow,30,Low capacity / High risk,4,1347,0.02963292923773172,-0.001675042016602789
+2024,persistent_flow,30,Low capacity / High risk,5,1296,-0.10561090444336205,-0.0015794157108259131
+2025,persistent_flow,30,Low capacity / High risk,1,1379,0.41194466932478446,0.2088314627739693
+2025,persistent_flow,30,Low capacity / High risk,2,1788,0.15837178922948594,0.0014609216444301286
+2025,persistent_flow,30,Low capacity / High risk,3,1850,-0.1618835470354135,-0.000850482664933608
+2025,persistent_flow,30,Low capacity / High risk,4,1930,0.03221181860570787,0.0
+2025,persistent_flow,30,Low capacity / High risk,5,1815,-0.29718659385334495,-0.18451269490195799
+2026,persistent_flow,30,Low capacity / High risk,1,1227,-0.07971629392361236,0.0012882448477517991
+2026,persistent_flow,30,Low capacity / High risk,2,1600,-0.08427921903041093,0.0
+2026,persistent_flow,30,Low capacity / High risk,3,1683,0.06564131482357907,0.0012977986531511703
+2026,persistent_flow,30,Low capacity / High risk,4,1663,-0.27817122250677023,-0.0016595308227962883
+2026,persistent_flow,30,Low capacity / High risk,5,1351,-0.22055513183818112,-0.14813935690824512
+All,persistent_flow,60,All,1,67850,0.2034503140449917,0.0
+All,persistent_flow,60,All,2,66967,0.10815179382298634,0.0
+All,persistent_flow,60,All,3,67520,-0.004467625094922959,0.0
+All,persistent_flow,60,All,4,69208,-0.11637000310679461,0.0
+All,persistent_flow,60,All,5,72039,-0.19983013578346917,0.0
+2023,persistent_flow,60,All,1,7335,0.19909494029698555,0.0
+2023,persistent_flow,60,All,2,8648,0.12431323119626161,0.0
+2023,persistent_flow,60,All,3,9187,0.05793677985624214,0.0
+2023,persistent_flow,60,All,4,9498,-0.1653469772211097,0.0
+2023,persistent_flow,60,All,5,9396,-0.15912760035805373,0.0
+2024,persistent_flow,60,All,1,21486,0.245353103613784,0.0
+2024,persistent_flow,60,All,2,21044,0.1305077203995193,0.0
+2024,persistent_flow,60,All,3,20720,0.019236063829276773,0.0
+2024,persistent_flow,60,All,4,20970,-0.10054594239891122,0.0
+2024,persistent_flow,60,All,5,21188,-0.2199789719068452,-0.029856493873125035
+2025,persistent_flow,60,All,1,22058,0.2591097493598078,0.0
+2025,persistent_flow,60,All,2,20459,0.15046825325251212,0.0
+2025,persistent_flow,60,All,3,20302,-0.015927247775509527,0.0
+2025,persistent_flow,60,All,4,20777,-0.06814719355098749,0.0
+2025,persistent_flow,60,All,5,21524,-0.2415089113358675,-0.000908816445652162
+2026,persistent_flow,60,All,1,16971,0.07993888310941566,0.0
+2026,persistent_flow,60,All,2,16816,0.020379750962061516,0.0
+2026,persistent_flow,60,All,3,17311,-0.05251779222186557,0.0
+2026,persistent_flow,60,All,4,17963,-0.16472342776011278,0.0
+2026,persistent_flow,60,All,5,19931,-0.15258882917995154,0.0
+All,persistent_flow,60,High capacity / Low risk,1,6051,0.23405197216219537,0.0033982991863907397
+All,persistent_flow,60,High capacity / Low risk,2,4544,0.04548150455516788,0.0010082699222367453
+All,persistent_flow,60,High capacity / Low risk,3,4461,-0.06404091247655531,0.0
+All,persistent_flow,60,High capacity / Low risk,4,4689,-0.11709517869715064,0.0
+All,persistent_flow,60,High capacity / Low risk,5,6676,-0.1842538871443014,-0.0027480474672587516
+2023,persistent_flow,60,High capacity / Low risk,1,634,0.2243546643827425,0.0
+2023,persistent_flow,60,High capacity / Low risk,2,599,0.07518142037504694,0.0
+2023,persistent_flow,60,High capacity / Low risk,3,574,0.012208491976776323,0.0
+2023,persistent_flow,60,High capacity / Low risk,4,612,-0.06126701523775255,0.0
+2023,persistent_flow,60,High capacity / Low risk,5,754,-0.06036808328316376,0.0
+2024,persistent_flow,60,High capacity / Low risk,1,1525,0.16287292788751742,0.018835279403573872
+2024,persistent_flow,60,High capacity / Low risk,2,1261,-0.11240308599897847,0.0
+2024,persistent_flow,60,High capacity / Low risk,3,1150,-0.159679862819447,-0.002017040900839143
+2024,persistent_flow,60,High capacity / Low risk,4,1184,-0.12329129058449491,-0.0013725280382717478
+2024,persistent_flow,60,High capacity / Low risk,5,1650,-0.2061756767259495,-0.2851369879318687
+2025,persistent_flow,60,High capacity / Low risk,1,1803,0.4164831372811185,0.17205696302902213
+2025,persistent_flow,60,High capacity / Low risk,2,1043,0.24515007384255255,0.04072311354071319
+2025,persistent_flow,60,High capacity / Low risk,3,1002,0.012858844106635493,0.0
+2025,persistent_flow,60,High capacity / Low risk,4,1117,-0.3281573356540101,-0.033120834687060466
+2025,persistent_flow,60,High capacity / Low risk,5,1650,-0.04098377465909652,0.0
+2026,persistent_flow,60,High capacity / Low risk,1,2089,0.1315018261313857,0.0013414400112482115
+2026,persistent_flow,60,High capacity / Low risk,2,1641,0.029057312809847198,0.0014374824874203705
+2026,persistent_flow,60,High capacity / Low risk,3,1735,-0.07028640029110522,0.0
+2026,persistent_flow,60,High capacity / Low risk,4,1776,0.000543216437013789,0.0
+2026,persistent_flow,60,High capacity / Low risk,5,2622,-0.29624268535260284,-0.09973454684139194
+All,persistent_flow,60,High capacity / High risk,1,21428,0.4929554274176569,0.431496281697218
+All,persistent_flow,60,High capacity / High risk,2,29182,0.24194712353320316,0.19499096489326384
+All,persistent_flow,60,High capacity / High risk,3,32375,0.014677170587421975,0.0037680941528726204
+All,persistent_flow,60,High capacity / High risk,4,33587,-0.14396099529950315,-0.10343394966709255
+All,persistent_flow,60,High capacity / High risk,5,30042,-0.3630164059034425,-0.40039989737997306
+2023,persistent_flow,60,High capacity / High risk,1,2320,0.7296433764063921,0.4975323668488657
+2023,persistent_flow,60,High capacity / High risk,2,4203,0.32395344764194267,0.19497099612187124
+2023,persistent_flow,60,High capacity / High risk,3,5187,0.038184433689427436,0.00380911387604871
+2023,persistent_flow,60,High capacity / High risk,4,5574,-0.24341194004499983,-0.11064414321151522
+2023,persistent_flow,60,High capacity / High risk,5,4969,-0.38915592184518716,-0.3367868958782851
+2024,persistent_flow,60,High capacity / High risk,1,6469,0.6023865107018879,0.6270669227514842
+2024,persistent_flow,60,High capacity / High risk,2,9823,0.27601296244169915,0.25999823564058616
+2024,persistent_flow,60,High capacity / High risk,3,10734,0.0348197861236618,0.1528899533417567
+2024,persistent_flow,60,High capacity / High risk,4,11071,-0.1197956100509484,-0.001740437276986379
+2024,persistent_flow,60,High capacity / High risk,5,9449,-0.3506345000718938,-0.4944437508799687
+2025,persistent_flow,60,High capacity / High risk,1,6816,0.5240472265338084,0.44641958696169737
+2025,persistent_flow,60,High capacity / High risk,2,8336,0.2625442565962982,0.23020916940449185
+2025,persistent_flow,60,High capacity / High risk,3,9092,0.029174710606610144,0.0008206015008320163
+2025,persistent_flow,60,High capacity / High risk,4,9416,-0.03456994002202031,-0.15365272389080098
+2025,persistent_flow,60,High capacity / High risk,5,8810,-0.3750124853735334,-0.4451804752639079
+2026,persistent_flow,60,High capacity / High risk,1,5823,0.24068899736523652,0.22909601801439558
+2026,persistent_flow,60,High capacity / High risk,2,6820,0.11716720901104069,0.09184259838684233
+2026,persistent_flow,60,High capacity / High risk,3,7362,-0.04915801587421336,0.0
+2026,persistent_flow,60,High capacity / High risk,4,7526,-0.24271486064206613,-0.1675093365198732
+2026,persistent_flow,60,High capacity / High risk,5,6814,-0.345614573405097,-0.32679185551671375
+All,persistent_flow,60,Low capacity / Low risk,1,35840,0.03934151775331316,0.0
+All,persistent_flow,60,Low capacity / Low risk,2,27621,-0.009291033746772868,0.0
+All,persistent_flow,60,Low capacity / Low risk,3,25036,-0.01102018154125244,0.0
+All,persistent_flow,60,Low capacity / Low risk,4,25278,-0.059904321323643456,0.0
+All,persistent_flow,60,Low capacity / Low risk,5,30151,-0.0448066206208467,0.0
+2023,persistent_flow,60,Low capacity / Low risk,1,3787,-0.07067542549271423,0.0
+2023,persistent_flow,60,Low capacity / Low risk,2,3084,-0.11044487801623973,0.0
+2023,persistent_flow,60,Low capacity / Low risk,3,2688,0.09654325498083177,0.0
+2023,persistent_flow,60,Low capacity / Low risk,4,2620,0.020831538261592793,0.0
+2023,persistent_flow,60,Low capacity / Low risk,5,2988,0.13637912437631233,0.0
+2024,persistent_flow,60,Low capacity / Low risk,1,12165,0.06091082317344787,0.0
+2024,persistent_flow,60,Low capacity / Low risk,2,8495,0.0029432841307777775,0.0
+2024,persistent_flow,60,Low capacity / Low risk,3,7462,-0.00015362240382506325,0.0
+2024,persistent_flow,60,Low capacity / Low risk,4,7362,-0.07063902334979884,0.0
+2024,persistent_flow,60,Low capacity / Low risk,5,8788,-0.09055850225806354,0.0
+2025,persistent_flow,60,Low capacity / Low risk,1,12059,0.07763808346315251,0.0
+2025,persistent_flow,60,Low capacity / Low risk,2,9290,0.04832821723479683,0.0
+2025,persistent_flow,60,Low capacity / Low risk,3,8356,-0.02923669679145558,0.0
+2025,persistent_flow,60,Low capacity / Low risk,4,8303,-0.06462387967940585,0.0
+2025,persistent_flow,60,Low capacity / Low risk,5,9241,-0.1460881632759695,0.0
+2026,persistent_flow,60,Low capacity / Low risk,1,7829,5.4926584813310675e-05,0.0
+2026,persistent_flow,60,Low capacity / Low risk,2,6752,-0.057758882719157266,0.0
+2026,persistent_flow,60,Low capacity / Low risk,3,6530,-0.04440449704265336,0.0
+2026,persistent_flow,60,Low capacity / Low risk,4,6993,-0.07324803400330428,0.0
+2026,persistent_flow,60,Low capacity / Low risk,5,9134,0.04240897664785708,0.0
+All,persistent_flow,60,Low capacity / High risk,1,4524,0.09009794041555574,0.06469429772188008
+All,persistent_flow,60,Low capacity / High risk,2,5610,0.03918971696399638,0.0
+All,persistent_flow,60,Low capacity / High risk,3,5637,-0.03881918903451141,0.0
+All,persistent_flow,60,Low capacity / High risk,4,5630,-0.2036372484145689,-0.003867649468678957
+All,persistent_flow,60,Low capacity / High risk,5,5142,-0.1772722279646025,-0.07967918928450199
+2023,persistent_flow,60,Low capacity / High risk,1,594,-0.18014186374106164,0.0
+2023,persistent_flow,60,Low capacity / High risk,2,761,0.009304386660332939,0.0
+2023,persistent_flow,60,Low capacity / High risk,3,736,0.09197052095620795,0.0
+2023,persistent_flow,60,Low capacity / High risk,4,690,-0.32691421514992774,0.0
+2023,persistent_flow,60,Low capacity / High risk,5,680,0.11409892172068739,0.0
+2024,persistent_flow,60,Low capacity / High risk,1,1324,0.2908137242049178,0.35815957484634925
+2024,persistent_flow,60,Low capacity / High risk,2,1461,0.1062381610354933,-0.0015608902101113165
+2024,persistent_flow,60,Low capacity / High risk,3,1368,0.15053635300481916,0.2334576479813509
+2024,persistent_flow,60,Low capacity / High risk,4,1347,-0.07932453112085214,-0.19644233576067044
+2024,persistent_flow,60,Low capacity / High risk,5,1296,-0.16136189034711368,-0.4506677042257115
+2025,persistent_flow,60,Low capacity / High risk,1,1379,0.3300085697395631,0.2858454368616632
+2025,persistent_flow,60,Low capacity / High risk,2,1788,0.10039226379813077,0.34958574583807556
+2025,persistent_flow,60,Low capacity / High risk,3,1850,-0.1921152340612663,-0.24268543748856436
+2025,persistent_flow,60,Low capacity / High risk,4,1930,-0.09899267124413433,-0.000874021420691027
+2025,persistent_flow,60,Low capacity / High risk,5,1815,-0.2639698848956029,-0.13570503987842406
+2026,persistent_flow,60,Low capacity / High risk,1,1227,-0.26529082234393137,0.2369864518518277
+2026,persistent_flow,60,Low capacity / High risk,2,1600,-0.07621352939025439,-0.11545657171900153
+2026,persistent_flow,60,Low capacity / High risk,3,1683,-0.08142282822849674,0.0
+2026,persistent_flow,60,Low capacity / High risk,4,1663,-0.374624715092968,-0.18535973106920486
+2026,persistent_flow,60,Low capacity / High risk,5,1351,-0.22271703330027764,-0.25285732066096567
+All,persistent_flow,300,All,1,67850,0.15830926108411755,0.14755446432905736
+All,persistent_flow,300,All,2,66967,0.09171899658688547,0.08786421592706517
+All,persistent_flow,300,All,3,67520,0.03043680242828267,0.0011359594152937347
+All,persistent_flow,300,All,4,69208,-0.04906401034827871,-0.04565784045817389
+All,persistent_flow,300,All,5,72039,-0.08296504439821172,-0.2168422310623877
+2023,persistent_flow,300,All,1,7335,0.22656058744118257,0.0
+2023,persistent_flow,300,All,2,8648,0.10778605786930477,0.0
+2023,persistent_flow,300,All,3,9187,0.11913402796167341,0.0025826389578140745
+2023,persistent_flow,300,All,4,9498,-0.01875689835619852,-0.005315627019815345
+2023,persistent_flow,300,All,5,9396,0.019260936556249834,-0.0038833420914034713
+2024,persistent_flow,300,All,1,21486,0.19757623847133202,0.45150937105849
+2024,persistent_flow,300,All,2,21044,0.10100201812169064,0.29410025374039306
+2024,persistent_flow,300,All,3,20720,0.2000369975970305,0.14967365543028147
+2024,persistent_flow,300,All,4,20970,-0.03377551752633038,-0.06547518255707917
+2024,persistent_flow,300,All,5,21188,-0.08794376173149848,-0.45711302834648215
+2025,persistent_flow,300,All,1,22058,0.16233136629364342,0.12249197264277026
+2025,persistent_flow,300,All,2,20459,0.12008679345647018,0.11311877529745416
+2025,persistent_flow,300,All,3,20302,-0.11976033549767863,-0.0009996241296550991
+2025,persistent_flow,300,All,4,20777,-0.023555077781767984,-0.0825404885777508
+2025,persistent_flow,300,All,5,21524,-0.17520949521431467,-0.1998486169700076
+2026,persistent_flow,300,All,1,16971,0.07386913665523989,0.08712119974678338
+2026,persistent_flow,300,All,2,16816,0.03732576351697373,0.028904071595052504
+2026,persistent_flow,300,All,3,17311,-0.04348585719270119,0.0
+2026,persistent_flow,300,All,4,17963,-0.11244182786826006,-0.032501606391701736
+2026,persistent_flow,300,All,5,19931,-0.02624720258518877,-0.14522797381344668
+All,persistent_flow,300,High capacity / Low risk,1,6051,0.29424021317492877,0.3745579730503952
+All,persistent_flow,300,High capacity / Low risk,2,4544,0.24357044920265866,0.2563876489220235
+All,persistent_flow,300,High capacity / Low risk,3,4461,0.010637348335468262,-0.059121661015955236
+All,persistent_flow,300,High capacity / Low risk,4,4689,-0.16678808861751346,-0.11940875298983383
+All,persistent_flow,300,High capacity / Low risk,5,6676,-0.18175917518857146,-0.4038951940507588
+2023,persistent_flow,300,High capacity / Low risk,1,634,0.35963005784950125,-0.0016989423240290312
+2023,persistent_flow,300,High capacity / Low risk,2,599,0.33290418833554614,-0.003688955397670904
+2023,persistent_flow,300,High capacity / Low risk,3,574,0.039481943379297446,-0.05598298075093533
+2023,persistent_flow,300,High capacity / Low risk,4,612,-0.3736255373658484,-0.13520725871802108
+2023,persistent_flow,300,High capacity / Low risk,5,754,0.2551292305624754,-0.4638084351573971
+2024,persistent_flow,300,High capacity / Low risk,1,1525,0.29649596205803574,0.7546237453844686
+2024,persistent_flow,300,High capacity / Low risk,2,1261,0.03218590175797117,0.057920471651986605
+2024,persistent_flow,300,High capacity / Low risk,3,1150,-0.054571690216155815,-0.21077418080870475
+2024,persistent_flow,300,High capacity / Low risk,4,1184,0.0443151024657085,-0.1078320288575851
+2024,persistent_flow,300,High capacity / Low risk,5,1650,-0.36673458505468787,-0.7833023746581927
+2025,persistent_flow,300,High capacity / Low risk,1,1803,0.4031262563205016,0.6018712499500479
+2025,persistent_flow,300,High capacity / Low risk,2,1043,0.31334361593981697,0.33697618101067095
+2025,persistent_flow,300,High capacity / Low risk,3,1002,0.143313043052838,-0.18665118812428805
+2025,persistent_flow,300,High capacity / Low risk,4,1117,-0.751422263046291,-0.593951372394741
+2025,persistent_flow,300,High capacity / Low risk,5,1650,0.1381944914292868,0.04065529284350823
+2026,persistent_flow,300,High capacity / Low risk,1,2089,0.17876931113477318,0.18712289807176868
+2026,persistent_flow,300,High capacity / Low risk,2,1641,0.3290497859974761,0.4935317123222464
+2026,persistent_flow,300,High capacity / Low risk,3,1735,-0.032306426493116706,0.0
+2026,persistent_flow,300,High capacity / Low risk,4,1776,0.1314521778399138,0.09210669974704197
+2026,persistent_flow,300,High capacity / Low risk,5,2622,-0.3923343016480158,-0.41029898200000325
+All,persistent_flow,300,High capacity / High risk,1,21428,0.4390810940646133,0.799172646986251
+All,persistent_flow,300,High capacity / High risk,2,29182,0.04994519762013172,0.33924176516170285
+All,persistent_flow,300,High capacity / High risk,3,32375,0.03905678194478935,0.06808453805292697
+All,persistent_flow,300,High capacity / High risk,4,33587,-0.05181358040563289,-0.18174882778185483
+All,persistent_flow,300,High capacity / High risk,5,30042,-0.19889705625244317,-0.5821454298295079
+2023,persistent_flow,300,High capacity / High risk,1,2320,0.6633216749615539,0.821752621319914
+2023,persistent_flow,300,High capacity / High risk,2,4203,0.23177634915133596,0.583196240866177
+2023,persistent_flow,300,High capacity / High risk,3,5187,0.19260612116257364,0.314946397518377
+2023,persistent_flow,300,High capacity / High risk,4,5574,0.06811029293973928,-0.1357768068418484
+2023,persistent_flow,300,High capacity / High risk,5,4969,-0.11884217623828479,-0.4043988124540995
+2024,persistent_flow,300,High capacity / High risk,1,6469,0.48247918155608577,1.1615990824215479
+2024,persistent_flow,300,High capacity / High risk,2,9823,0.09622713307363111,0.618458563588063
+2024,persistent_flow,300,High capacity / High risk,3,10734,0.28110856226608216,0.44586543293525915
+2024,persistent_flow,300,High capacity / High risk,4,11071,-0.041081946701197344,-0.11379777433478071
+2024,persistent_flow,300,High capacity / High risk,5,9449,-0.09786517299383002,-0.4374819511779223
+2025,persistent_flow,300,High capacity / High risk,1,6816,0.42729538847636594,0.4237149452778635
+2025,persistent_flow,300,High capacity / High risk,2,8336,-0.02920379521007911,0.22735439580043876
+2025,persistent_flow,300,High capacity / High risk,3,9092,-0.3040582268694645,-0.22321225144717705
+2025,persistent_flow,300,High capacity / High risk,4,9416,0.01294915117467063,-0.2693759623980013
+2025,persistent_flow,300,High capacity / High risk,5,8810,-0.343702659325793,-0.6225976685099883
+2026,persistent_flow,300,High capacity / High risk,1,5823,0.315322034065688,0.763338135574129
+2026,persistent_flow,300,High capacity / High risk,2,6820,-0.03203101610607627,0.06707813642878076
+2026,persistent_flow,300,High capacity / High risk,3,7362,0.0016970193324271057,-0.046198657249650846
+2026,persistent_flow,300,High capacity / High risk,4,7526,-0.23744624946343917,-0.19752026651700083
+2026,persistent_flow,300,High capacity / High risk,5,6814,-0.21015411534031753,-0.7415378098955526
+All,persistent_flow,300,Low capacity / Low risk,1,35840,-0.007111427886356857,0.0
+All,persistent_flow,300,Low capacity / Low risk,2,27621,0.06089128269143114,0.0
+All,persistent_flow,300,Low capacity / Low risk,3,25036,0.0070749081813322266,0.0008632993846849958
+All,persistent_flow,300,Low capacity / Low risk,4,25278,-0.05678051485484333,-0.0018134316331120124
+All,persistent_flow,300,Low capacity / Low risk,5,30151,0.0538490017565312,-0.009999503775172312
+2023,persistent_flow,300,Low capacity / Low risk,1,3787,-0.04087086265581828,-0.0037198997351244973
+2023,persistent_flow,300,Low capacity / Low risk,2,3084,-0.007503091311567356,-0.003761620119002303
+2023,persistent_flow,300,Low capacity / Low risk,3,2688,0.00919772421484935,0.0
+2023,persistent_flow,300,Low capacity / Low risk,4,2620,-0.02487740250177477,0.0
+2023,persistent_flow,300,Low capacity / Low risk,5,2988,0.19370329988118548,0.008897978385118206
+2024,persistent_flow,300,Low capacity / Low risk,1,12165,0.07911924150420875,0.21374334056812141
+2024,persistent_flow,300,Low capacity / Low risk,2,8495,0.07096990043138267,0.054839071859023994
+2024,persistent_flow,300,Low capacity / Low risk,3,7462,0.06067505622683613,0.0015446075724401065
+2024,persistent_flow,300,Low capacity / Low risk,4,7362,-0.08353857363819667,-0.08433807516825972
+2024,persistent_flow,300,Low capacity / Low risk,5,8788,-0.009710164921783811,-0.3427542723907284
+2025,persistent_flow,300,Low capacity / Low risk,1,12059,-0.05214356558242122,0.0
+2025,persistent_flow,300,Low capacity / Low risk,2,9290,0.140955344690922,0.001174669251710181
+2025,persistent_flow,300,Low capacity / Low risk,3,8356,-0.03455128554450438,0.0009282360859904817
+2025,persistent_flow,300,Low capacity / Low risk,4,8303,0.010122681602146223,0.0
+2025,persistent_flow,300,Low capacity / Low risk,5,9241,-0.026988960988340905,-0.04225498302026126
+2026,persistent_flow,300,Low capacity / Low risk,1,7829,-0.05540706783876975,0.0
+2026,persistent_flow,300,Low capacity / Low risk,2,6752,-0.03070894601871562,0.0
+2026,persistent_flow,300,Low capacity / Low risk,3,6530,-0.0017829722842961208,0.0015503571257336726
+2026,persistent_flow,300,Low capacity / Low risk,4,6993,-0.11999952898102337,-0.0075354183495881
+2026,persistent_flow,300,Low capacity / Low risk,5,9134,0.15103500216138438,-0.0005242288900233677
+All,persistent_flow,300,Low capacity / High risk,1,4524,-0.04322755550503903,0.49924765751902456
+All,persistent_flow,300,Low capacity / High risk,2,5610,0.33819993973284723,0.3295089781751044
+All,persistent_flow,300,Low capacity / High risk,3,5637,0.10444424671226392,0.0
+All,persistent_flow,300,Low capacity / High risk,4,5630,0.11591324765254307,-0.0020177985644956346
+All,persistent_flow,300,Low capacity / High risk,5,5142,-0.07489967711077297,-0.5177490180067106
+2023,persistent_flow,300,Low capacity / High risk,1,594,0.08365003900887005,0.4463575923621879
+2023,persistent_flow,300,Low capacity / High risk,2,761,-0.3059694428716721,-0.059063125930780565
+2023,persistent_flow,300,Low capacity / High risk,3,736,0.07110468320780707,0.0016948965822521495
+2023,persistent_flow,300,Low capacity / High risk,4,690,-0.37334406245742296,-0.12057899493377652
+2023,persistent_flow,300,Low capacity / High risk,5,680,0.01689874854066,-0.3962084449330357
+2024,persistent_flow,300,Low capacity / High risk,1,1324,-0.20761548255158097,0.9442297286989075
+2024,persistent_flow,300,Low capacity / High risk,2,1461,0.3763980526023305,0.7327311985247718
+2024,persistent_flow,300,Low capacity / High risk,3,1368,0.5533800789796192,0.6725221563034484
+2024,persistent_flow,300,Low capacity / High risk,4,1347,0.2607470936919101,0.2533138022687674
+2024,persistent_flow,300,Low capacity / High risk,5,1296,-0.1770931527668361,-0.9720730791112286
+2025,persistent_flow,300,Low capacity / High risk,1,1379,0.41291857860974945,0.8029553860631617
+2025,persistent_flow,300,Low capacity / High risk,2,1788,0.5985442070563001,0.5651773215644249
+2025,persistent_flow,300,Low capacity / High risk,3,1850,0.25678501154130384,0.05684068071437719
+2025,persistent_flow,300,Low capacity / High risk,4,1930,0.08680500154429395,-0.0417972402161564
+2025,persistent_flow,300,Low capacity / High risk,5,1815,-0.3902443650856928,-0.5745751211256557
+2026,persistent_flow,300,Low capacity / High risk,1,1227,-0.4399196457054741,-0.0757722046010117
+2026,persistent_flow,300,Low capacity / High risk,2,1600,0.31876863178621606,0.25275296364253896
+2026,persistent_flow,300,Low capacity / High risk,3,1683,-0.4133434625783989,-0.1972275245510146
+2026,persistent_flow,300,Low capacity / High risk,4,1663,0.23538123824170104,-0.05777200733477682
+2026,persistent_flow,300,Low capacity / High risk,5,1351,0.40057806062554296,-0.2597161249059265
+All,price_flow_divergence,5,All,1,68516,-0.05680430434109658,0.0
+All,price_flow_divergence,5,All,2,68161,-0.0276868956572699,0.0
+All,price_flow_divergence,5,All,3,68510,-0.010134197117536976,0.0
+All,price_flow_divergence,5,All,4,68487,0.0036661391423747063,0.0
+All,price_flow_divergence,5,All,5,69910,0.1243519108337759,0.0
+2023,price_flow_divergence,5,All,1,9103,-0.008086506209202761,0.0
+2023,price_flow_divergence,5,All,2,8296,-0.019066243028882247,0.0
+2023,price_flow_divergence,5,All,3,8491,0.03006794395341035,0.0
+2023,price_flow_divergence,5,All,4,8736,0.012473244586013024,0.0
+2023,price_flow_divergence,5,All,5,9438,0.08649474388993098,0.0
+2024,price_flow_divergence,5,All,1,21300,-0.09446099141874569,0.0
+2024,price_flow_divergence,5,All,2,21003,-0.03431625501829686,0.0
+2024,price_flow_divergence,5,All,3,20757,-0.03583632868284552,0.0
+2024,price_flow_divergence,5,All,4,20800,0.002692058848754132,0.0
+2024,price_flow_divergence,5,All,5,21548,0.1768636648103307,0.0
+2025,price_flow_divergence,5,All,1,20978,-0.039912082376398955,0.0
+2025,price_flow_divergence,5,All,2,21171,-0.02162989797430422,0.0
+2025,price_flow_divergence,5,All,3,21207,0.007196543223327032,0.0
+2025,price_flow_divergence,5,All,4,20943,0.01189676796740211,0.0
+2025,price_flow_divergence,5,All,5,20821,0.1130961767506119,0.0
+2026,price_flow_divergence,5,All,1,17135,-0.05655660746430235,0.0
+2026,price_flow_divergence,5,All,2,17691,-0.03110745964412882,0.0
+2026,price_flow_divergence,5,All,3,18055,-0.01984841729704444,0.0
+2026,price_flow_divergence,5,All,4,18008,-0.009053322348677345,0.0
+2026,price_flow_divergence,5,All,5,18103,0.09452968834439654,0.0
+All,price_flow_divergence,5,High capacity / Low risk,1,4111,-0.08168660234083802,0.0
+All,price_flow_divergence,5,High capacity / Low risk,2,5795,-0.00774433254872276,0.0
+All,price_flow_divergence,5,High capacity / Low risk,3,6140,-0.02601168641789967,0.0
+All,price_flow_divergence,5,High capacity / Low risk,4,5986,0.03093957857183578,0.0
+All,price_flow_divergence,5,High capacity / Low risk,5,4389,0.09123825275624793,0.0
+2023,price_flow_divergence,5,High capacity / Low risk,1,562,0.0006180867583148814,0.0
+2023,price_flow_divergence,5,High capacity / Low risk,2,611,0.02580797249748713,0.0
+2023,price_flow_divergence,5,High capacity / Low risk,3,725,0.010005982682497399,0.0
+2023,price_flow_divergence,5,High capacity / Low risk,4,690,0.007791973655241044,0.0
+2023,price_flow_divergence,5,High capacity / Low risk,5,585,0.0353883516401889,0.0
+2024,price_flow_divergence,5,High capacity / Low risk,1,978,0.03857034649855565,0.0
+2024,price_flow_divergence,5,High capacity / Low risk,2,1520,-0.030817364898204806,0.0
+2024,price_flow_divergence,5,High capacity / Low risk,3,1659,-0.03077331875872529,0.0
+2024,price_flow_divergence,5,High capacity / Low risk,4,1565,0.04209653405596348,0.0
+2024,price_flow_divergence,5,High capacity / Low risk,5,1048,0.04414864447273149,0.0
+2025,price_flow_divergence,5,High capacity / Low risk,1,1079,0.009020075699200132,0.0
+2025,price_flow_divergence,5,High capacity / Low risk,2,1528,0.02992996105220872,0.0
+2025,price_flow_divergence,5,High capacity / Low risk,3,1446,-0.009756704276406116,0.0
+2025,price_flow_divergence,5,High capacity / Low risk,4,1481,0.0717254136820911,0.0
+2025,price_flow_divergence,5,High capacity / Low risk,5,1081,0.0692247286423184,0.0
+2026,price_flow_divergence,5,High capacity / Low risk,1,1492,-0.2571149112174145,0.0
+2026,price_flow_divergence,5,High capacity / Low risk,2,2136,-0.027873438276365483,0.0
+2026,price_flow_divergence,5,High capacity / Low risk,3,2310,-0.04407141205467797,0.0
+2026,price_flow_divergence,5,High capacity / Low risk,4,2250,0.0034317520213924127,0.0
+2026,price_flow_divergence,5,High capacity / Low risk,5,1675,0.15441360869724943,0.0
+All,price_flow_divergence,5,High capacity / High risk,1,38569,-0.05689523698571075,0.0
+All,price_flow_divergence,5,High capacity / High risk,2,22024,-0.03248783011201471,0.0
+All,price_flow_divergence,5,High capacity / High risk,3,22208,-0.0012522199927246706,0.0
+All,price_flow_divergence,5,High capacity / High risk,4,23416,-0.012168550286459377,0.0
+All,price_flow_divergence,5,High capacity / High risk,5,40397,0.1923552090934274,0.0
+2023,price_flow_divergence,5,High capacity / High risk,1,5426,0.0028910943794648847,0.0
+2023,price_flow_divergence,5,High capacity / High risk,2,3375,-0.00882029994951948,0.0
+2023,price_flow_divergence,5,High capacity / High risk,3,3549,0.05730702622037936,0.0
+2023,price_flow_divergence,5,High capacity / High risk,4,3878,-0.028582404498671898,0.0
+2023,price_flow_divergence,5,High capacity / High risk,5,6025,0.1089370862151088,0.0
+2024,price_flow_divergence,5,High capacity / High risk,1,13050,-0.11418403833585902,0.0
+2024,price_flow_divergence,5,High capacity / High risk,2,6997,-0.044713208306795815,0.0
+2024,price_flow_divergence,5,High capacity / High risk,3,6648,-0.04800888632843885,0.0
+2024,price_flow_divergence,5,High capacity / High risk,4,7311,0.001323749845586992,0.0
+2024,price_flow_divergence,5,High capacity / High risk,5,13540,0.2728135586300037,0.0
+2025,price_flow_divergence,5,High capacity / High risk,1,10920,-0.054960865514216264,0.0
+2025,price_flow_divergence,5,High capacity / High risk,2,6457,-0.029955858345546083,0.0
+2025,price_flow_divergence,5,High capacity / High risk,3,6615,0.010190454745279886,0.0
+2025,price_flow_divergence,5,High capacity / High risk,4,6876,-0.013394996476404153,0.0
+2025,price_flow_divergence,5,High capacity / High risk,5,11602,0.19735428356956428,0.0
+2026,price_flow_divergence,5,High capacity / High risk,1,9173,-0.013060625935533888,0.0
+2026,price_flow_divergence,5,High capacity / High risk,2,5195,-0.034544785793559595,0.0
+2026,price_flow_divergence,5,High capacity / High risk,3,5396,0.0038104671083912726,0.0
+2026,price_flow_divergence,5,High capacity / High risk,4,5351,-0.01713140501050545,0.0
+2026,price_flow_divergence,5,High capacity / High risk,5,9230,0.12249484891406509,0.0
+All,price_flow_divergence,5,Low capacity / Low risk,1,20773,-0.05096515269736594,0.0
+All,price_flow_divergence,5,Low capacity / Low risk,2,34846,-0.02732520771454893,0.0
+All,price_flow_divergence,5,Low capacity / Low risk,3,34619,-0.005928969238503944,0.0
+All,price_flow_divergence,5,Low capacity / Low risk,4,33626,0.013522191998143033,0.0
+All,price_flow_divergence,5,Low capacity / Low risk,5,20062,0.0193988901972736,0.0
+2023,price_flow_divergence,5,Low capacity / Low risk,1,2585,-0.0291063536905129,0.0
+2023,price_flow_divergence,5,Low capacity / Low risk,2,3490,-0.022191880726270687,0.0
+2023,price_flow_divergence,5,Low capacity / Low risk,3,3393,0.01731267718208579,0.0
+2023,price_flow_divergence,5,Low capacity / Low risk,4,3387,0.04803233246323598,0.0
+2023,price_flow_divergence,5,Low capacity / Low risk,5,2312,0.04248315933156202,0.0
+2024,price_flow_divergence,5,Low capacity / Low risk,1,5997,-0.08278474054716743,0.0
+2024,price_flow_divergence,5,Low capacity / Low risk,2,11059,-0.03407123100198304,0.0
+2024,price_flow_divergence,5,Low capacity / Low risk,3,11017,-0.021968056577714765,0.0
+2024,price_flow_divergence,5,Low capacity / Low risk,4,10515,0.0023667121216425922,0.0
+2024,price_flow_divergence,5,Low capacity / Low risk,5,5684,0.003770694098636772,0.0
+2025,price_flow_divergence,5,Low capacity / Low risk,1,7253,-0.037783067805979245,0.0
+2025,price_flow_divergence,5,Low capacity / Low risk,2,11439,-0.020039544495865324,0.0
+2025,price_flow_divergence,5,Low capacity / Low risk,3,11330,0.0138767737556451,0.0
+2025,price_flow_divergence,5,Low capacity / Low risk,4,10782,0.02979129238933716,0.0
+2025,price_flow_divergence,5,Low capacity / Low risk,5,6445,-0.002684270428840947,0.0
+2026,price_flow_divergence,5,Low capacity / Low risk,1,4938,-0.043126470804835206,0.0
+2026,price_flow_divergence,5,Low capacity / Low risk,2,8858,-0.030333984098820686,0.0
+2026,price_flow_divergence,5,Low capacity / Low risk,3,8879,-0.020182302858583235,0.0
+2026,price_flow_divergence,5,Low capacity / Low risk,4,8942,-0.006048308479571449,0.0
+2026,price_flow_divergence,5,Low capacity / Low risk,5,5621,0.05102774745069562,0.0
+All,price_flow_divergence,5,Low capacity / High risk,1,5056,-0.05994455120794477,0.0
+All,price_flow_divergence,5,Low capacity / High risk,2,5481,-0.03218035202781824,0.0
+All,price_flow_divergence,5,Low capacity / High risk,3,5522,-0.0534122600421991,0.0
+All,price_flow_divergence,5,Low capacity / High risk,4,5442,-0.018820657120530482,0.0
+All,price_flow_divergence,5,Low capacity / High risk,5,5042,0.02479071256695744,0.0
+2023,price_flow_divergence,5,Low capacity / High risk,1,528,-0.02727703859634174,0.0
+2023,price_flow_divergence,5,Low capacity / High risk,2,819,-0.08146690705440326,0.0
+2023,price_flow_divergence,5,Low capacity / High risk,3,820,-0.00976236995405557,0.0
+2023,price_flow_divergence,5,Low capacity / High risk,4,780,0.07020322267448974,0.0
+2023,price_flow_divergence,5,Low capacity / High risk,5,514,0.07896629218467338,0.0
+2024,price_flow_divergence,5,Low capacity / High risk,1,1272,-0.049657157347064336,0.0
+2024,price_flow_divergence,5,Low capacity / High risk,2,1424,0.011561867334091367,0.0
+2024,price_flow_divergence,5,Low capacity / High risk,3,1424,-0.09236787197762504,0.0
+2024,price_flow_divergence,5,Low capacity / High risk,4,1403,-0.0315664187483255,0.0
+2024,price_flow_divergence,5,Low capacity / High risk,5,1273,0.03679534378837081,0.0
+2025,price_flow_divergence,5,Low capacity / High risk,1,1725,0.015770966052449268,0.0
+2025,price_flow_divergence,5,Low capacity / High risk,2,1741,-0.0462715419397237,0.0
+2025,price_flow_divergence,5,Low capacity / High risk,3,1812,-0.03198656346952959,0.0
+2025,price_flow_divergence,5,Low capacity / High risk,4,1798,-0.047938677227384645,0.0
+2025,price_flow_divergence,5,Low capacity / High risk,5,1686,0.0030987654730885703,0.0
+2026,price_flow_divergence,5,Low capacity / High risk,1,1531,-0.16506752895069204,0.0
+2026,price_flow_divergence,5,Low capacity / High risk,2,1497,-0.030437179127323126,0.0
+2026,price_flow_divergence,5,Low capacity / High risk,3,1466,-0.06647056881839852,0.0
+2026,price_flow_divergence,5,Low capacity / High risk,4,1461,-0.01827453975173891,0.0
+2026,price_flow_divergence,5,Low capacity / High risk,5,1569,0.02061256045216952,0.0
+All,price_flow_divergence,15,All,1,68516,-0.05531034555554084,0.0
+All,price_flow_divergence,15,All,2,68161,-0.008120487425360574,0.0
+All,price_flow_divergence,15,All,3,68510,0.0007780830737966693,0.0
+All,price_flow_divergence,15,All,4,68487,0.0064546188951735296,0.0
+All,price_flow_divergence,15,All,5,69910,0.15444637920752258,0.0
+2023,price_flow_divergence,15,All,1,9103,-0.022535361006323893,0.0
+2023,price_flow_divergence,15,All,2,8296,0.0022194607627632023,0.0
+2023,price_flow_divergence,15,All,3,8491,0.03837424206802752,0.0
+2023,price_flow_divergence,15,All,4,8736,0.05819105254313358,0.0
+2023,price_flow_divergence,15,All,5,9438,0.15378901363649666,0.0
+2024,price_flow_divergence,15,All,1,21300,-0.064167889459746,0.0
+2024,price_flow_divergence,15,All,2,21003,-0.0025266474481452695,0.0
+2024,price_flow_divergence,15,All,3,20757,-0.005563222720150363,0.0
+2024,price_flow_divergence,15,All,4,20800,0.017520622783935742,0.0
+2024,price_flow_divergence,15,All,5,21548,0.2090460953070201,0.0
+2025,price_flow_divergence,15,All,1,20978,-0.03031707402190489,0.0
+2025,price_flow_divergence,15,All,2,21171,-0.0034788952470433316,0.0
+2025,price_flow_divergence,15,All,3,21207,0.006713701322584794,0.0
+2025,price_flow_divergence,15,All,4,20943,-0.00013152051447229537,0.0
+2025,price_flow_divergence,15,All,5,20821,0.1380389866591742,0.0
+2026,price_flow_divergence,15,All,1,17135,-0.09231027840786463,0.0
+2026,price_flow_divergence,15,All,2,17691,-0.025165017368115786,0.0
+2026,price_flow_divergence,15,All,3,18055,-0.01658437374465281,0.0
+2026,price_flow_divergence,15,All,4,18008,-0.023765774684270102,0.0
+2026,price_flow_divergence,15,All,5,18103,0.10866987000996049,0.0
+All,price_flow_divergence,15,High capacity / Low risk,1,4111,-0.12173944017597806,0.0
+All,price_flow_divergence,15,High capacity / Low risk,2,5795,0.014385739537213501,0.0
+All,price_flow_divergence,15,High capacity / Low risk,3,6140,-0.01561987689078175,0.0
+All,price_flow_divergence,15,High capacity / Low risk,4,5986,0.03555521437499243,0.0
+All,price_flow_divergence,15,High capacity / Low risk,5,4389,0.14094537526421588,0.0
+2023,price_flow_divergence,15,High capacity / Low risk,1,562,-0.010888650531496971,0.0
+2023,price_flow_divergence,15,High capacity / Low risk,2,611,0.0970146055104657,0.0
+2023,price_flow_divergence,15,High capacity / Low risk,3,725,0.024802578678764137,0.0
+2023,price_flow_divergence,15,High capacity / Low risk,4,690,0.09811707755522049,0.0
+2023,price_flow_divergence,15,High capacity / Low risk,5,585,0.09738238204932792,0.0
+2024,price_flow_divergence,15,High capacity / Low risk,1,978,0.059592724720890826,0.0
+2024,price_flow_divergence,15,High capacity / Low risk,2,1520,-0.005549247780571754,0.0
+2024,price_flow_divergence,15,High capacity / Low risk,3,1659,-0.06216009808475212,0.0
+2024,price_flow_divergence,15,High capacity / Low risk,4,1565,0.03217892605580817,0.0
+2024,price_flow_divergence,15,High capacity / Low risk,5,1048,-0.019933884892461697,0.0
+2025,price_flow_divergence,15,High capacity / Low risk,1,1079,0.10165987844373574,0.0
+2025,price_flow_divergence,15,High capacity / Low risk,2,1528,0.1330304162403009,0.0
+2025,price_flow_divergence,15,High capacity / Low risk,3,1446,0.009129563918210841,0.0
+2025,price_flow_divergence,15,High capacity / Low risk,4,1481,0.0939103041987288,0.0
+2025,price_flow_divergence,15,High capacity / Low risk,5,1081,0.1894305917433221,0.0
+2026,price_flow_divergence,15,High capacity / Low risk,1,1492,-0.4439169641974307,-0.0012862010723191193
+2026,price_flow_divergence,15,High capacity / Low risk,2,2136,-0.079937351468845,0.0
+2026,price_flow_divergence,15,High capacity / Low risk,3,2310,-0.010374744742265418,0.0
+2026,price_flow_divergence,15,High capacity / Low risk,4,2250,-0.019692644471135362,0.0
+2026,price_flow_divergence,15,High capacity / Low risk,5,1675,0.22552644789764498,0.0
+All,price_flow_divergence,15,High capacity / High risk,1,38569,-0.0573489786489365,0.0
+All,price_flow_divergence,15,High capacity / High risk,2,22024,0.023328309009108827,0.0
+All,price_flow_divergence,15,High capacity / High risk,3,22208,0.003195593691670182,0.0
+All,price_flow_divergence,15,High capacity / High risk,4,23416,-0.02652667680237088,0.0
+All,price_flow_divergence,15,High capacity / High risk,5,40397,0.22913948743618887,0.0012103396662974338
+2023,price_flow_divergence,15,High capacity / High risk,1,5426,-0.004615120358424951,0.0
+2023,price_flow_divergence,15,High capacity / High risk,2,3375,0.030495400624862487,0.0
+2023,price_flow_divergence,15,High capacity / High risk,3,3549,0.07703030481003059,0.0
+2023,price_flow_divergence,15,High capacity / High risk,4,3878,-0.009288296896373909,0.0
+2023,price_flow_divergence,15,High capacity / High risk,5,6025,0.1822392890619697,0.0
+2024,price_flow_divergence,15,High capacity / High risk,1,13050,-0.0844287496318027,0.0
+2024,price_flow_divergence,15,High capacity / High risk,2,6997,0.044490212916763104,0.0
+2024,price_flow_divergence,15,High capacity / High risk,3,6648,-0.006821485950296503,0.0
+2024,price_flow_divergence,15,High capacity / High risk,4,7311,-0.01847393796300092,0.0
+2024,price_flow_divergence,15,High capacity / High risk,5,13540,0.332231378999174,0.10032490082316473
+2025,price_flow_divergence,15,High capacity / High risk,1,10920,-0.05796742589627234,0.0
+2025,price_flow_divergence,15,High capacity / High risk,2,6457,0.0058902843163665215,0.0
+2025,price_flow_divergence,15,High capacity / High risk,3,6615,-0.03483666204331069,0.0
+2025,price_flow_divergence,15,High capacity / High risk,4,6876,-0.038764471927488234,0.0
+2025,price_flow_divergence,15,High capacity / High risk,5,11602,0.20413763575869165,0.0
+2026,price_flow_divergence,15,High capacity / High risk,1,9173,-0.049280676001711356,-0.0012535309632154034
+2026,price_flow_divergence,15,High capacity / High risk,2,5195,0.011843910471286218,0.0
+2026,price_flow_divergence,15,High capacity / High risk,3,5396,0.013599138426220184,0.0
+2026,price_flow_divergence,15,High capacity / High risk,4,5351,-0.03429661357115858,0.0
+2026,price_flow_divergence,15,High capacity / High risk,5,9230,0.13994999302710687,0.0
+All,price_flow_divergence,15,Low capacity / Low risk,1,20773,-0.055537111755672074,0.0
+All,price_flow_divergence,15,Low capacity / Low risk,2,34846,-0.028687752905867163,0.0
+All,price_flow_divergence,15,Low capacity / Low risk,3,34619,0.005335669507559119,0.0
+All,price_flow_divergence,15,Low capacity / Low risk,4,33626,0.031315878167434294,0.0
+All,price_flow_divergence,15,Low capacity / Low risk,5,20062,0.04001889144952651,0.0
+2023,price_flow_divergence,15,Low capacity / Low risk,1,2585,-0.06252499617164613,0.0
+2023,price_flow_divergence,15,Low capacity / Low risk,2,3490,-0.018420042634340206,0.0
+2023,price_flow_divergence,15,Low capacity / Low risk,3,3393,0.016297515909251582,0.0
+2023,price_flow_divergence,15,Low capacity / Low risk,4,3387,0.11500685590137108,0.0
+2023,price_flow_divergence,15,Low capacity / Low risk,5,2312,0.08271170095862478,0.0
+2024,price_flow_divergence,15,Low capacity / Low risk,1,5997,-0.08763595340896244,0.0
+2024,price_flow_divergence,15,Low capacity / Low risk,2,11059,-0.023264942440835865,0.0
+2024,price_flow_divergence,15,Low capacity / Low risk,3,11017,0.00892204609894936,0.0
+2024,price_flow_divergence,15,Low capacity / Low risk,4,10515,0.05211878547010616,0.0
+2024,price_flow_divergence,15,Low capacity / Low risk,5,5684,0.0140373527279718,0.0
+2025,price_flow_divergence,15,Low capacity / Low risk,1,7253,-0.037808935385251846,0.0
+2025,price_flow_divergence,15,Low capacity / Low risk,2,11439,-0.03427158764617867,0.0
+2025,price_flow_divergence,15,Low capacity / Low risk,3,11330,0.027891129229887426,0.0
+2025,price_flow_divergence,15,Low capacity / Low risk,4,10782,0.025714355159315923,0.0
+2025,price_flow_divergence,15,Low capacity / Low risk,5,6445,0.02239433054716838,0.0
+2026,price_flow_divergence,15,Low capacity / Low risk,1,4938,-0.038935659468224235,0.0
+2026,price_flow_divergence,15,Low capacity / Low risk,2,8858,-0.0322925942002888,0.0
+2026,price_flow_divergence,15,Low capacity / Low risk,3,8879,-0.03208498759372126,0.0
+2026,price_flow_divergence,15,Low capacity / Low risk,4,8942,-0.018092340441255756,0.0
+2026,price_flow_divergence,15,Low capacity / Low risk,5,5621,0.06893965030453096,0.0
+All,price_flow_divergence,15,Low capacity / High risk,1,5056,0.013874998782646005,0.0
+All,price_flow_divergence,15,Low capacity / High risk,2,5481,-0.02815634992313376,0.0
+All,price_flow_divergence,15,Low capacity / High risk,3,5522,-0.017706915986879044,0.0
+All,price_flow_divergence,15,Low capacity / High risk,4,5442,-0.03671790648994984,0.0
+All,price_flow_divergence,15,Low capacity / High risk,5,5042,0.021250472448990504,0.0
+2023,price_flow_divergence,15,Low capacity / High risk,1,528,-0.023399467293958507,0.0
+2023,price_flow_divergence,15,Low capacity / High risk,2,819,-0.09706874944331434,0.0
+2023,price_flow_divergence,15,Low capacity / High risk,3,820,-0.01600981773418144,0.0
+2023,price_flow_divergence,15,Low capacity / High risk,4,780,0.11805197495691512,0.0
+2023,price_flow_divergence,15,Low capacity / High risk,5,514,0.19808982904596995,0.0
+2024,price_flow_divergence,15,Low capacity / High risk,1,1272,0.1594845017886543,-0.0014753284161287546
+2024,price_flow_divergence,15,Low capacity / High risk,2,1424,-0.07029443824147534,0.0
+2024,price_flow_divergence,15,Low capacity / High risk,3,1424,-0.04765355764981581,0.0
+2024,price_flow_divergence,15,Low capacity / High risk,4,1403,-0.07276522348554626,0.0
+2024,price_flow_divergence,15,Low capacity / High risk,5,1273,-0.042839110172656784,0.0
+2025,price_flow_divergence,15,Low capacity / High risk,1,1725,0.09111035235812281,0.0
+2025,price_flow_divergence,15,Low capacity / High risk,2,1741,0.044834343307410617,0.0
+2025,price_flow_divergence,15,Low capacity / High risk,3,1812,0.02489777922319755,0.0
+2025,price_flow_divergence,15,Low capacity / High risk,4,1798,-0.08325848029805967,0.0
+2025,price_flow_divergence,15,Low capacity / High risk,5,1686,0.09127915045177945,0.00040650408163589663
+2026,price_flow_divergence,15,Low capacity / High risk,1,1531,-0.1812689297953375,-0.0015218380348158223
+2026,price_flow_divergence,15,Low capacity / High risk,2,1497,-0.03525915816764372,0.0
+2026,price_flow_divergence,15,Low capacity / High risk,3,1466,-0.04222759167572548,0.0
+2026,price_flow_divergence,15,Low capacity / High risk,4,1461,-0.02745450476288029,0.0
+2026,price_flow_divergence,15,Low capacity / High risk,5,1569,-0.05993355669453562,0.0
+All,price_flow_divergence,30,All,1,68516,-0.059001376432141095,0.0
+All,price_flow_divergence,30,All,2,68161,-0.008996286423751361,0.0
+All,price_flow_divergence,30,All,3,68510,0.012356072810539761,0.0
+All,price_flow_divergence,30,All,4,68487,-0.0018418467260017338,0.0
+All,price_flow_divergence,30,All,5,69910,0.13778682406763734,0.0
+2023,price_flow_divergence,30,All,1,9103,-0.06649829047298116,0.0
+2023,price_flow_divergence,30,All,2,8296,-0.03989904959113547,0.0
+2023,price_flow_divergence,30,All,3,8491,0.03880227701736854,0.0
+2023,price_flow_divergence,30,All,4,8736,0.04020329199111869,0.0
+2023,price_flow_divergence,30,All,5,9438,0.16124803606534935,0.0
+2024,price_flow_divergence,30,All,1,21300,-0.07451966087357319,-0.0005023189300372181
+2024,price_flow_divergence,30,All,2,21003,0.02034494861572685,0.0
+2024,price_flow_divergence,30,All,3,20757,0.014224252201409727,0.0
+2024,price_flow_divergence,30,All,4,20800,0.03126047953883069,0.0
+2024,price_flow_divergence,30,All,5,21548,0.16162744607015636,0.0014601566788792742
+2025,price_flow_divergence,30,All,1,20978,0.016146949471377875,0.0
+2025,price_flow_divergence,30,All,2,21171,-0.005948017973357451,0.0
+2025,price_flow_divergence,30,All,3,21207,0.036988305645505266,0.0
+2025,price_flow_divergence,30,All,4,20943,-0.0014253597395153012,0.0
+2025,price_flow_divergence,30,All,5,20821,0.15585605137718142,0.0
+2026,price_flow_divergence,30,All,1,17135,-0.1277307440240729,0.0
+2026,price_flow_divergence,30,All,2,17691,-0.03298698947393686,0.0
+2026,price_flow_divergence,30,All,3,18055,-0.031161417151663786,0.0
+2026,price_flow_divergence,30,All,4,18008,-0.060957639990065704,0.0
+2026,price_flow_divergence,30,All,5,18103,0.07639567212836199,0.0
+All,price_flow_divergence,30,High capacity / Low risk,1,4111,-0.12539031578335952,-0.0008451797597014526
+All,price_flow_divergence,30,High capacity / Low risk,2,5795,0.025518746341353014,0.0
+All,price_flow_divergence,30,High capacity / Low risk,3,6140,0.01441743058942268,0.0
+All,price_flow_divergence,30,High capacity / Low risk,4,5986,0.017745713908732037,0.0
+All,price_flow_divergence,30,High capacity / Low risk,5,4389,0.10622249333993505,0.0
+2023,price_flow_divergence,30,High capacity / Low risk,1,562,0.05709834615757442,-0.002290178785188722
+2023,price_flow_divergence,30,High capacity / Low risk,2,611,0.06737014844251152,0.0
+2023,price_flow_divergence,30,High capacity / Low risk,3,725,0.06346774174589227,0.0
+2023,price_flow_divergence,30,High capacity / Low risk,4,690,0.09656240759066909,0.0
+2023,price_flow_divergence,30,High capacity / Low risk,5,585,0.04767962429321118,0.0
+2024,price_flow_divergence,30,High capacity / Low risk,1,978,0.03405876056085099,0.0
+2024,price_flow_divergence,30,High capacity / Low risk,2,1520,0.020005357722388734,0.0
+2024,price_flow_divergence,30,High capacity / Low risk,3,1659,-0.009512213010794059,0.0
+2024,price_flow_divergence,30,High capacity / Low risk,4,1565,-0.008582987832578192,0.0
+2024,price_flow_divergence,30,High capacity / Low risk,5,1048,-0.10213091892407773,0.0
+2025,price_flow_divergence,30,High capacity / Low risk,1,1079,0.18411072527256114,0.0
+2025,price_flow_divergence,30,High capacity / Low risk,2,1528,0.12996041305204448,0.0
+2025,price_flow_divergence,30,High capacity / Low risk,3,1446,0.03235074661894299,0.0
+2025,price_flow_divergence,30,High capacity / Low risk,4,1481,0.04025919267567566,0.0
+2025,price_flow_divergence,30,High capacity / Low risk,5,1081,0.1522295542732335,0.0008310687059584528
+2026,price_flow_divergence,30,High capacity / Low risk,1,1492,-0.522475736677985,-0.2615134316965289
+2026,price_flow_divergence,30,High capacity / Low risk,2,2136,-0.05724235979952649,0.0
+2026,price_flow_divergence,30,High capacity / Low risk,3,2310,0.004982897327791837,0.0
+2026,price_flow_divergence,30,High capacity / Low risk,4,2250,-0.0029305360775922257,0.0
+2026,price_flow_divergence,30,High capacity / Low risk,5,1675,0.22733790920627733,0.001155748760964727
+All,price_flow_divergence,30,High capacity / High risk,1,38569,-0.043234108275325714,-0.0013982338498674542
+All,price_flow_divergence,30,High capacity / High risk,2,22024,0.023749639006790217,0.0
+All,price_flow_divergence,30,High capacity / High risk,3,22208,0.019539916031050243,0.0
+All,price_flow_divergence,30,High capacity / High risk,4,23416,-0.05861997824985057,0.0
+All,price_flow_divergence,30,High capacity / High risk,5,40397,0.20466519463371247,0.06352368204758684
+2023,price_flow_divergence,30,High capacity / High risk,1,5426,-0.05598774869948894,0.0
+2023,price_flow_divergence,30,High capacity / High risk,2,3375,0.015454631137699208,0.0
+2023,price_flow_divergence,30,High capacity / High risk,3,3549,0.05689463797260333,0.0
+2023,price_flow_divergence,30,High capacity / High risk,4,3878,-0.07439548922398818,0.0
+2023,price_flow_divergence,30,High capacity / High risk,5,6025,0.18179048149101634,0.0033799947235427924
+2024,price_flow_divergence,30,High capacity / High risk,1,13050,-0.0693568228545039,0.0
+2024,price_flow_divergence,30,High capacity / High risk,2,6997,0.05634167896512573,0.0
+2024,price_flow_divergence,30,High capacity / High risk,3,6648,0.0372660261375409,0.0
+2024,price_flow_divergence,30,High capacity / High risk,4,7311,-0.00937743804312766,0.0
+2024,price_flow_divergence,30,High capacity / High risk,5,13540,0.2632577167442928,0.28374863554530855
+2025,price_flow_divergence,30,High capacity / High risk,1,10920,0.036235106940227406,0.0
+2025,price_flow_divergence,30,High capacity / High risk,2,6457,-0.008447751145645905,0.0
+2025,price_flow_divergence,30,High capacity / High risk,3,6615,-0.004830373302983395,0.0
+2025,price_flow_divergence,30,High capacity / High risk,4,6876,-0.04568714215467331,0.0
+2025,price_flow_divergence,30,High capacity / High risk,5,11602,0.2355503388537968,0.0009008679340843078
+2026,price_flow_divergence,30,High capacity / High risk,1,9173,-0.09313066904650805,-0.14470675735374952
+2026,price_flow_divergence,30,High capacity / High risk,2,5195,0.02526026387377552,-0.0051936774257006465
+2026,price_flow_divergence,30,High capacity / High risk,3,5396,0.003008110209350932,0.0
+2026,price_flow_divergence,30,High capacity / High risk,4,5351,-0.13108511764138195,0.0
+2026,price_flow_divergence,30,High capacity / High risk,5,9230,0.09482206939710022,0.06294422451444959
+All,price_flow_divergence,30,Low capacity / Low risk,1,20773,-0.08883388315611071,0.0
+All,price_flow_divergence,30,Low capacity / Low risk,2,34846,-0.03253708495917891,0.0
+All,price_flow_divergence,30,Low capacity / Low risk,3,34619,0.01284534566647816,0.0
+All,price_flow_divergence,30,Low capacity / Low risk,4,33626,0.04226627183743876,0.0
+All,price_flow_divergence,30,Low capacity / Low risk,5,20062,0.0502718208000909,0.0
+2023,price_flow_divergence,30,Low capacity / Low risk,1,2585,-0.11599107407037433,0.0
+2023,price_flow_divergence,30,Low capacity / Low risk,2,3490,-0.07010930467123545,0.0
+2023,price_flow_divergence,30,Low capacity / Low risk,3,3393,0.03000495624018272,0.0
+2023,price_flow_divergence,30,Low capacity / Low risk,4,3387,0.14293005403260137,0.0
+2023,price_flow_divergence,30,Low capacity / Low risk,5,2312,0.13533455824138996,0.0
+2024,price_flow_divergence,30,Low capacity / Low risk,1,5997,-0.14224632947006766,-0.0014225162838029683
+2024,price_flow_divergence,30,Low capacity / Low risk,2,11059,-0.0024080766953050096,0.0
+2024,price_flow_divergence,30,Low capacity / Low risk,3,11017,-0.003803601641515927,0.0
+2024,price_flow_divergence,30,Low capacity / Low risk,4,10515,0.08103259655336437,0.0
+2024,price_flow_divergence,30,Low capacity / Low risk,5,5684,-0.0010718944240930414,0.0
+2025,price_flow_divergence,30,Low capacity / Low risk,1,7253,-0.059896974261299696,0.0
+2025,price_flow_divergence,30,Low capacity / Low risk,2,11439,-0.03164882901944651,0.0
+2025,price_flow_divergence,30,Low capacity / Low risk,3,11330,0.0641110123487167,0.0
+2025,price_flow_divergence,30,Low capacity / Low risk,4,10782,0.0453992725262719,0.0
+2025,price_flow_divergence,30,Low capacity / Low risk,5,6445,0.05051701531807858,0.0
+2026,price_flow_divergence,30,Low capacity / Low risk,1,4938,-0.05225300449185261,0.0
+2026,price_flow_divergence,30,Low capacity / Low risk,2,8858,-0.05649626482931925,0.0
+2026,price_flow_divergence,30,Low capacity / Low risk,3,8879,-0.038471369019203956,0.0
+2026,price_flow_divergence,30,Low capacity / Low risk,4,8942,-0.045226028331424244,0.0
+2026,price_flow_divergence,30,Low capacity / Low risk,5,5621,0.06692230108857113,0.0
+All,price_flow_divergence,30,Low capacity / High risk,1,5056,-0.003168000456411986,-0.001072044774356315
+All,price_flow_divergence,30,Low capacity / High risk,2,5481,-0.02745061656401636,0.0
+All,price_flow_divergence,30,Low capacity / High risk,3,5522,-0.022332982464340727,0.0
+All,price_flow_divergence,30,Low capacity / High risk,4,5442,-0.04908474571299615,0.0
+All,price_flow_divergence,30,Low capacity / High risk,5,5042,-0.02303406642386765,0.0009089321603980858
+2023,price_flow_divergence,30,Low capacity / High risk,1,528,-0.06400901098628697,0.0
+2023,price_flow_divergence,30,Low capacity / High risk,2,819,-0.2193417978899329,0.0
+2023,price_flow_divergence,30,Low capacity / High risk,3,820,-0.016963671619111366,0.0
+2023,price_flow_divergence,30,Low capacity / High risk,4,780,0.12041282863531177,0.0
+2023,price_flow_divergence,30,Low capacity / High risk,5,514,0.1601852345811774,0.0
+2024,price_flow_divergence,30,Low capacity / High risk,1,1272,0.11370140122443753,-0.001691887987957527
+2024,price_flow_divergence,30,Low capacity / High risk,2,1424,0.02045818107090809,0.0005010319496944808
+2024,price_flow_divergence,30,Low capacity / High risk,3,1424,0.07136468133046807,0.0016242088551914602
+2024,price_flow_divergence,30,Low capacity / High risk,4,1403,-0.08575115846480484,0.0
+2024,price_flow_divergence,30,Low capacity / High risk,5,1273,0.024496230363594416,0.17589230580653364
+2025,price_flow_divergence,30,Low capacity / High risk,1,1725,0.10131426762511794,0.0008799532182111396
+2025,price_flow_divergence,30,Low capacity / High risk,2,1741,0.05327708111199209,0.0
+2025,price_flow_divergence,30,Low capacity / High risk,3,1812,0.023677283907628296,0.0
+2025,price_flow_divergence,30,Low capacity / High risk,4,1798,-0.14153404981998793,0.0
+2025,price_flow_divergence,30,Low capacity / High risk,5,1686,0.01102224878842702,0.0
+2026,price_flow_divergence,30,Low capacity / High risk,1,1531,-0.19700584357783954,-0.1875514914146641
+2026,price_flow_divergence,30,Low capacity / High risk,2,1497,-0.061926349349679326,0.0
+2026,price_flow_divergence,30,Low capacity / High risk,3,1466,-0.17321900620438418,-0.0012523693084106804
+2026,price_flow_divergence,30,Low capacity / High risk,4,1461,0.00940855879314945,0.0
+2026,price_flow_divergence,30,Low capacity / High risk,5,1569,-0.1582155425073357,0.0
+All,price_flow_divergence,60,All,1,68516,-0.09385756786463215,-0.001006412266986094
+All,price_flow_divergence,60,All,2,68161,-0.03566887912541218,0.0
+All,price_flow_divergence,60,All,3,68510,0.0011875334374006788,0.0
+All,price_flow_divergence,60,All,4,68487,-0.02941116012322242,0.0
+All,price_flow_divergence,60,All,5,69910,0.1300335918925791,0.0011705372530075022
+2023,price_flow_divergence,60,All,1,9103,-0.06640167433884663,0.0
+2023,price_flow_divergence,60,All,2,8296,-0.08220764471460053,0.0
+2023,price_flow_divergence,60,All,3,8491,-0.026105000354239478,0.0
+2023,price_flow_divergence,60,All,4,8736,0.023422475070961048,0.0
+2023,price_flow_divergence,60,All,5,9438,0.13832875209147716,0.002646524773290544
+2024,price_flow_divergence,60,All,1,21300,-0.17911657548771792,-0.016284498276110664
+2024,price_flow_divergence,60,All,2,21003,-0.03514826807851102,0.0
+2024,price_flow_divergence,60,All,3,20757,0.04442222480933881,0.0
+2024,price_flow_divergence,60,All,4,20800,0.023631979492706488,0.0
+2024,price_flow_divergence,60,All,5,21548,0.22215771600770726,0.06461259679205344
+2025,price_flow_divergence,60,All,1,20978,0.07856392073112278,0.0
+2025,price_flow_divergence,60,All,2,21171,-0.02074721422913173,0.0
+2025,price_flow_divergence,60,All,3,21207,-0.019691701922466182,0.0
+2025,price_flow_divergence,60,All,4,20943,-0.0497620102393028,0.0
+2025,price_flow_divergence,60,All,5,20821,0.10120930112819874,0.0
+2026,price_flow_divergence,60,All,1,17135,-0.21355246860319335,-0.0030705750171597236
+2026,price_flow_divergence,60,All,2,17691,-0.032320021627775655,0.0
+2026,price_flow_divergence,60,All,3,18055,-0.011157835718279555,0.0
+2026,price_flow_divergence,60,All,4,18008,-0.09264106278240922,0.0
+2026,price_flow_divergence,60,All,5,18103,0.04920556392015377,0.0012928108658368097
+All,price_flow_divergence,60,High capacity / Low risk,1,4111,-0.1303386553161289,-0.003421142076421677
+All,price_flow_divergence,60,High capacity / Low risk,2,5795,0.025595094905267478,0.0
+All,price_flow_divergence,60,High capacity / Low risk,3,6140,-0.06949869157880213,0.0
+All,price_flow_divergence,60,High capacity / Low risk,4,5986,-0.021261036040551552,0.0
+All,price_flow_divergence,60,High capacity / Low risk,5,4389,0.11382566672797585,0.010251159560474192
+2023,price_flow_divergence,60,High capacity / Low risk,1,562,-0.04713140870015753,0.0
+2023,price_flow_divergence,60,High capacity / Low risk,2,611,0.11508588829777774,-0.0026693384967946474
+2023,price_flow_divergence,60,High capacity / Low risk,3,725,0.05923128065406753,0.0
+2023,price_flow_divergence,60,High capacity / Low risk,4,690,-0.04286125543799062,0.0
+2023,price_flow_divergence,60,High capacity / Low risk,5,585,0.09242942908467079,0.0
+2024,price_flow_divergence,60,High capacity / Low risk,1,978,-0.07584000381479646,0.0
+2024,price_flow_divergence,60,High capacity / Low risk,2,1520,0.007230860619727849,-0.0013869094540905056
+2024,price_flow_divergence,60,High capacity / Low risk,3,1659,-0.11723038698021084,-0.004412286069591356
+2024,price_flow_divergence,60,High capacity / Low risk,4,1565,-0.08663501818814354,-0.0014673730685763268
+2024,price_flow_divergence,60,High capacity / Low risk,5,1048,-0.16212599451810253,0.0015352802535594894
+2025,price_flow_divergence,60,High capacity / Low risk,1,1079,0.27959083695320813,0.0
+2025,price_flow_divergence,60,High capacity / Low risk,2,1528,0.17699929050386345,0.0010705187751615956
+2025,price_flow_divergence,60,High capacity / Low risk,3,1446,-0.08385398514204617,0.0
+2025,price_flow_divergence,60,High capacity / Low risk,4,1481,0.02470192733181514,0.0
+2025,price_flow_divergence,60,High capacity / Low risk,5,1081,0.09052367473821903,0.0008994914941352097
+2026,price_flow_divergence,60,High capacity / Low risk,1,1492,-0.4938614944080149,-0.32165913920811307
+2026,price_flow_divergence,60,High capacity / Low risk,2,2136,-0.09524331779298077,-0.0015444964140551572
+2026,price_flow_divergence,60,High capacity / Low risk,3,2310,-0.06663487889717552,0.0
+2026,price_flow_divergence,60,High capacity / Low risk,4,2250,0.0005804238219992675,0.0
+2026,price_flow_divergence,60,High capacity / Low risk,5,1675,0.3089919911149316,0.2218840457674774
+All,price_flow_divergence,60,High capacity / High risk,1,38569,-0.07351526674804085,-0.11847016797111815
+All,price_flow_divergence,60,High capacity / High risk,2,22024,-0.01277556912090714,-0.0021498103110962493
+All,price_flow_divergence,60,High capacity / High risk,3,22208,0.03937828053458138,0.0
+All,price_flow_divergence,60,High capacity / High risk,4,23416,-0.12476866156502406,0.0
+All,price_flow_divergence,60,High capacity / High risk,5,40397,0.18619244059614104,0.21953808782167353
+2023,price_flow_divergence,60,High capacity / High risk,1,5426,-0.05811744031125842,-0.003598740042371781
+2023,price_flow_divergence,60,High capacity / High risk,2,3375,0.002234115145642814,0.0
+2023,price_flow_divergence,60,High capacity / High risk,3,3549,-0.04776464720990168,-0.0033930700266093274
+2023,price_flow_divergence,60,High capacity / High risk,4,3878,-0.11676954638163077,0.0
+2023,price_flow_divergence,60,High capacity / High risk,5,6025,0.14806171421039993,0.18339725067617751
+2024,price_flow_divergence,60,High capacity / High risk,1,13050,-0.20511283258975532,-0.2166897773307908
+2024,price_flow_divergence,60,High capacity / High risk,2,6997,-0.012044131402405199,-0.09017615255717928
+2024,price_flow_divergence,60,High capacity / High risk,3,6648,0.15391175040403962,0.18000387464908163
+2024,price_flow_divergence,60,High capacity / High risk,4,7311,-0.06875892588230191,0.0
+2024,price_flow_divergence,60,High capacity / High risk,5,13540,0.3384751185488719,0.4088121058956685
+2025,price_flow_divergence,60,High capacity / High risk,1,10920,0.19545972396934355,0.0
+2025,price_flow_divergence,60,High capacity / High risk,2,6457,-0.10044075137102342,-0.0009752938088671268
+2025,price_flow_divergence,60,High capacity / High risk,3,6615,-0.059247750396419496,0.0
+2025,price_flow_divergence,60,High capacity / High risk,4,6876,-0.09773044071232746,-0.0020885298757170427
+2025,price_flow_divergence,60,High capacity / High risk,5,11602,0.17017797462127662,0.05034235315693933
+2026,price_flow_divergence,60,High capacity / High risk,1,9173,-0.21560697836315534,-0.3363368211766732
+2026,price_flow_divergence,60,High capacity / High risk,2,5195,0.08544936402115957,0.0
+2026,price_flow_divergence,60,High capacity / High risk,3,5396,0.07649150097223567,0.0
+2026,price_flow_divergence,60,High capacity / High risk,4,5351,-0.24183510762010202,-0.002546603156202544
+2026,price_flow_divergence,60,High capacity / High risk,5,9230,0.007820826428696847,0.15605117460035334
+All,price_flow_divergence,60,Low capacity / Low risk,1,20773,-0.12127705475236138,0.0
+All,price_flow_divergence,60,Low capacity / Low risk,2,34846,-0.05778058685574681,0.0
+All,price_flow_divergence,60,Low capacity / Low risk,3,34619,-0.008034377658661803,0.0
+All,price_flow_divergence,60,Low capacity / Low risk,4,33626,0.040830962619594305,0.0
+All,price_flow_divergence,60,Low capacity / Low risk,5,20062,0.07228172636820936,0.0
+2023,price_flow_divergence,60,Low capacity / Low risk,1,2585,-0.10437277481181065,0.0
+2023,price_flow_divergence,60,Low capacity / Low risk,2,3490,-0.14125741912684173,0.0
+2023,price_flow_divergence,60,Low capacity / Low risk,3,3393,-0.03183989223697166,0.0
+2023,price_flow_divergence,60,Low capacity / Low risk,4,3387,0.17805160826976485,0.0
+2023,price_flow_divergence,60,Low capacity / Low risk,5,2312,0.16483211761195393,0.0
+2024,price_flow_divergence,60,Low capacity / Low risk,1,5997,-0.1824560557868913,-0.0014530791670916503
+2024,price_flow_divergence,60,Low capacity / Low risk,2,11059,-0.059256647952192716,0.0
+2024,price_flow_divergence,60,Low capacity / Low risk,3,11017,-0.015531567208724797,0.0
+2024,price_flow_divergence,60,Low capacity / Low risk,4,10515,0.11427864033021785,0.0014426684627665536
+2024,price_flow_divergence,60,Low capacity / Low risk,5,5684,0.029546803940375246,0.0
+2025,price_flow_divergence,60,Low capacity / Low risk,1,7253,-0.11261618226138134,0.0
+2025,price_flow_divergence,60,Low capacity / Low risk,2,11439,-0.03188273034201316,0.0
+2025,price_flow_divergence,60,Low capacity / Low risk,3,11330,0.009376796221578743,0.0
+2025,price_flow_divergence,60,Low capacity / Low risk,4,10782,0.002778218948549756,0.0
+2025,price_flow_divergence,60,Low capacity / Low risk,5,6445,0.046493409282080955,0.0
+2026,price_flow_divergence,60,Low capacity / Low risk,1,4938,-0.06854809619005374,0.0
+2026,price_flow_divergence,60,Low capacity / Low risk,2,8858,-0.056492223384182416,0.0
+2026,price_flow_divergence,60,Low capacity / Low risk,3,8879,-0.011852369755280343,0.0
+2026,price_flow_divergence,60,Low capacity / Low risk,4,8942,-0.051629781697463586,0.0
+2026,price_flow_divergence,60,Low capacity / Low risk,5,5621,0.1069969902259515,0.0
+All,price_flow_divergence,60,Low capacity / High risk,1,5056,-0.10920589242343323,-0.1264507309454154
+All,price_flow_divergence,60,Low capacity / High risk,2,5481,-0.05201088255544045,0.0
+All,price_flow_divergence,60,Low capacity / High risk,3,5522,-0.01644287425169039,0.0
+All,price_flow_divergence,60,Low capacity / High risk,4,5442,-0.05987231159366144,0.0
+All,price_flow_divergence,60,Low capacity / High risk,5,5042,-0.0784487441606047,0.001655348788694582
+2023,price_flow_divergence,60,Low capacity / High risk,1,528,0.013609796240652337,0.0
+2023,price_flow_divergence,60,Low capacity / High risk,2,819,-0.3258410795679304,-0.003675084999951549
+2023,price_flow_divergence,60,Low capacity / High risk,3,820,0.023352762684408855,0.0
+2023,price_flow_divergence,60,Low capacity / High risk,4,780,0.11111235170525978,0.0
+2023,price_flow_divergence,60,Low capacity / High risk,5,514,-0.05127606041544401,0.0014688599488556985
+2024,price_flow_divergence,60,Low capacity / High risk,1,1272,0.02835858545068342,-0.3269619665094834
+2024,price_flow_divergence,60,Low capacity / High risk,2,1424,-0.0075452525016956,0.0
+2024,price_flow_divergence,60,Low capacity / High risk,3,1424,0.18441158876822808,0.001479892341267444
+2024,price_flow_divergence,60,Low capacity / High risk,4,1403,-0.050318416251267054,0.0
+2024,price_flow_divergence,60,Low capacity / High risk,5,1273,0.1672245531695433,0.21673697949528142
+2025,price_flow_divergence,60,Low capacity / High risk,1,1725,0.014032676699709078,-0.09332307012285516
+2025,price_flow_divergence,60,Low capacity / High risk,2,1741,0.17609468582784732,0.18657124194242164
+2025,price_flow_divergence,60,Low capacity / High risk,3,1812,-0.0067916296626112605,0.0
+2025,price_flow_divergence,60,Low capacity / High risk,4,1798,-0.2359830510794847,-0.0009438614696764068
+2025,price_flow_divergence,60,Low capacity / High risk,5,1686,-0.16914261613395082,0.0
+2026,price_flow_divergence,60,Low capacity / High risk,1,1531,-0.40470898269641425,-0.34104667227058333
+2026,price_flow_divergence,60,Low capacity / High risk,2,1497,-0.2097823724676699,-0.11828938870113756
+2026,price_flow_divergence,60,Low capacity / High risk,3,1466,-0.24573157331265658,-0.0005977285951540265
+2026,price_flow_divergence,60,Low capacity / High risk,4,1461,0.056400759629454546,0.08611576286897459
+2026,price_flow_divergence,60,Low capacity / High risk,5,1569,-0.189219297888603,0.0014506148673726258
+All,price_flow_divergence,300,All,1,68516,-0.01861833849141792,-0.12022188290111346
+All,price_flow_divergence,300,All,2,68161,-0.0552160907545889,-0.002423003315103854
+All,price_flow_divergence,300,All,3,68510,0.05034643897951804,0.001104554519020075
+All,price_flow_divergence,300,All,4,68487,0.02347835822151949,0.0
+All,price_flow_divergence,300,All,5,69910,0.13657878179602442,0.21475499079391397
+2023,price_flow_divergence,300,All,1,9103,0.19853727634297372,-0.10063232507952806
+2023,price_flow_divergence,300,All,2,8296,-0.08311657965181017,-0.11616755880804387
+2023,price_flow_divergence,300,All,3,8491,-0.12829808174923182,-0.0034042141793338174
+2023,price_flow_divergence,300,All,4,8736,0.16240874003173972,0.0372359368320172
+2023,price_flow_divergence,300,All,5,9438,0.23777170682039012,0.2945589968958193
+2024,price_flow_divergence,300,All,1,21300,0.13507388795069514,0.0022067083656272957
+2024,price_flow_divergence,300,All,2,21003,-0.06553125625546051,0.0
+2024,price_flow_divergence,300,All,3,20757,0.14622649122077522,0.07033918528003058
+2024,price_flow_divergence,300,All,4,20800,0.07351007147441169,0.0
+2024,price_flow_divergence,300,All,5,21548,0.08719127019261488,0.29406791310383634
+2025,price_flow_divergence,300,All,1,20978,-0.059528492188821724,-0.18287936745568545
+2025,price_flow_divergence,300,All,2,21171,-0.10158845030952601,-0.0010370758234816647
+2025,price_flow_divergence,300,All,3,21207,0.06473300167264705,0.01687749375533893
+2025,price_flow_divergence,300,All,4,20943,-0.03397998356175407,0.0
+2025,price_flow_divergence,300,All,5,20821,0.10008844184211135,0.10770075526879883
+2026,price_flow_divergence,300,All,1,17135,-0.2749474181990536,-0.2766577198638228
+2026,price_flow_divergence,300,All,2,17691,0.025608119354716904,0.0
+2026,price_flow_divergence,300,All,3,18055,0.007233314975245187,0.0
+2026,price_flow_divergence,300,All,4,18008,-0.03488489140015658,-0.0011163383596683775
+2026,price_flow_divergence,300,All,5,18103,0.1845768286297387,0.23151179899479454
+All,price_flow_divergence,300,High capacity / Low risk,1,4111,-0.17095177173480383,-0.2777736286604694
+All,price_flow_divergence,300,High capacity / Low risk,2,5795,0.04184675939681202,0.03784592682379038
+All,price_flow_divergence,300,High capacity / Low risk,3,6140,0.04558713412250849,0.006272712707617931
+All,price_flow_divergence,300,High capacity / Low risk,4,5986,0.04367643056646728,-0.005611005896425999
+All,price_flow_divergence,300,High capacity / Low risk,5,4389,0.19551604168390355,0.002324500230806906
+2023,price_flow_divergence,300,High capacity / Low risk,1,562,0.18800831795653242,-0.3479085338015111
+2023,price_flow_divergence,300,High capacity / Low risk,2,611,0.5942943971350979,-0.061566266337600345
+2023,price_flow_divergence,300,High capacity / Low risk,3,725,-0.47977164697334923,-0.29114617655483593
+2023,price_flow_divergence,300,High capacity / Low risk,4,690,0.12019475677026965,0.0014516811554890264
+2023,price_flow_divergence,300,High capacity / Low risk,5,585,0.358823628219788,-0.05140141679477879
+2024,price_flow_divergence,300,High capacity / Low risk,1,978,0.2655718541073303,0.32570267971739536
+2024,price_flow_divergence,300,High capacity / Low risk,2,1520,-0.3155290845771462,-0.0681500479762499
+2024,price_flow_divergence,300,High capacity / Low risk,3,1659,0.3272648009015895,-0.10147302184617048
+2024,price_flow_divergence,300,High capacity / Low risk,4,1565,0.058828879795620875,-0.2071614553528792
+2024,price_flow_divergence,300,High capacity / Low risk,5,1048,-0.5131509826810113,-0.4781446285005793
+2025,price_flow_divergence,300,High capacity / Low risk,1,1079,0.3401854061586166,0.0549261112211082
+2025,price_flow_divergence,300,High capacity / Low risk,2,1528,-0.07580613858465782,0.03657128052434788
+2025,price_flow_divergence,300,High capacity / Low risk,3,1446,-0.1337440870077943,0.12129438823292066
+2025,price_flow_divergence,300,High capacity / Low risk,4,1481,0.17900345031339784,0.014957402856692602
+2025,price_flow_divergence,300,High capacity / Low risk,5,1081,0.24329094371599588,0.09098321092014147
+2026,price_flow_divergence,300,High capacity / Low risk,1,1492,-0.9619522351578192,-0.7856387249309317
+2026,price_flow_divergence,300,High capacity / Low risk,2,2136,0.22229591871235962,0.2506473492008159
+2026,price_flow_divergence,300,High capacity / Low risk,3,2310,0.12043337345688922,0.13945155241451182
+2026,price_flow_divergence,300,High capacity / Low risk,4,2250,-0.07940381137551193,-0.005067179279096058
+2026,price_flow_divergence,300,High capacity / Low risk,5,1675,0.5510404800804686,0.2820174681295593
+All,price_flow_divergence,300,High capacity / High risk,1,38569,0.04482080442566018,-0.12253382381079374
+All,price_flow_divergence,300,High capacity / High risk,2,22024,-0.1740066906429469,-0.28329528136897836
+All,price_flow_divergence,300,High capacity / High risk,3,22208,0.038640023557489786,0.035296927665010566
+All,price_flow_divergence,300,High capacity / High risk,4,23416,-0.038255389639673586,0.0016033137518361047
+All,price_flow_divergence,300,High capacity / High risk,5,40397,0.16229833840321614,0.41742665812468377
+2023,price_flow_divergence,300,High capacity / High risk,1,5426,0.3915939776398717,-0.0319682176647581
+2023,price_flow_divergence,300,High capacity / High risk,2,3375,-0.014932945248941771,-0.12006878440654258
+2023,price_flow_divergence,300,High capacity / High risk,3,3549,-0.2365711962991931,-0.1282374615839491
+2023,price_flow_divergence,300,High capacity / High risk,4,3878,0.17027503646080033,0.2277910518682939
+2023,price_flow_divergence,300,High capacity / High risk,5,6025,0.23337835399075468,0.6509269968525843
+2024,price_flow_divergence,300,High capacity / High risk,1,13050,0.16890039660862177,0.26290960647065925
+2024,price_flow_divergence,300,High capacity / High risk,2,6997,-0.23041537074206633,-0.36686361735449075
+2024,price_flow_divergence,300,High capacity / High risk,3,6648,0.3350023960940248,0.42511096099174517
+2024,price_flow_divergence,300,High capacity / High risk,4,7311,0.03221478075148491,0.01899980588452005
+2024,price_flow_divergence,300,High capacity / High risk,5,13540,0.1956955680589077,0.5584197811422821
+2025,price_flow_divergence,300,High capacity / High risk,1,10920,-0.03719341496589647,-0.3236015261180657
+2025,price_flow_divergence,300,High capacity / High risk,2,6457,-0.3204338038581267,-0.31764455443469836
+2025,price_flow_divergence,300,High capacity / High risk,3,6615,0.00045108205246154135,0.0
+2025,price_flow_divergence,300,High capacity / High risk,4,6876,-0.20240264386293844,-0.2197241867377581
+2025,price_flow_divergence,300,High capacity / High risk,5,11602,0.07432716302801487,0.1704415123775337
+2026,price_flow_divergence,300,High capacity / High risk,1,9173,-0.23919038494446557,-0.43642557319364284
+2026,price_flow_divergence,300,High capacity / High risk,2,5195,-0.019377717788435313,-0.2496894095980958
+2026,price_flow_divergence,300,High capacity / High risk,3,5396,-0.09866030729791334,-0.04988858221216679
+2026,price_flow_divergence,300,High capacity / High risk,4,5351,-0.07473677407402748,0.00166372727743544
+2026,price_flow_divergence,300,High capacity / High risk,5,9230,0.1774864200121113,0.40671408492270783
+All,price_flow_divergence,300,Low capacity / Low risk,1,20773,-0.12837809978953374,-0.10483067225729849
+All,price_flow_divergence,300,Low capacity / Low risk,2,34846,-0.01124769172884852,0.0
+All,price_flow_divergence,300,Low capacity / Low risk,3,34619,0.028686853709472243,0.0
+All,price_flow_divergence,300,Low capacity / Low risk,4,33626,0.07008735643562797,0.0
+All,price_flow_divergence,300,Low capacity / Low risk,5,20062,0.0748331691406669,0.058450173577245704
+2023,price_flow_divergence,300,Low capacity / Low risk,1,2585,-0.10766194540694199,-0.07477359744236821
+2023,price_flow_divergence,300,Low capacity / Low risk,2,3490,-0.21438727930350118,-0.09936922439722062
+2023,price_flow_divergence,300,Low capacity / Low risk,3,3393,0.0914474500122884,0.0
+2023,price_flow_divergence,300,Low capacity / Low risk,4,3387,0.170049500158733,0.0
+2023,price_flow_divergence,300,Low capacity / Low risk,5,2312,0.21656208322414822,0.14264785384623246
+2024,price_flow_divergence,300,Low capacity / Low risk,1,5997,-0.06642902284261668,-0.11169866959336779
+2024,price_flow_divergence,300,Low capacity / Low risk,2,11059,0.03943611516277343,0.02390135052328178
+2024,price_flow_divergence,300,Low capacity / Low risk,3,11017,-0.018226994221777804,0.0014871435309855255
+2024,price_flow_divergence,300,Low capacity / Low risk,4,10515,0.11135911122678228,-0.0014567880597136128
+2024,price_flow_divergence,300,Low capacity / Low risk,5,5684,0.05452231375170243,0.11725511140678613
+2025,price_flow_divergence,300,Low capacity / Low risk,1,7253,-0.15390858702747462,-0.15238295776987412
+2025,price_flow_divergence,300,Low capacity / Low risk,2,11439,-0.03635576846955685,0.0
+2025,price_flow_divergence,300,Low capacity / Low risk,3,11330,0.07493633064761042,0.0037337210942368056
+2025,price_flow_divergence,300,Low capacity / Low risk,4,10782,0.06327491696737403,0.027748010076211013
+2025,price_flow_divergence,300,Low capacity / Low risk,5,6445,0.035302222794974865,0.0010349289023136488
+2026,price_flow_divergence,300,Low capacity / Low risk,1,4938,-0.17695793972328755,-0.07701586845378897
+2026,price_flow_divergence,300,Low capacity / Low risk,2,8858,0.037934542416336973,0.0011092029457030442
+2026,price_flow_divergence,300,Low capacity / Low risk,3,8879,0.0038976416015795256,0.0
+2026,price_flow_divergence,300,Low capacity / Low risk,4,8942,-0.008093426395106795,-0.001075347526143081
+2026,price_flow_divergence,300,Low capacity / Low risk,5,5621,0.08240239203122922,0.033609912750809476
+All,price_flow_divergence,300,Low capacity / High risk,1,5056,0.07141147872958771,-0.07823101462354215
+All,price_flow_divergence,300,Low capacity / High risk,2,5481,0.04282073172580004,0.001562499878425659
+All,price_flow_divergence,300,Low capacity / High risk,3,5522,0.24403101646570277,0.06762989491419563
+All,price_flow_divergence,300,Low capacity / High risk,4,5442,-0.01296959666403471,0.0033997813565675283
+All,price_flow_divergence,300,Low capacity / High risk,5,5042,0.1359052497361941,0.41079280331696105
+2023,price_flow_divergence,300,Low capacity / High risk,1,528,-0.2662421237157701,-0.46208304377660814
+2023,price_flow_divergence,300,Low capacity / High risk,2,819,-0.3033869889967578,-0.28319396453061874
+2023,price_flow_divergence,300,Low capacity / High risk,3,820,-0.24941662143569818,-0.11067613803717502
+2023,price_flow_divergence,300,Low capacity / High risk,4,780,0.1255466194954562,0.4947232290855194
+2023,price_flow_divergence,300,Low capacity / High risk,5,514,0.23094790190658976,0.10827940483191772
+2024,price_flow_divergence,300,Low capacity / High risk,1,1272,0.6525125521109743,0.5329930069866822
+2024,price_flow_divergence,300,Low capacity / High risk,2,1424,0.19057204586226106,0.3764864793542468
+2024,price_flow_divergence,300,Low capacity / High risk,3,1424,0.3521688068786647,0.3251663170750016
+2024,price_flow_divergence,300,Low capacity / High risk,4,1403,0.04463856563773665,0.12040717456925203
+2024,price_flow_divergence,300,Low capacity / High risk,5,1273,-0.4019753613220483,0.3379452200250666
+2025,price_flow_divergence,300,Low capacity / High risk,1,1725,-0.056424947354518896,-0.03823861469040448
+2025,price_flow_divergence,300,Low capacity / High risk,2,1741,0.26214992253112346,0.4306427082080164
+2025,price_flow_divergence,300,Low capacity / High risk,3,1812,0.3825567378305296,0.18029755084432053
+2025,price_flow_divergence,300,Low capacity / High risk,4,1798,-0.13563839519082757,-0.26836551305535983
+2025,price_flow_divergence,300,Low capacity / High risk,5,1686,0.45404460764230303,0.590964247369056
+2026,price_flow_divergence,300,Low capacity / High risk,1,1531,-0.15090179903324097,-0.25117643166060877
+2026,price_flow_divergence,300,Low capacity / High risk,2,1497,-0.1633956137989918,-0.4689510619246158
+2026,price_flow_divergence,300,Low capacity / High risk,3,1466,0.24377879437704303,0.09229378296212049
+2026,price_flow_divergence,300,Low capacity / High risk,4,1461,0.00872212095224549,-0.08613301521623574
+2026,price_flow_divergence,300,Low capacity / High risk,5,1569,0.19931324032374007,0.5137293528481502
+All,momentum_5,5,All,1,69137,0.0926764783799983,0.0
+All,momentum_5,5,All,2,67402,-0.015761074253061946,0.0
+All,momentum_5,5,All,3,70233,-0.016736481803757915,0.0
+All,momentum_5,5,All,4,67542,-0.012532164357557902,0.0
+All,momentum_5,5,All,5,69270,-0.012300910714749095,0.0
+2023,momentum_5,5,All,1,9746,0.021841239895081327,0.0
+2023,momentum_5,5,All,2,8328,0.02061377268584768,0.0
+2023,momentum_5,5,All,3,7766,0.004666273170642256,0.0
+2023,momentum_5,5,All,4,8211,0.01979633469350939,0.0
+2023,momentum_5,5,All,5,10013,0.036502880944591067,0.0
+2024,momentum_5,5,All,1,21442,0.12564709174033278,0.0
+2024,momentum_5,5,All,2,20577,-0.04753193770542624,0.0
+2024,momentum_5,5,All,3,21297,-0.024306048299842075,0.0
+2024,momentum_5,5,All,4,20790,-0.027470936266519714,0.0
+2024,momentum_5,5,All,5,21302,-0.011119078291253583,0.0
+2025,momentum_5,5,All,1,20374,0.09381693001443997,0.0
+2025,momentum_5,5,All,2,20838,-0.024126331418932192,0.0
+2025,momentum_5,5,All,3,22481,-0.010799646593329727,0.0
+2025,momentum_5,5,All,4,20924,0.02178837156956295,0.0
+2025,momentum_5,5,All,5,20503,-0.007825698871705734,0.0
+2026,momentum_5,5,All,1,17575,0.09041012168023127,0.0
+2026,momentum_5,5,All,2,17659,0.01397642848064126,0.0
+2026,momentum_5,5,All,3,18689,-0.02414569202526379,0.0
+2026,momentum_5,5,All,4,17617,-0.05073362496152422,0.0
+2026,momentum_5,5,All,5,17452,-0.047001978133279484,0.0
+All,momentum_5,5,High capacity / Low risk,1,4185,0.0490900808146001,0.0
+All,momentum_5,5,High capacity / Low risk,2,6110,0.022781870977221792,0.0
+All,momentum_5,5,High capacity / Low risk,3,5752,-0.04254488428859176,0.0
+All,momentum_5,5,High capacity / Low risk,4,6014,0.00652792882748813,0.0
+All,momentum_5,5,High capacity / Low risk,5,4360,-0.021544675387893723,0.0
+2023,momentum_5,5,High capacity / Low risk,1,524,0.04106810506219783,0.0
+2023,momentum_5,5,High capacity / Low risk,2,772,0.013375596905181922,0.0
+2023,momentum_5,5,High capacity / Low risk,3,622,-0.0713717951772359,0.0
+2023,momentum_5,5,High capacity / Low risk,4,697,0.05210759287054973,0.0
+2023,momentum_5,5,High capacity / Low risk,5,558,0.046017271391846734,0.0
+2024,momentum_5,5,High capacity / Low risk,1,1130,0.03581146723075813,0.0
+2024,momentum_5,5,High capacity / Low risk,2,1540,-0.034852385459404,0.0
+2024,momentum_5,5,High capacity / Low risk,3,1384,-0.0364603291955986,0.0
+2024,momentum_5,5,High capacity / Low risk,4,1579,0.03981647451592236,0.0
+2024,momentum_5,5,High capacity / Low risk,5,1137,0.04641329955794974,0.0
+2025,momentum_5,5,High capacity / Low risk,1,1047,0.11795201122101169,0.0
+2025,momentum_5,5,High capacity / Low risk,2,1515,0.04895543260627583,0.0
+2025,momentum_5,5,High capacity / Low risk,3,1397,-0.0019034673859317653,0.0
+2025,momentum_5,5,High capacity / Low risk,4,1538,0.015267406776874281,0.0
+2025,momentum_5,5,High capacity / Low risk,5,1118,0.0035146272606964373,0.0
+2026,momentum_5,5,High capacity / Low risk,1,1484,0.013449856763715502,0.0
+2026,momentum_5,5,High capacity / Low risk,2,2283,0.0474710749316684,0.0
+2026,momentum_5,5,High capacity / Low risk,3,2349,-0.06266695542055509,0.0
+2026,momentum_5,5,High capacity / Low risk,4,2200,-0.03791432415715165,0.0
+2026,momentum_5,5,High capacity / Low risk,5,1547,-0.11397136199270498,0.0
+All,momentum_5,5,High capacity / High risk,1,45614,0.13162157024524357,0.0
+All,momentum_5,5,High capacity / High risk,2,20274,-0.0219246399061475,0.0
+All,momentum_5,5,High capacity / High risk,3,15117,2.9873805991574135e-05,0.0
+All,momentum_5,5,High capacity / High risk,4,20208,-0.0042572788834859135,0.0
+All,momentum_5,5,High capacity / High risk,5,45401,-0.02039130691845691,0.0
+2023,momentum_5,5,High capacity / High risk,1,6953,0.024651934582191087,0.0
+2023,momentum_5,5,High capacity / High risk,2,3077,0.04791340269825622,0.0
+2023,momentum_5,5,High capacity / High risk,3,2086,0.03511970874745891,0.0
+2023,momentum_5,5,High capacity / High risk,4,3029,0.013183063103709154,0.0
+2023,momentum_5,5,High capacity / High risk,5,7108,0.04259692315543222,0.0
+2024,momentum_5,5,High capacity / High risk,1,14621,0.17490001426780563,0.0
+2024,momentum_5,5,High capacity / High risk,2,6458,-0.07516635359298995,0.0
+2024,momentum_5,5,High capacity / High risk,3,5138,0.013789745764865325,0.0
+2024,momentum_5,5,High capacity / High risk,4,6606,-0.04206856406270458,0.0
+2024,momentum_5,5,High capacity / High risk,5,14723,-0.019240993873085855,0.0
+2025,momentum_5,5,High capacity / High risk,1,13174,0.135849097023393,0.0
+2025,momentum_5,5,High capacity / High risk,2,6071,-0.040358210718158614,0.0
+2025,momentum_5,5,High capacity / High risk,3,4463,-0.024203512056564905,0.0
+2025,momentum_5,5,High capacity / High risk,4,5824,0.053398864921245015,0.0
+2025,momentum_5,5,High capacity / High risk,5,12938,-0.02134977510582761,0.0
+2026,momentum_5,5,High capacity / High risk,1,10866,0.13671013171551627,0.0
+2026,momentum_5,5,High capacity / High risk,2,4668,0.029672090662746627,0.0
+2026,momentum_5,5,High capacity / High risk,3,3430,-0.010390539228412132,0.0
+2026,momentum_5,5,High capacity / High risk,4,4749,-0.03349181826104922,0.0
+2026,momentum_5,5,High capacity / High risk,5,10632,-0.06292852822432593,0.0
+All,momentum_5,5,Low capacity / Low risk,1,13278,0.015727781843697723,0.0
+All,momentum_5,5,Low capacity / Low risk,2,35959,-0.018497301613981786,0.0
+All,momentum_5,5,Low capacity / Low risk,3,45304,-0.016035206007442956,0.0
+All,momentum_5,5,Low capacity / Low risk,4,36131,-0.013287143959143015,0.0
+All,momentum_5,5,Low capacity / Low risk,5,13254,0.02192524709231041,0.0
+2023,momentum_5,5,Low capacity / Low risk,1,1496,0.03247773390448759,0.0
+2023,momentum_5,5,Low capacity / Low risk,2,3765,0.01176419863734325,0.0
+2023,momentum_5,5,Low capacity / Low risk,3,4606,0.0029657195911035215,0.0
+2023,momentum_5,5,Low capacity / Low risk,4,3753,0.014864902534851955,0.0
+2023,momentum_5,5,Low capacity / Low risk,5,1547,0.0029941296968812275,0.0
+2024,momentum_5,5,Low capacity / Low risk,1,4153,0.037495695835277565,0.0
+2024,momentum_5,5,Low capacity / Low risk,2,11302,-0.03858681580865476,0.0
+2024,momentum_5,5,Low capacity / Low risk,3,13634,-0.035896270805964955,0.0
+2024,momentum_5,5,Low capacity / Low risk,4,11262,-0.02483772558499888,0.0
+2024,momentum_5,5,Low capacity / Low risk,5,3921,-0.004957031277980588,0.0
+2025,momentum_5,5,Low capacity / Low risk,1,4228,-0.0014045238532735228,0.0
+2025,momentum_5,5,Low capacity / Low risk,2,11609,-0.019538097573358216,0.0
+2025,momentum_5,5,Low capacity / Low risk,3,15207,-0.0029348343883402665,0.0
+2025,momentum_5,5,Low capacity / Low risk,4,11846,0.004002452627349614,0.0
+2025,momentum_5,5,Low capacity / Low risk,5,4359,0.04309097781488972,0.0
+2026,momentum_5,5,Low capacity / Low risk,1,3401,0.003077183018887879,0.0
+2026,momentum_5,5,Low capacity / Low risk,2,9283,-0.005010310202330799,0.0
+2026,momentum_5,5,Low capacity / Low risk,3,11857,-0.017380390881825258,0.0
+2026,momentum_5,5,Low capacity / Low risk,4,9270,-0.03274610203737021,0.0
+2026,momentum_5,5,Low capacity / Low risk,5,3427,0.03430646444886624,0.0
+All,momentum_5,5,Low capacity / High risk,1,6047,-0.0015851259535464267,0.0
+All,momentum_5,5,Low capacity / High risk,2,5040,-0.017877853030510447,0.0
+All,momentum_5,5,Low capacity / High risk,3,4042,-0.05050447667578948,0.0
+All,momentum_5,5,Low capacity / High risk,4,5166,-0.06267910124287047,0.0
+All,momentum_5,5,Low capacity / High risk,5,6248,-0.019878510875978517,0.0
+2023,momentum_5,5,Low capacity / High risk,1,770,-0.03136568969368499,0.0
+2023,momentum_5,5,Low capacity / High risk,2,712,-0.04265428334761211,0.0
+2023,momentum_5,5,Low capacity / High risk,3,452,-0.013912130177817684,0.0
+2023,momentum_5,5,Low capacity / High risk,4,727,0.04761103695547753,0.0
+2023,momentum_5,5,Low capacity / High risk,5,800,0.04051857628956566,0.0
+2024,momentum_5,5,Low capacity / High risk,1,1534,-0.03992155258156339,0.0
+2024,momentum_5,5,Low capacity / High risk,2,1272,-0.0003352646017170089,0.0
+2024,momentum_5,5,Low capacity / High risk,3,1136,-0.04095084562095029,0.0
+2024,momentum_5,5,Low capacity / High risk,4,1335,-0.059995105171065315,0.0
+2024,momentum_5,5,Low capacity / High risk,5,1519,0.008295507994148521,0.0
+2025,momentum_5,5,Low capacity / High risk,1,1923,0.002180290707884187,0.0
+2025,momentum_5,5,Low capacity / High risk,2,1636,-0.06399049599076141,0.0
+2025,momentum_5,5,Low capacity / High risk,3,1407,-0.062173678604993406,0.0
+2025,momentum_5,5,Low capacity / High risk,4,1710,0.04145412321817504,0.0
+2025,momentum_5,5,Low capacity / High risk,5,2086,-0.03604752955264197,0.0
+2026,momentum_5,5,Low capacity / High risk,1,1820,0.03934795991862593,0.0
+2026,momentum_5,5,Low capacity / High risk,2,1420,0.03195801301689919,0.0
+2026,momentum_5,5,Low capacity / High risk,3,1047,-0.060985945998607634,0.0
+2026,momentum_5,5,Low capacity / High risk,4,1394,-0.2505068480538079,0.0
+2026,momentum_5,5,Low capacity / High risk,5,1843,-0.05101547855727988,0.0
+All,momentum_5,15,All,1,69137,0.16214583194201618,0.0
+All,momentum_5,15,All,2,67402,-0.014619792188384675,0.0
+All,momentum_5,15,All,3,70233,-0.0004814278519732978,0.0
+All,momentum_5,15,All,4,67542,0.013411790939576574,0.0
+All,momentum_5,15,All,5,69270,-0.05987229774264305,0.0
+2023,momentum_5,15,All,1,9746,0.07459014236573425,0.0
+2023,momentum_5,15,All,2,8328,0.027518117564608896,0.0
+2023,momentum_5,15,All,3,7766,0.033002119117080404,0.0
+2023,momentum_5,15,All,4,8211,0.0642707830376592,0.0
+2023,momentum_5,15,All,5,10013,0.035831261680319006,0.0
+2024,momentum_5,15,All,1,21442,0.15502196795662307,0.0
+2024,momentum_5,15,All,2,20577,-0.05665950526372466,0.0
+2024,momentum_5,15,All,3,21297,0.010834590958376617,0.0
+2024,momentum_5,15,All,4,20790,0.047767649624724726,0.0
+2024,momentum_5,15,All,5,21302,-0.0022672489305904505,0.0
+2025,momentum_5,15,All,1,20374,0.24373800921105782,0.0
+2025,momentum_5,15,All,2,20838,-0.011611669370128445,0.0
+2025,momentum_5,15,All,3,22481,0.007988358055660453,0.0
+2025,momentum_5,15,All,4,20924,0.0241295431605608,0.0
+2025,momentum_5,15,All,5,20503,-0.1514089436148261,0.0
+2026,momentum_5,15,All,1,17575,0.12480350605329851,0.0
+2026,momentum_5,15,All,2,17659,0.01094470185100131,0.0
+2026,momentum_5,15,All,3,18689,-0.03747857779874452,0.0
+2026,momentum_5,15,All,4,17617,-0.06356611299715843,0.0
+2026,momentum_5,15,All,5,17452,-0.0775554652867122,0.0
+All,momentum_5,15,High capacity / Low risk,1,4185,0.08723014260264039,0.0
+All,momentum_5,15,High capacity / Low risk,2,6110,0.05188497132565782,0.0
+All,momentum_5,15,High capacity / Low risk,3,5752,-0.013309934743477662,0.0
+All,momentum_5,15,High capacity / Low risk,4,6014,-0.011154965170353887,0.0
+All,momentum_5,15,High capacity / Low risk,5,4360,-0.050458571831232285,0.0
+2023,momentum_5,15,High capacity / Low risk,1,524,0.024996423769488088,0.0
+2023,momentum_5,15,High capacity / Low risk,2,772,0.03367730627557198,0.0
+2023,momentum_5,15,High capacity / Low risk,3,622,-0.04257736554242001,0.0
+2023,momentum_5,15,High capacity / Low risk,4,697,0.16165849021978354,0.0
+2023,momentum_5,15,High capacity / Low risk,5,558,0.12637633710842117,0.0
+2024,momentum_5,15,High capacity / Low risk,1,1130,0.00726785314895221,0.0
+2024,momentum_5,15,High capacity / Low risk,2,1540,-0.046712522070916696,0.0
+2024,momentum_5,15,High capacity / Low risk,3,1384,-0.021492124125673008,0.0
+2024,momentum_5,15,High capacity / Low risk,4,1579,0.058464828655162684,0.0
+2024,momentum_5,15,High capacity / Low risk,5,1137,-0.019924117315458553,0.0
+2025,momentum_5,15,High capacity / Low risk,1,1047,0.35833427298682496,0.0008513259290409113
+2025,momentum_5,15,High capacity / Low risk,2,1515,0.14702075437312775,0.0
+2025,momentum_5,15,High capacity / Low risk,3,1397,0.09922206171602439,0.0
+2025,momentum_5,15,High capacity / Low risk,4,1538,0.007382883771375233,0.0
+2025,momentum_5,15,High capacity / Low risk,5,1118,-0.06964405874383132,0.0
+2026,momentum_5,15,High capacity / Low risk,1,1484,-0.021178326912859435,0.0
+2026,momentum_5,15,High capacity / Low risk,2,2283,0.06141880660050412,0.0
+2026,momentum_5,15,High capacity / Low risk,3,2349,-0.06766442899295569,0.0
+2026,momentum_5,15,High capacity / Low risk,4,2200,-0.1288330763202611,0.0
+2026,momentum_5,15,High capacity / Low risk,5,1547,-0.12281938605519842,0.0
+All,momentum_5,15,High capacity / High risk,1,45614,0.22692885882168412,0.0008398918973981593
+All,momentum_5,15,High capacity / High risk,2,20274,-0.026644698986355898,0.0
+All,momentum_5,15,High capacity / High risk,3,15117,0.018067338895194268,0.0
+All,momentum_5,15,High capacity / High risk,4,20208,0.05166157731897656,0.0
+All,momentum_5,15,High capacity / High risk,5,45401,-0.09074211098472838,0.0
+2023,momentum_5,15,High capacity / High risk,1,6953,0.09964539770786847,0.0
+2023,momentum_5,15,High capacity / High risk,2,3077,0.06768320604295985,0.0
+2023,momentum_5,15,High capacity / High risk,3,2086,0.1305957205157874,0.0
+2023,momentum_5,15,High capacity / High risk,4,3029,0.041288526001093256,0.0
+2023,momentum_5,15,High capacity / High risk,5,7108,0.016129894982960608,0.0
+2024,momentum_5,15,High capacity / High risk,1,14621,0.23041340908877475,0.0014820083061697874
+2024,momentum_5,15,High capacity / High risk,2,6458,-0.08034984378217642,0.0
+2024,momentum_5,15,High capacity / High risk,3,5138,0.02137751591687805,0.0
+2024,momentum_5,15,High capacity / High risk,4,6606,0.13045621110106673,0.00103184160776253
+2024,momentum_5,15,High capacity / High risk,5,14723,-0.01997575635189388,0.0
+2025,momentum_5,15,High capacity / High risk,1,13174,0.3077738503807148,0.0009150690819404305
+2025,momentum_5,15,High capacity / High risk,2,6071,-0.06312370273654051,0.0
+2025,momentum_5,15,High capacity / High risk,3,4463,-0.009076489185744338,0.0
+2025,momentum_5,15,High capacity / High risk,4,5824,0.043882375099458935,0.0
+2025,momentum_5,15,High capacity / High risk,5,12938,-0.20173181250729283,0.0
+2026,momentum_5,15,High capacity / High risk,1,10866,0.20567010462239818,0.0011833965895327713
+2026,momentum_5,15,High capacity / High risk,2,4668,0.03291933123720349,0.0
+2026,momentum_5,15,High capacity / High risk,3,3430,-0.020008168064788123,0.0
+2026,momentum_5,15,High capacity / High risk,4,4749,-0.04178784457955963,0.0
+2026,momentum_5,15,High capacity / High risk,5,10632,-0.12512458835292023,-0.001257477022190832
+All,momentum_5,15,Low capacity / Low risk,1,13278,0.05840284702322325,0.0
+All,momentum_5,15,Low capacity / Low risk,2,35959,-0.023178446526613473,0.0
+All,momentum_5,15,Low capacity / Low risk,3,45304,-0.003399027724505756,0.0
+All,momentum_5,15,Low capacity / Low risk,4,36131,-0.004214868068382316,0.0
+All,momentum_5,15,Low capacity / Low risk,5,13254,0.01897948604407563,0.0
+2023,momentum_5,15,Low capacity / Low risk,1,1496,0.06709216558909051,0.0
+2023,momentum_5,15,Low capacity / Low risk,2,3765,-0.0039434994379955466,0.0
+2023,momentum_5,15,Low capacity / Low risk,3,4606,0.0021927446625471954,0.0
+2023,momentum_5,15,Low capacity / Low risk,4,3753,0.0658624432042921,0.0
+2023,momentum_5,15,Low capacity / Low risk,5,1547,0.04352808373509734,0.0
+2024,momentum_5,15,Low capacity / Low risk,1,4153,0.08724383731756755,0.0
+2024,momentum_5,15,Low capacity / Low risk,2,11302,-0.04606841258976414,0.0
+2024,momentum_5,15,Low capacity / Low risk,3,13634,0.004568677012658008,0.0
+2024,momentum_5,15,Low capacity / Low risk,4,11262,-0.0026922121053501785,0.0
+2024,momentum_5,15,Low capacity / Low risk,5,3921,0.017761694975481357,0.0
+2025,momentum_5,15,Low capacity / Low risk,1,4228,0.06935100412459763,0.0
+2025,momentum_5,15,Low capacity / Low risk,2,11609,-0.010660654239391321,0.0
+2025,momentum_5,15,Low capacity / Low risk,3,15207,0.008616100982765142,0.0
+2025,momentum_5,15,Low capacity / Low risk,4,11846,-0.010060107129908668,0.0
+2025,momentum_5,15,Low capacity / Low risk,5,4359,-0.02523062549041451,0.0
+2026,momentum_5,15,Low capacity / Low risk,1,3401,0.005752255582011822,0.0
+2026,momentum_5,15,Low capacity / Low risk,2,9283,-0.018765673716668357,0.0
+2026,momentum_5,15,Low capacity / Low risk,3,11857,-0.03014284591230413,0.0
+2026,momentum_5,15,Low capacity / Low risk,4,9270,-0.02696628109310441,0.0
+2026,momentum_5,15,Low capacity / Low risk,5,3427,0.06552461424097963,0.0
+All,momentum_5,15,Low capacity / High risk,1,6047,-0.04688729534311087,0.0
+All,momentum_5,15,Low capacity / High risk,2,5040,0.015127298110928474,0.0
+All,momentum_5,15,Low capacity / High risk,3,4042,-0.017679444544451115,0.0
+All,momentum_5,15,Low capacity / High risk,4,5166,0.011627329884873189,0.0
+All,momentum_5,15,Low capacity / High risk,5,6248,-0.008954080356842578,0.0
+2023,momentum_5,15,Low capacity / High risk,1,770,-0.09339962584984593,0.0
+2023,momentum_5,15,Low capacity / High risk,2,712,0.013705130650543613,0.0
+2023,momentum_5,15,Low capacity / High risk,3,452,0.0005644325641742134,0.0
+2023,momentum_5,15,Low capacity / High risk,4,727,0.06127893379565447,0.0
+2023,momentum_5,15,Low capacity / High risk,5,800,0.1328389850268197,0.0
+2024,momentum_5,15,Low capacity / High risk,1,1534,-0.2741728522479232,-0.001615513672880261
+2024,momentum_5,15,Low capacity / High risk,2,1272,-0.04080335712085783,0.0
+2024,momentum_5,15,Low capacity / High risk,3,1136,0.0784466952051164,0.0
+2024,momentum_5,15,Low capacity / High risk,4,1335,0.044598702210597384,0.0
+2024,momentum_5,15,Low capacity / High risk,5,1519,0.13305520521911904,0.0
+2025,momentum_5,15,Low capacity / High risk,1,1923,0.12554937508535208,0.0
+2025,momentum_5,15,Low capacity / High risk,2,1636,0.028705693205133814,0.0
+2025,momentum_5,15,Low capacity / High risk,3,1407,-0.032923819464246315,0.0
+2025,momentum_5,15,Low capacity / High risk,4,1710,0.20360164393077018,0.0
+2025,momentum_5,15,Low capacity / High risk,5,2086,-0.14654570179960055,0.0
+2026,momentum_5,15,Low capacity / High risk,1,1820,-0.01783519559133399,0.0
+2026,momentum_5,15,Low capacity / High risk,2,1420,0.05029780678170751,0.0
+2026,momentum_5,15,Low capacity / High risk,3,1047,-0.10936682916379732,0.0
+2026,momentum_5,15,Low capacity / High risk,4,1394,-0.2813350625946559,-0.0011406651786264252
+2026,momentum_5,15,Low capacity / High risk,5,1843,-0.031813784517028265,0.0
+All,momentum_5,30,All,1,69137,0.15605453595355523,0.0009016393114212101
+All,momentum_5,30,All,2,67402,-0.02510009555856144,0.0
+All,momentum_5,30,All,3,70233,-0.015161215860665956,0.0
+All,momentum_5,30,All,4,67542,0.03827623421215782,0.0
+All,momentum_5,30,All,5,69270,-0.07103315827136089,0.0
+2023,momentum_5,30,All,1,9746,0.1410795538115239,0.0
+2023,momentum_5,30,All,2,8328,-0.013016474338012675,0.0
+2023,momentum_5,30,All,3,7766,0.033286943577621096,0.0
+2023,momentum_5,30,All,4,8211,0.05721824270793172,0.0
+2023,momentum_5,30,All,5,10013,-0.0727730873932614,0.0
+2024,momentum_5,30,All,1,21442,0.1974877921793947,0.04243093357052374
+2024,momentum_5,30,All,2,20577,-0.031726516104406716,0.0
+2024,momentum_5,30,All,3,21297,-0.021641516162510532,0.0
+2024,momentum_5,30,All,4,20790,0.06055588613860701,0.0
+2024,momentum_5,30,All,5,21302,-0.052178154947788234,0.0
+2025,momentum_5,30,All,1,20374,0.2205874445061448,0.0009219361604372499
+2025,momentum_5,30,All,2,20838,0.007570638236653656,0.0
+2025,momentum_5,30,All,3,22481,0.00590431679211774,0.0
+2025,momentum_5,30,All,4,20924,0.07754997558549928,0.0
+2025,momentum_5,30,All,5,20503,-0.10705518396711203,0.0
+2026,momentum_5,30,All,1,17575,0.03899853692717263,0.0
+2026,momentum_5,30,All,2,17659,-0.061629530564935746,0.0
+2026,momentum_5,30,All,3,18689,-0.053248416365593125,0.0
+2026,momentum_5,30,All,4,17617,-0.043490840761190384,0.0
+2026,momentum_5,30,All,5,17452,-0.05072991381004809,-0.0010911022431300472
+All,momentum_5,30,High capacity / Low risk,1,4185,0.06993592194488042,0.0
+All,momentum_5,30,High capacity / Low risk,2,6110,0.04534026619710552,0.0
+All,momentum_5,30,High capacity / Low risk,3,5752,-0.0027404672346227083,0.0
+All,momentum_5,30,High capacity / Low risk,4,6014,-0.036012229069068036,0.0
+All,momentum_5,30,High capacity / Low risk,5,4360,-0.010093855330335858,0.0
+2023,momentum_5,30,High capacity / Low risk,1,524,0.10937539815389356,0.0
+2023,momentum_5,30,High capacity / Low risk,2,772,0.05101674043360095,0.0
+2023,momentum_5,30,High capacity / Low risk,3,622,0.02206739374656706,0.0
+2023,momentum_5,30,High capacity / Low risk,4,697,0.0708073917628774,0.0
+2023,momentum_5,30,High capacity / Low risk,5,558,0.09679369576581191,0.0
+2024,momentum_5,30,High capacity / Low risk,1,1130,0.06062524514038642,0.0
+2024,momentum_5,30,High capacity / Low risk,2,1540,-0.08315778035692492,-0.0012424848942948483
+2024,momentum_5,30,High capacity / Low risk,3,1384,0.006582368885687283,0.0
+2024,momentum_5,30,High capacity / Low risk,4,1579,-0.012058662175749062,0.0
+2024,momentum_5,30,High capacity / Low risk,5,1137,-0.0026751495426898227,0.0010164214575256116
+2025,momentum_5,30,High capacity / Low risk,1,1047,0.3300896787458658,0.0896783017295978
+2025,momentum_5,30,High capacity / Low risk,2,1515,0.19736598753857393,0.000842382947887687
+2025,momentum_5,30,High capacity / Low risk,3,1397,0.09639148118659804,0.0
+2025,momentum_5,30,High capacity / Low risk,4,1538,0.023753237665975563,0.0
+2025,momentum_5,30,High capacity / Low risk,5,1118,-0.1320273413865464,0.0
+2026,momentum_5,30,High capacity / Low risk,1,1484,-0.12044561721622223,0.0
+2026,momentum_5,30,High capacity / Low risk,2,2283,0.029214898588830317,0.0
+2026,momentum_5,30,High capacity / Low risk,3,2349,-0.07375818825005671,0.0
+2026,momentum_5,30,High capacity / Low risk,4,2200,-0.12882824983402885,0.0
+2026,momentum_5,30,High capacity / Low risk,5,1547,0.03401947073213307,0.0
+All,momentum_5,30,High capacity / High risk,1,45614,0.22178681757715066,0.07404825351496394
+All,momentum_5,30,High capacity / High risk,2,20274,-0.023866762803194965,0.0
+All,momentum_5,30,High capacity / High risk,3,15117,-0.02057369011712825,0.0
+All,momentum_5,30,High capacity / High risk,4,20208,0.09512346446869113,0.0
+All,momentum_5,30,High capacity / High risk,5,45401,-0.11143430772060536,-0.007931269733186119
+2023,momentum_5,30,High capacity / High risk,1,6953,0.19239219973153723,0.0036893242227996398
+2023,momentum_5,30,High capacity / High risk,2,3077,-0.023337302167622035,0.0
+2023,momentum_5,30,High capacity / High risk,3,2086,0.1715412832827704,0.0
+2023,momentum_5,30,High capacity / High risk,4,3029,0.009202757369146355,0.0
+2023,momentum_5,30,High capacity / High risk,5,7108,-0.1258488302446236,-0.003532812958378164
+2024,momentum_5,30,High capacity / High risk,1,14621,0.2532542302183094,0.2126064512140681
+2024,momentum_5,30,High capacity / High risk,2,6458,-0.014231091666579683,0.0
+2024,momentum_5,30,High capacity / High risk,3,5138,-0.08273361979879632,0.0
+2024,momentum_5,30,High capacity / High risk,4,6606,0.20394715852792147,0.12558787120377046
+2024,momentum_5,30,High capacity / High risk,5,14723,-0.08831783837083917,-0.002293413601115325
+2025,momentum_5,30,High capacity / High risk,1,13174,0.27760616467891924,0.10464308559420812
+2025,momentum_5,30,High capacity / High risk,2,6071,-0.003069674506176853,0.0
+2025,momentum_5,30,High capacity / High risk,3,4463,-0.022507811175738694,0.0
+2025,momentum_5,30,High capacity / High risk,4,5824,0.14962469546462986,0.0008814424834571873
+2025,momentum_5,30,High capacity / High risk,5,12938,-0.1299746424095637,-0.017843208689374248
+2026,momentum_5,30,High capacity / High risk,1,10866,0.13057861390841055,0.0029345997225417152
+2026,momentum_5,30,High capacity / High risk,2,4668,-0.06459414875587632,0.0
+2026,momentum_5,30,High capacity / High risk,3,3430,-0.04178130922010189,0.0
+2026,momentum_5,30,High capacity / High risk,4,4749,-0.06829002689182707,-0.051618555100374594
+2026,momentum_5,30,High capacity / High risk,5,10632,-0.11124718412487009,-0.09760336451730836
+All,momentum_5,30,Low capacity / Low risk,1,13278,0.06018152356880238,0.0
+All,momentum_5,30,Low capacity / Low risk,2,35959,-0.04199170698118724,0.0
+All,momentum_5,30,Low capacity / Low risk,3,45304,-0.01045012245267099,0.0
+All,momentum_5,30,Low capacity / Low risk,4,36131,0.020267266523934766,0.0
+All,momentum_5,30,Low capacity / Low risk,5,13254,0.026211233759241215,0.0
+2023,momentum_5,30,Low capacity / Low risk,1,1496,0.06276868235952565,0.0
+2023,momentum_5,30,Low capacity / Low risk,2,3765,-0.025032634943334194,0.0
+2023,momentum_5,30,Low capacity / Low risk,3,4606,-0.01923037529363477,0.0
+2023,momentum_5,30,Low capacity / Low risk,4,3753,0.10402127285805882,0.0
+2023,momentum_5,30,Low capacity / Low risk,5,1547,0.03414040189328699,0.0
+2024,momentum_5,30,Low capacity / Low risk,1,4153,0.149468626109741,0.0
+2024,momentum_5,30,Low capacity / Low risk,2,11302,-0.04669837734110315,0.0
+2024,momentum_5,30,Low capacity / Low risk,3,13634,-0.00012169100359716766,0.0
+2024,momentum_5,30,Low capacity / Low risk,4,11262,-0.007597986497501679,0.0
+2024,momentum_5,30,Low capacity / Low risk,5,3921,-0.020747721725216068,0.0
+2025,momentum_5,30,Low capacity / Low risk,1,4228,0.09542606591949009,0.0
+2025,momentum_5,30,Low capacity / Low risk,2,11609,-0.00813443240943008,0.0
+2025,momentum_5,30,Low capacity / Low risk,3,15207,0.006430617832727336,0.0
+2025,momentum_5,30,Low capacity / Low risk,4,11846,0.018333977500506835,0.0
+2025,momentum_5,30,Low capacity / Low risk,5,4359,0.027755837766406558,0.0
+2026,momentum_5,30,Low capacity / Low risk,1,3401,-0.09380073208016788,0.0
+2026,momentum_5,30,Low capacity / Low risk,2,9283,-0.08548036563876303,0.0
+2026,momentum_5,30,Low capacity / Low risk,3,11857,-0.04056578470376703,0.0
+2026,momentum_5,30,Low capacity / Low risk,4,9270,0.022682739612066037,0.0
+2026,momentum_5,30,Low capacity / Low risk,5,3427,0.07439527591971816,0.0
+All,momentum_5,30,Low capacity / High risk,1,6047,-0.072224416600734,0.0
+All,momentum_5,30,Low capacity / High risk,2,5040,0.00510070044814876,0.0
+All,momentum_5,30,Low capacity / High risk,3,4042,-0.06252632239007712,0.0
+All,momentum_5,30,Low capacity / High risk,4,5166,0.026938793239968884,0.0
+All,momentum_5,30,Low capacity / High risk,5,6248,-0.02376037320636469,0.0
+2023,momentum_5,30,Low capacity / High risk,1,770,-0.14034601784856116,0.0
+2023,momentum_5,30,Low capacity / High risk,2,712,0.025664718155522126,0.0
+2023,momentum_5,30,Low capacity / High risk,3,452,-0.05415823763702781,0.0
+2023,momentum_5,30,Low capacity / High risk,4,727,0.005710476471470045,0.0
+2023,momentum_5,30,Low capacity / High risk,5,800,0.07378809667977583,0.0
+2024,momentum_5,30,Low capacity / High risk,1,1534,-0.10807081408983016,0.0016161313669226013
+2024,momentum_5,30,Low capacity / High risk,2,1272,0.07876192249214031,0.0015006420923471485
+2024,momentum_5,30,Low capacity / High risk,3,1136,-0.03662092722718552,0.0
+2024,momentum_5,30,Low capacity / High risk,4,1335,0.007823402297892341,0.0
+2024,momentum_5,30,Low capacity / High risk,5,1519,0.18631425872940893,0.0
+2025,momentum_5,30,Low capacity / High risk,1,1923,0.043794568074538555,0.0008512036091193628
+2025,momentum_5,30,Low capacity / High risk,2,1636,-0.017849186148027885,0.0
+2025,momentum_5,30,Low capacity / High risk,3,1407,0.007160014079528718,0.0
+2025,momentum_5,30,Low capacity / High risk,4,1710,0.2878638270167503,0.022550671403283616
+2025,momentum_5,30,Low capacity / High risk,5,2086,-0.23145059045389507,-0.01215269041003618
+2026,momentum_5,30,Low capacity / High risk,1,1820,-0.13577524122790363,0.0
+2026,momentum_5,30,Low capacity / High risk,2,1420,-0.04475327178865564,0.0
+2026,momentum_5,30,Low capacity / High risk,3,1047,-0.1878936372192639,0.0
+2026,momentum_5,30,Low capacity / High risk,4,1394,-0.26375688434964767,-0.001665001707470983
+2026,momentum_5,30,Low capacity / High risk,5,1843,-0.004172933510761945,-0.009121873707918123
+All,momentum_5,60,All,1,69137,0.08582222365653458,0.0515044173916367
+All,momentum_5,60,All,2,67402,-0.05342749011802253,0.0
+All,momentum_5,60,All,3,70233,-0.03658608565433007,0.0
+All,momentum_5,60,All,4,67542,0.049428520623092005,0.0
+All,momentum_5,60,All,5,69270,-0.06937446748093194,-0.06190450068195044
+2023,momentum_5,60,All,1,9746,0.3013445485445565,0.003828388942447301
+2023,momentum_5,60,All,2,8328,0.0012722227113550833,0.0
+2023,momentum_5,60,All,3,7766,-0.02822626718547638,0.0
+2023,momentum_5,60,All,4,8211,-0.015783584827635214,0.0
+2023,momentum_5,60,All,5,10013,-0.25932647063624364,-0.0038089441238671673
+2024,momentum_5,60,All,1,21442,0.12568040032440933,0.22074832572156644
+2024,momentum_5,60,All,2,20577,-0.05341853789823378,0.0
+2024,momentum_5,60,All,3,21297,-0.03532193131156339,0.0
+2024,momentum_5,60,All,4,20790,0.07858613815979096,0.0
+2024,momentum_5,60,All,5,21302,-0.03896023399752411,-0.13820236540801292
+2025,momentum_5,60,All,1,20374,0.05627559449416512,0.023691023128078786
+2025,momentum_5,60,All,2,20838,-0.07054353401345355,0.0
+2025,momentum_5,60,All,3,22481,-0.034498206286981276,0.0
+2025,momentum_5,60,All,4,20924,0.10868785075593514,0.0
+2025,momentum_5,60,All,5,20503,0.03322355744037341,-0.0009519812558419438
+2026,momentum_5,60,All,1,17575,-0.048068904646004114,0.021181260193321345
+2026,momentum_5,60,All,2,17659,-0.059037054395538704,0.0
+2026,momentum_5,60,All,3,18689,-0.044011986522455075,0.0
+2026,momentum_5,60,All,4,17617,-0.024969645604509733,0.0
+2026,momentum_5,60,All,5,17452,-0.11804865376507936,-0.16797314847983613
+All,momentum_5,60,High capacity / Low risk,1,4185,0.02599105488161184,0.018835279403573872
+All,momentum_5,60,High capacity / Low risk,2,6110,0.03293658449262436,0.0
+All,momentum_5,60,High capacity / Low risk,3,5752,0.01164708758979893,0.0
+All,momentum_5,60,High capacity / Low risk,4,6014,-0.1048102945148647,-0.0008560567477169576
+All,momentum_5,60,High capacity / Low risk,5,4360,-0.0432542078728645,-0.06794987276120745
+2023,momentum_5,60,High capacity / Low risk,1,524,0.03872357336639699,0.0
+2023,momentum_5,60,High capacity / Low risk,2,772,0.2368962290965095,0.0
+2023,momentum_5,60,High capacity / Low risk,3,622,-0.056083334075604355,0.0
+2023,momentum_5,60,High capacity / Low risk,4,697,0.0574573337860872,0.0
+2023,momentum_5,60,High capacity / Low risk,5,558,-0.17396006247921642,-0.016010210693342276
+2024,momentum_5,60,High capacity / Low risk,1,1130,-0.014789965237471545,0.062242120945114596
+2024,momentum_5,60,High capacity / Low risk,2,1540,-0.2726198118430258,-0.10055805561719404
+2024,momentum_5,60,High capacity / Low risk,3,1384,0.04297706153880043,-0.001471943885817097
+2024,momentum_5,60,High capacity / Low risk,4,1579,-0.14663968234034458,-0.001521606931866072
+2024,momentum_5,60,High capacity / Low risk,5,1137,0.039976519695546546,0.0
+2025,momentum_5,60,High capacity / Low risk,1,1047,0.2002283611612316,0.1976526066052892
+2025,momentum_5,60,High capacity / Low risk,2,1515,0.1578221231374615,0.0011444003822563883
+2025,momentum_5,60,High capacity / Low risk,3,1397,0.04463283480424912,0.0
+2025,momentum_5,60,High capacity / Low risk,4,1538,0.049939192989860326,0.0
+2025,momentum_5,60,High capacity / Low risk,5,1118,-0.002305855555953304,-0.0004041957948513397
+2026,momentum_5,60,High capacity / Low risk,1,1484,-0.0703807420363296,0.03105858960027137
+2026,momentum_5,60,High capacity / Low risk,2,2283,0.08720658610268732,0.05646387457076311
+2026,momentum_5,60,High capacity / Low risk,3,2349,-0.00849486665801891,0.0
+2026,momentum_5,60,High capacity / Low risk,4,2200,-0.2343814969383183,-0.05239264307926905
+2026,momentum_5,60,High capacity / Low risk,5,1547,-0.08687394172240925,-0.3090013890553519
+All,momentum_5,60,High capacity / High risk,1,45614,0.14296365466910332,0.23670392464121615
+All,momentum_5,60,High capacity / High risk,2,20274,-0.03218868517499613,0.0
+All,momentum_5,60,High capacity / High risk,3,15117,-0.11995525553883654,0.0
+All,momentum_5,60,High capacity / High risk,4,20208,0.15114589291712882,0.011138807838544661
+All,momentum_5,60,High capacity / High risk,5,45401,-0.10466238423787386,-0.23627209005749653
+2023,momentum_5,60,High capacity / High risk,1,6953,0.39602085212312776,0.35094789567813767
+2023,momentum_5,60,High capacity / High risk,2,3077,0.04487475914672083,0.0
+2023,momentum_5,60,High capacity / High risk,3,2086,0.0290596001707732,0.002373964850412421
+2023,momentum_5,60,High capacity / High risk,4,3029,-0.16229390962967866,0.0
+2023,momentum_5,60,High capacity / High risk,5,7108,-0.3515369992410091,-0.25038337614634265
+2024,momentum_5,60,High capacity / High risk,1,14621,0.14809692366735952,0.2989988521991736
+2024,momentum_5,60,High capacity / High risk,2,6458,-0.047487404041193046,0.0014475830541136091
+2024,momentum_5,60,High capacity / High risk,3,5138,-0.17448057914696175,-0.07768810902723663
+2024,momentum_5,60,High capacity / High risk,4,6606,0.32403499320457346,0.347057265891195
+2024,momentum_5,60,High capacity / High risk,5,14723,-0.051638847592299475,-0.2511194625392941
+2025,momentum_5,60,High capacity / High risk,1,13174,0.09824020515584357,0.10959044823296293
+2025,momentum_5,60,High capacity / High risk,2,6071,-0.022169770474121147,-0.002125398511012499
+2025,momentum_5,60,High capacity / High risk,3,4463,-0.19814197311710463,-0.051962174774127325
+2025,momentum_5,60,High capacity / High risk,4,5824,0.24296968927690046,0.11911061246577079
+2025,momentum_5,60,High capacity / High risk,5,12938,0.05456709738650352,-0.1510897849365357
+2026,momentum_5,60,High capacity / High risk,1,10866,0.02835170031297857,0.20277730998204557
+2026,momentum_5,60,High capacity / High risk,2,4668,-0.07485147928147326,0.0
+2026,momentum_5,60,High capacity / High risk,3,3430,-0.027169994827433555,0.0015911462491794838
+2026,momentum_5,60,High capacity / High risk,4,4749,-0.0020396249990408547,-0.1295336787593912
+2026,momentum_5,60,High capacity / High risk,5,10632,-0.20680608249283072,-0.2936413533665341
+All,momentum_5,60,Low capacity / Low risk,1,13278,-0.00016475164956171047,0.0
+All,momentum_5,60,Low capacity / Low risk,2,35959,-0.0736756840805914,0.0
+All,momentum_5,60,Low capacity / Low risk,3,45304,-0.01601666340907198,0.0
+All,momentum_5,60,Low capacity / Low risk,4,36131,0.028067238922359128,0.0
+All,momentum_5,60,Low capacity / Low risk,5,13254,0.028312829422953944,0.0
+2023,momentum_5,60,Low capacity / Low risk,1,1496,0.165017003344023,0.0
+2023,momentum_5,60,Low capacity / Low risk,2,3765,-0.06357828771637283,0.0
+2023,momentum_5,60,Low capacity / Low risk,3,4606,-0.04056721708048808,0.0
+2023,momentum_5,60,Low capacity / Low risk,4,3753,0.08592213068937996,0.0
+2023,momentum_5,60,Low capacity / Low risk,5,1547,-0.019249163043149,0.0
+2024,momentum_5,60,Low capacity / Low risk,1,4153,0.13605840904320313,0.16845413147239158
+2024,momentum_5,60,Low capacity / Low risk,2,11302,-0.03278963418551691,0.0
+2024,momentum_5,60,Low capacity / Low risk,3,13634,0.002183918268510685,0.0
+2024,momentum_5,60,Low capacity / Low risk,4,11262,-0.0321775042117809,0.0
+2024,momentum_5,60,Low capacity / Low risk,5,3921,-0.10530226777811336,-0.08969718869864803
+2025,momentum_5,60,Low capacity / Low risk,1,4228,-0.03708550165518642,0.0
+2025,momentum_5,60,Low capacity / Low risk,2,11609,-0.11178156447456444,0.0
+2025,momentum_5,60,Low capacity / Low risk,3,15207,-0.004369033928156614,0.0
+2025,momentum_5,60,Low capacity / Low risk,4,11846,0.02389635046927337,0.0
+2025,momentum_5,60,Low capacity / Low risk,5,4359,0.11290790838781534,0.0
+2026,momentum_5,60,Low capacity / Low risk,1,3401,-0.19326847432044483,0.0
+2026,momentum_5,60,Low capacity / Low risk,2,9283,-0.07989562027921054,0.0
+2026,momentum_5,60,Low capacity / Low risk,3,11857,-0.04234645862690955,0.0
+2026,momentum_5,60,Low capacity / Low risk,4,9270,0.08316489080912397,0.0
+2026,momentum_5,60,Low capacity / Low risk,5,3427,0.09505728500002289,-0.0012542326420185172
+All,momentum_5,60,Low capacity / High risk,1,6047,-0.12113816724364795,0.003625391882334604
+All,momentum_5,60,Low capacity / High risk,2,5040,-0.10134724726720981,-0.0009675014786117107
+All,momentum_5,60,Low capacity / High risk,3,4042,-0.021775138400355002,0.0
+All,momentum_5,60,Low capacity / High risk,4,5166,-0.019541512948951217,0.0
+All,momentum_5,60,Low capacity / High risk,5,6248,-0.03474690939339987,-0.01271289415586976
+2023,momentum_5,60,Low capacity / High risk,1,770,-0.10463368511288651,0.0
+2023,momentum_5,60,Low capacity / High risk,2,712,-0.09970855414322857,0.0
+2023,momentum_5,60,Low capacity / High risk,3,452,-0.12851124170550515,0.0
+2023,momentum_5,60,Low capacity / High risk,4,727,0.000678723588664771,0.0
+2023,momentum_5,60,Low capacity / High risk,5,800,0.036171512769424305,0.0
+2024,momentum_5,60,Low capacity / High risk,1,1534,-0.016010379910390792,0.0
+2024,momentum_5,60,Low capacity / High risk,2,1272,0.0033462766938568704,-0.06510756312136329
+2024,momentum_5,60,Low capacity / High risk,3,1136,0.05121200308931879,0.0
+2024,momentum_5,60,Low capacity / High risk,4,1335,0.06355819356584252,0.0
+2024,momentum_5,60,Low capacity / High risk,5,1519,0.20242681805740614,0.0
+2025,momentum_5,60,Low capacity / High risk,1,1923,-0.11399692825008738,0.13928627934539528
+2025,momentum_5,60,Low capacity / High risk,2,1636,-0.17459712781024173,-0.0023359020429204506
+2025,momentum_5,60,Low capacity / High risk,3,1407,0.08885623390537543,0.0008920297458071413
+2025,momentum_5,60,Low capacity / High risk,4,1710,0.28791628276195314,0.23553514305380713
+2025,momentum_5,60,Low capacity / High risk,5,2086,-0.24136709720204003,-0.3366268187423336
+2026,momentum_5,60,Low capacity / High risk,1,1820,-0.22427392526261486,0.0394202545703724
+2026,momentum_5,60,Low capacity / High risk,2,1420,-0.11155859051675288,0.0
+2026,momentum_5,60,Low capacity / High risk,3,1047,-0.20355834267208783,0.0013015068930506558
+2026,momentum_5,60,Low capacity / High risk,4,1394,-0.48682347193441977,-0.3439692374386131
+2026,momentum_5,60,Low capacity / High risk,5,1843,-0.027146213766275778,-0.13322393690686316
+All,momentum_5,300,All,1,69137,0.08299274557325302,0.44585848144030465
+All,momentum_5,300,All,2,67402,0.004152393555883804,0.0
+All,momentum_5,300,All,3,70233,0.002399144206415292,0.0
+All,momentum_5,300,All,4,67542,0.09680155429314892,0.0
+All,momentum_5,300,All,5,69270,-0.04559314723410098,-0.34311149180505185
+2023,momentum_5,300,All,1,9746,0.34177571560419323,0.5106717824118974
+2023,momentum_5,300,All,2,8328,0.06713437530000763,-0.029106699006317592
+2023,momentum_5,300,All,3,7766,0.19289230796073242,0.0
+2023,momentum_5,300,All,4,8211,0.00543933101491569,0.0
+2023,momentum_5,300,All,5,10013,-0.17391814849189924,-0.3968185536559799
+2024,momentum_5,300,All,1,21442,0.08259555464739843,0.5998888549576913
+2024,momentum_5,300,All,2,20577,-0.012344830318352134,0.033480677857448
+2024,momentum_5,300,All,3,21297,0.027444416780722784,0.0
+2024,momentum_5,300,All,4,20790,0.23563302004896755,0.0
+2024,momentum_5,300,All,5,21302,0.044289857899650495,-0.1692041340637363
+2025,momentum_5,300,All,1,20374,-0.04578271058177106,0.21159293858582467
+2025,momentum_5,300,All,2,20838,0.009088254137119119,0.0
+2025,momentum_5,300,All,3,22481,-0.056209423236029815,0.0
+2025,momentum_5,300,All,4,20924,0.1359204104947004,0.001121887958437698
+2025,momentum_5,300,All,5,20503,-0.07273984743918813,-0.2961549639573841
+2026,momentum_5,300,All,1,17575,0.08925669354554858,0.5134077595569204
+2026,momentum_5,300,All,2,17659,-0.012151136151160277,0.0015625001226746863
+2026,momentum_5,300,All,3,18689,-0.03479813093176464,0.0
+2026,momentum_5,300,All,4,17617,-0.07091451001332555,-0.02359187472262808
+2026,momentum_5,300,All,5,17452,-0.04978640551165869,-0.4942366346766388
+All,momentum_5,300,High capacity / Low risk,1,4185,0.10495129302477234,0.4055163744706041
+All,momentum_5,300,High capacity / Low risk,2,6110,0.08802512673311291,0.0
+All,momentum_5,300,High capacity / Low risk,3,5752,0.201539086650114,0.10359238635148688
+All,momentum_5,300,High capacity / Low risk,4,6014,-0.1940518125172984,-0.2041028502845213
+All,momentum_5,300,High capacity / Low risk,5,4360,-0.006901066661454203,-0.42186062291681925
+2023,momentum_5,300,High capacity / Low risk,1,524,0.214072377457147,0.13143789294922212
+2023,momentum_5,300,High capacity / Low risk,2,772,0.10248492697844575,-0.5287153089471652
+2023,momentum_5,300,High capacity / Low risk,3,622,0.24861650670546973,0.006355168929566505
+2023,momentum_5,300,High capacity / Low risk,4,697,0.01448808354555126,-0.20542521136401612
+2023,momentum_5,300,High capacity / Low risk,5,558,0.10350602356369766,-0.2335382160652153
+2024,momentum_5,300,High capacity / Low risk,1,1130,0.12233902721809133,0.45299848154970535
+2024,momentum_5,300,High capacity / Low risk,2,1540,-0.19578644333001144,-0.14313322574520687
+2024,momentum_5,300,High capacity / Low risk,3,1384,0.4006716909774799,0.31640972075796925
+2024,momentum_5,300,High capacity / Low risk,4,1579,-0.31030453295529825,-0.47762341761055194
+2024,momentum_5,300,High capacity / Low risk,5,1137,-0.02106280063214673,-0.6307953380572792
+2025,momentum_5,300,High capacity / Low risk,1,1047,0.01172299940951885,0.44198716792383497
+2025,momentum_5,300,High capacity / Low risk,2,1515,0.15329850472505,0.16448891081466618
+2025,momentum_5,300,High capacity / Low risk,3,1397,0.14911518681448604,0.04317187855128419
+2025,momentum_5,300,High capacity / Low risk,4,1538,0.16396310625407373,0.0009335801346902429
+2025,momentum_5,300,High capacity / Low risk,5,1118,-0.10650665893843121,-0.22067380501776168
+2026,momentum_5,300,High capacity / Low risk,1,1484,0.11895562963808459,0.5098027401872263
+2026,momentum_5,300,High capacity / Low risk,2,2283,0.2312654615776289,0.2450122600691061
+2026,momentum_5,300,High capacity / Low risk,3,2349,0.1029245734133608,0.12797365766511018
+2026,momentum_5,300,High capacity / Low risk,4,2200,-0.4269682702693778,-0.2235533448647335
+2026,momentum_5,300,High capacity / Low risk,5,1547,0.03566763879730662,-0.5752380756389147
+All,momentum_5,300,High capacity / High risk,1,45614,0.11667784865729078,0.598775562984132
+All,momentum_5,300,High capacity / High risk,2,20274,0.07637673998842837,0.0024655074928752532
+All,momentum_5,300,High capacity / High risk,3,15117,-0.019009299367982218,0.02130525286139806
+All,momentum_5,300,High capacity / High risk,4,20208,0.1549699418877364,-0.006127932482008944
+All,momentum_5,300,High capacity / High risk,5,45401,-0.11673330444903779,-0.46605790388112395
+2023,momentum_5,300,High capacity / High risk,1,6953,0.416079719729026,0.7721709590342256
+2023,momentum_5,300,High capacity / High risk,2,3077,0.151450677333797,0.0034537536328559633
+2023,momentum_5,300,High capacity / High risk,3,2086,0.508215618028221,0.48133394704954097
+2023,momentum_5,300,High capacity / High risk,4,3029,-0.018099735616457162,-0.04158471799479666
+2023,momentum_5,300,High capacity / High risk,5,7108,-0.14956379775948545,-0.4599369092034544
+2024,momentum_5,300,High capacity / High risk,1,14621,0.13476612602070384,0.6869393420345188
+2024,momentum_5,300,High capacity / High risk,2,6458,0.07768870380687601,0.16847943051843572
+2024,momentum_5,300,High capacity / High risk,3,5138,-0.0744500157666502,0.024982831673893
+2024,momentum_5,300,High capacity / High risk,4,6606,0.6472712780647712,0.2732276583732098
+2024,momentum_5,300,High capacity / High risk,5,14723,-0.044909940238761,-0.10922387336123858
+2025,momentum_5,300,High capacity / High risk,1,13174,-0.09398110728443668,0.2734544810631441
+2025,momentum_5,300,High capacity / High risk,2,6071,0.07973770443863795,-0.25318154257351927
+2025,momentum_5,300,High capacity / High risk,3,4463,-0.2629115705743209,-0.20944247908779356
+2025,momentum_5,300,High capacity / High risk,4,5824,0.06305955522093577,0.10770546816377136
+2025,momentum_5,300,High capacity / High risk,5,12938,-0.11141220399817249,-0.535727288598448
+2026,momentum_5,300,High capacity / High risk,1,10866,0.156159826633002,0.7553744836821072
+2026,momentum_5,300,High capacity / High risk,2,4668,0.02070416442534836,0.10792229866156469
+2026,momentum_5,300,High capacity / High risk,3,3430,0.06075719030017101,0.0
+2026,momentum_5,300,High capacity / High risk,4,4749,-0.3067332549279809,-0.5703808401823334
+2026,momentum_5,300,High capacity / High risk,5,10632,-0.20071944463437816,-0.7560240133589806
+All,momentum_5,300,Low capacity / Low risk,1,13278,-0.005409377648209164,0.23953624518050343
+All,momentum_5,300,Low capacity / Low risk,2,35959,-0.05300311051738528,0.0
+All,momentum_5,300,Low capacity / Low risk,3,45304,-0.026857349693957044,0.0
+All,momentum_5,300,Low capacity / Low risk,4,36131,0.10385543840194576,0.0
+All,momentum_5,300,Low capacity / Low risk,5,13254,0.09314504569210595,-0.1436578946466907
+2023,momentum_5,300,Low capacity / Low risk,1,1496,0.20408360126546754,0.3025566301692259
+2023,momentum_5,300,Low capacity / Low risk,2,3765,0.0745754776046013,-0.0033990476881178935
+2023,momentum_5,300,Low capacity / Low risk,3,4606,0.042741698921389536,-0.002765462631695235
+2023,momentum_5,300,Low capacity / Low risk,4,3753,-0.006438412460208216,0.0
+2023,momentum_5,300,Low capacity / Low risk,5,1547,-0.2575164746256187,-0.20444800804235574
+2024,momentum_5,300,Low capacity / Low risk,1,4153,0.0746107200791801,0.5510159117201745
+2024,momentum_5,300,Low capacity / Low risk,2,11302,-0.014007165126343028,0.0314736723348545
+2024,momentum_5,300,Low capacity / Low risk,3,13634,0.0065244579283907315,0.0
+2024,momentum_5,300,Low capacity / Low risk,4,11262,0.07583939236331338,-0.03928160373580871
+2024,momentum_5,300,Low capacity / Low risk,5,3921,0.056919459767581136,-0.36210118968225224
+2025,momentum_5,300,Low capacity / Low risk,1,4228,0.02829965124450886,0.12264365703758688
+2025,momentum_5,300,Low capacity / Low risk,2,11609,-0.09175519255122946,0.0
+2025,momentum_5,300,Low capacity / Low risk,3,15207,-0.05066846419966991,0.0
+2025,momentum_5,300,Low capacity / Low risk,4,11846,0.11398362738358954,0.0
+2025,momentum_5,300,Low capacity / Low risk,5,4359,0.13590488176727447,-0.0009587554432562171
+2026,momentum_5,300,Low capacity / Low risk,1,3401,-0.2371784856973476,0.05649022505695025
+2026,momentum_5,300,Low capacity / Low risk,2,9283,-0.10376177029956152,0.0
+2026,momentum_5,300,Low capacity / Low risk,3,11857,-0.06174013326121693,0.0
+2026,momentum_5,300,Low capacity / Low risk,4,9270,0.16960204100131898,0.0015399550958845837
+2026,momentum_5,300,Low capacity / Low risk,5,3427,0.23849776494799238,-0.08320580195241442
+All,momentum_5,300,Low capacity / High risk,1,6047,0.01014880877067442,0.39320984045706164
+All,momentum_5,300,Low capacity / High risk,2,5040,0.021096280951364368,0.0023815038167462506
+All,momentum_5,300,Low capacity / High risk,3,4042,0.13366415518634367,0.07785954275341642
+All,momentum_5,300,Low capacity / High risk,4,5166,0.17145012585373767,0.04374413241113763
+All,momentum_5,300,Low capacity / High risk,5,6248,0.15433304994221747,-0.22437352525384588
+2023,momentum_5,300,Low capacity / High risk,1,770,0.015928704998789924,0.17191757090202797
+2023,momentum_5,300,Low capacity / High risk,2,712,-0.3779653538745035,-0.41735553710273576
+2023,momentum_5,300,Low capacity / High risk,3,452,0.19105343365808936,0.4116047968217844
+2023,momentum_5,300,Low capacity / High risk,4,727,0.18056886970109623,0.04572656656347667
+2023,momentum_5,300,Low capacity / High risk,5,800,-0.422151651597095,-0.4473494623380916
+2024,momentum_5,300,Low capacity / High risk,1,1534,-0.39472157416650805,0.3910734113486348
+2024,momentum_5,300,Low capacity / High risk,2,1272,-0.2208428885849204,0.12885601941029248
+2024,momentum_5,300,Low capacity / High risk,3,1136,0.28834642703731944,-0.027703906716152853
+2024,momentum_5,300,Low capacity / High risk,4,1335,0.2176266831916627,0.2981568934937047
+2024,momentum_5,300,Low capacity / High risk,5,1519,0.936204146867144,0.5984263361979045
+2025,momentum_5,300,Low capacity / High risk,1,1923,0.083640783166507,0.1745478976219838
+2025,momentum_5,300,Low capacity / High risk,2,1636,0.33036349446855967,0.5169200331372101
+2025,momentum_5,300,Low capacity / High risk,3,1407,0.35613745471575237,0.18659476549071075
+2025,momentum_5,300,Low capacity / High risk,4,1710,0.5222421928464619,0.4431286504074844
+2025,momentum_5,300,Low capacity / High risk,5,2086,-0.25001499890287365,-0.29788983833304755
+2026,momentum_5,300,Low capacity / High risk,1,1820,0.27130022666452236,0.6864343792667758
+2026,momentum_5,300,Low capacity / High risk,2,1420,0.08160145442463232,-0.0034710433029909856
+2026,momentum_5,300,Low capacity / High risk,3,1047,-0.35791077043907726,0.001224589685725609
+2026,momentum_5,300,Low capacity / High risk,4,1394,-0.30783930411808297,-0.30857298323699656
+2026,momentum_5,300,Low capacity / High risk,5,1843,0.21781411065483128,-0.498256041676025

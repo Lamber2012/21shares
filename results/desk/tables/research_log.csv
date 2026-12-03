@@ -1,0 +1,8 @@
+hypothesis,scope,status,evidence
+H1,Capacity beyond seasonal baseline,evaluated,forecast_inference.csv
+H2,Waiting risk and incremental activity,evaluated,forecast_scores.csv
+H3,Predicted capacity-risk states,descriptive evaluation,state_summary.csv
+H4a,Persistent flow,evaluated,flow_inference.csv
+H4b,Price-flow divergence,evaluated,flow_inference.csv
+H4c,Five-minute momentum,evaluated,flow_inference.csv
+Optional data,"Fresh holdout, aggTrades, L2, derivatives",not run,

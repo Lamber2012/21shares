@@ -1,0 +1,13 @@
+hypothesis,scope,status,evidence
+H1,Capacity beyond seasonal baseline,evaluated,forecast_inference.csv
+H2,Waiting risk and incremental activity,evaluated,forecast_scores.csv
+H3,Predicted capacity-risk states,descriptive evaluation,state_summary.csv
+H4a,Persistent flow,evaluated,flow_inference.csv
+H4b,Price-flow divergence,evaluated,flow_inference.csv
+H4c,Five-minute momentum,evaluated,flow_inference.csv
+C1,Persistence and turnover EWMA controls,evaluated,forecast_inference.csv
+C2,Risk quantile and tail calibration,descriptive intervals,risk_quantile_calibration.csv
+C3,Matched long/cash control,evaluated,flow_matched_inference.csv
+C4,Incremental flow over reversal,evaluated,flow_control_inference.csv
+C5,Equality of state factor slopes,evaluated,flow_interaction_inference.csv
+Fresh holdout,Separate frozen-model evaluation,separate command,desk_holdout.py

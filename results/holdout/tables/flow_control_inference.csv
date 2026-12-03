@@ -1,0 +1,21 @@
+stage,test_id,block_setting,block_size,estimate,null,unit,positive_means,pairs,usable_units,calendar_units,ci95_low,ci95_high,p_value,bootstrap_draws,status,p_holm,family_tests,reject_null_5pct,supported_at_both_block_lengths,positive_effect_at_both_block_lengths
+All,reversal_flow_vs_reversal_5s,7_days,7,0.0021910467685637,0.0,squared basis points,lower MSE after adding flow,7776,27,27,,,,0,insufficient_blocks,,5,False,False,False
+All,reversal_flow_vs_reversal_15s,7_days,7,0.003024366031186568,0.0,squared basis points,lower MSE after adding flow,7776,27,27,,,,0,insufficient_blocks,,5,False,False,False
+All,reversal_flow_vs_reversal_30s,7_days,7,-0.0011140704363993893,0.0,squared basis points,lower MSE after adding flow,7776,27,27,,,,0,insufficient_blocks,,5,False,False,False
+All,reversal_flow_vs_reversal_60s,7_days,7,-0.012430936007589639,0.0,squared basis points,lower MSE after adding flow,7776,27,27,,,,0,insufficient_blocks,,5,False,False,False
+All,reversal_flow_vs_reversal_300s,7_days,7,-0.06909690636314023,0.0,squared basis points,lower MSE after adding flow,7776,27,27,,,,0,insufficient_blocks,,5,False,False,False
+All,reversal_flow_vs_reversal_5s,28_days,28,0.0021910467685637,0.0,squared basis points,lower MSE after adding flow,7776,27,27,,,,0,insufficient_blocks,,5,False,False,False
+All,reversal_flow_vs_reversal_15s,28_days,28,0.003024366031186568,0.0,squared basis points,lower MSE after adding flow,7776,27,27,,,,0,insufficient_blocks,,5,False,False,False
+All,reversal_flow_vs_reversal_30s,28_days,28,-0.0011140704363993893,0.0,squared basis points,lower MSE after adding flow,7776,27,27,,,,0,insufficient_blocks,,5,False,False,False
+All,reversal_flow_vs_reversal_60s,28_days,28,-0.012430936007589639,0.0,squared basis points,lower MSE after adding flow,7776,27,27,,,,0,insufficient_blocks,,5,False,False,False
+All,reversal_flow_vs_reversal_300s,28_days,28,-0.06909690636314023,0.0,squared basis points,lower MSE after adding flow,7776,27,27,,,,0,insufficient_blocks,,5,False,False,False
+2026,reversal_flow_vs_reversal_5s,7_days,7,0.0021910467685637,0.0,squared basis points,lower MSE after adding flow,7776,27,27,,,,0,insufficient_blocks,,5,False,False,False
+2026,reversal_flow_vs_reversal_15s,7_days,7,0.003024366031186568,0.0,squared basis points,lower MSE after adding flow,7776,27,27,,,,0,insufficient_blocks,,5,False,False,False
+2026,reversal_flow_vs_reversal_30s,7_days,7,-0.0011140704363993893,0.0,squared basis points,lower MSE after adding flow,7776,27,27,,,,0,insufficient_blocks,,5,False,False,False
+2026,reversal_flow_vs_reversal_60s,7_days,7,-0.012430936007589639,0.0,squared basis points,lower MSE after adding flow,7776,27,27,,,,0,insufficient_blocks,,5,False,False,False
+2026,reversal_flow_vs_reversal_300s,7_days,7,-0.06909690636314023,0.0,squared basis points,lower MSE after adding flow,7776,27,27,,,,0,insufficient_blocks,,5,False,False,False
+2026,reversal_flow_vs_reversal_5s,28_days,28,0.0021910467685637,0.0,squared basis points,lower MSE after adding flow,7776,27,27,,,,0,insufficient_blocks,,5,False,False,False
+2026,reversal_flow_vs_reversal_15s,28_days,28,0.003024366031186568,0.0,squared basis points,lower MSE after adding flow,7776,27,27,,,,0,insufficient_blocks,,5,False,False,False
+2026,reversal_flow_vs_reversal_30s,28_days,28,-0.0011140704363993893,0.0,squared basis points,lower MSE after adding flow,7776,27,27,,,,0,insufficient_blocks,,5,False,False,False
+2026,reversal_flow_vs_reversal_60s,28_days,28,-0.012430936007589639,0.0,squared basis points,lower MSE after adding flow,7776,27,27,,,,0,insufficient_blocks,,5,False,False,False
+2026,reversal_flow_vs_reversal_300s,28_days,28,-0.06909690636314023,0.0,squared basis points,lower MSE after adding flow,7776,27,27,,,,0,insufficient_blocks,,5,False,False,False

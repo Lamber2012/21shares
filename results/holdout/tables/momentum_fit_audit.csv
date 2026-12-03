@@ -1,0 +1,4 @@
+fold,lookback_days,calibration_start,calibration_end,calibration_last_decision_at,calibration_decisions,long_fraction,evaluation_decisions,parameter_source,status
+frozen_holdout,1,2026-10-09T00:00:00+00:00,2026-11-06T00:00:00+00:00,2026-11-05T00:00:00+00:00,28,0.5,26,frozen_bundle,ok
+frozen_holdout,7,2026-10-09T00:00:00+00:00,2026-11-06T00:00:00+00:00,2026-11-05T00:00:00+00:00,28,0.10714285714285714,26,frozen_bundle,ok
+frozen_holdout,28,2026-10-09T00:00:00+00:00,2026-11-06T00:00:00+00:00,2026-11-05T00:00:00+00:00,28,0.39285714285714285,26,frozen_bundle,ok

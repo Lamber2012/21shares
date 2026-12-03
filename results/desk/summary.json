@@ -1,0 +1,182 @@
+{
+  "status": "COMPLETE",
+  "generated_at": "2026-12-03T08:35:47.482019Z",
+  "quality": {
+    "generated_at": "2026-12-03T08:30:45.469374Z",
+    "software_version": "1.5.0",
+    "schema_version": "1",
+    "request": {
+      "market": "binance_spot",
+      "symbol": "BTCUSDT",
+      "interval": "1s",
+      "start": "2023-01-01T00:00:00Z",
+      "end_exclusive": "2026-11-06T00:00:00Z",
+      "base_url": "https://data-api.binance.vision"
+    },
+    "quality_status": "WARNING",
+    "ready_for_analysis": true,
+    "expected_partitions": 1405,
+    "trusted_partitions": 1405,
+    "expected_seconds": 121392000,
+    "observed_rows": 121387182,
+    "observed_unique_seconds": 121387182,
+    "missing_seconds": 4818,
+    "known_missing_seconds": 4818,
+    "unexpected_missing_seconds": 0,
+    "coverage_fraction": 0.9999603103993674,
+    "zero_volume_seconds": 8833704,
+    "violations": {
+      "duplicate_seconds": 0,
+      "out_of_window_rows": 0,
+      "off_grid_rows": 0,
+      "out_of_order_rows": 0,
+      "null_rows": 0,
+      "non_finite_rows": 0,
+      "non_positive_price_rows": 0,
+      "negative_volume_rows": 0,
+      "negative_trade_count_rows": 0,
+      "ohlc_violation_rows": 0,
+      "close_time_violation_rows": 0,
+      "taker_volume_violation_rows": 0,
+      "trade_volume_inconsistency_rows": 0
+    },
+    "artifact_issues": [],
+    "warnings": [
+      {
+        "partition_date": "2023-03-24",
+        "start_utc": "2023-03-24T12:39:42Z",
+        "end_exclusive_utc": "2023-03-24T14:00:00Z",
+        "missing_seconds": 4818,
+        "status": "WARNING",
+        "reason": "Documented Binance spot trading halt on 2023-03-24; original records remain missing."
+      }
+    ]
+  },
+  "provenance": {
+    "source": "Audited Binance Spot BTCUSDT one-second Parquet partitions",
+    "start": "2023-01-01T00:00:00Z",
+    "end_exclusive": "2026-11-06T00:00:00Z",
+    "source_partitions": 1405,
+    "observed_seconds": 121387182,
+    "minute_rows": 2023120,
+    "decision_rows": 404623,
+    "receipt_sha256": "1129ac4d88cf047d242cc32c1afe8e3a5f85406b8b5cdd92aca69ec489fc0af6",
+    "decision_step_minutes": 5,
+    "cache_reused": true,
+    "raw_data_changed": false,
+    "execution_price": "Delayed second open, used only as a hypothetical price proxy"
+  },
+  "run": {
+    "recorded_at": "2026-12-03T08:27:31.651690Z",
+    "design_version": "1.0",
+    "git_commit": "f9a9a61f7b0ff9efc7cb37e468e3360fcff72336",
+    "working_tree_dirty": true,
+    "code_sha256": {
+      "desk.py": "081fd7309a9938dbf5de35edb09b6ad5f028c4725aec253dea9c31e70bd02607",
+      "desk_data.py": "95c1910b67703626fe825011568bb22839ebc6e6059175da0db6cd16f7682275",
+      "desk_flow.py": "9a529e890aee4b292b30f8ea9cc399613c4be04000bc3d8779ac1210db886a42",
+      "desk_charts.py": "09b07f2fe770c52e15256401a4de9babef7d1c9f2ed9ec94ab81b564812d7efd",
+      "analysis.py": "b856a726f96d3d4ffb642ad12eeedd6c1817d2c1c22b2d450fdc6e0205732ea5",
+      "quality.py": "dc368557ed50da4f1723b0f637dff262a3e8a856d490e0bae6bdcafaa9a21657",
+      "download.py": "3539c703912dc66a48c96eb4a49881126fbd5e267f2d3aecc3f35b7694920cc1",
+      "run.py": "c29d93afa7d2fb93e39b218393d732018d3de67a9199bd428505dd722100d06d"
+    },
+    "packages": {
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "pyarrow": "14.0.2",
+      "matplotlib": "3.9.2",
+      "requests": "2.32.3"
+    },
+    "settings": {
+      "design_version": "1.0",
+      "historical_end_exclusive": "2026-11-06T00:00:00Z",
+      "decision_step_minutes": 5,
+      "horizons_minutes": [
+        5,
+        15,
+        30,
+        60
+      ],
+      "primary_horizon_minutes": 15,
+      "order_notionals_usdt": [
+        100000,
+        500000,
+        1000000,
+        5000000,
+        10000000
+      ],
+      "participation_rates": [
+        0.01,
+        0.03,
+        0.05,
+        0.1
+      ],
+      "primary_order_notional_usdt": 1000000,
+      "primary_participation_rate": 0.05,
+      "fit_days": 180,
+      "calibration_days": 28,
+      "min_fit_rows": 200,
+      "min_calibration_rows": 100,
+      "seasonal_shrinkage": 30,
+      "capacity_models": [
+        "unconditional",
+        "seasonal",
+        "seasonal_recent",
+        "seasonal_activity"
+      ],
+      "risk_models": [
+        "unconditional",
+        "seasonal",
+        "recent",
+        "ewma",
+        "har",
+        "har_activity"
+      ],
+      "capacity_state_model": "seasonal_recent",
+      "risk_state_model": "har_activity",
+      "state_threshold_quantiles": [
+        0.4,
+        0.5,
+        0.6
+      ],
+      "flow_horizons_seconds": [
+        5,
+        15,
+        30,
+        60,
+        300
+      ],
+      "delays_seconds": [
+        1,
+        5,
+        15,
+        30,
+        60
+      ],
+      "round_trip_costs_bps": [
+        0,
+        1,
+        2,
+        5,
+        10
+      ],
+      "economic_horizon_seconds": 60,
+      "bootstrap_draws": 1999,
+      "block_days": [
+        7,
+        28
+      ],
+      "seed": 42
+    }
+  },
+  "monthly_folds": 40,
+  "evaluation_start": "2023-08-01T00:00:00+00:00",
+  "evaluation_end_exclusive": "2026-11-06T00:00:00+00:00",
+  "decision_samples_primary_horizon": 343504,
+  "figure_count": 6,
+  "table_count": 23,
+  "fresh_holdout_evaluated": false,
+  "raw_data_changed": false,
+  "validation_scope": "Retrospective walk-forward evaluation on previously inspected data"
+}

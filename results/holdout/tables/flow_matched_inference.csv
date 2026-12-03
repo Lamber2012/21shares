@@ -1,0 +1,21 @@
+stage,test_id,block_setting,block_size,estimate,null,unit,positive_means,pairs,usable_units,calendar_units,ci95_low,ci95_high,p_value,bootstrap_draws,status,p_holm,family_tests,reject_null_5pct,supported_at_both_block_lengths,positive_effect_at_both_block_lengths
+All,matched_long_delay_1s,7_days,7,-0.7385651833406311,0.0,basis points per matched pair,signal return exceeds matched non-signal return,675,27,27,,,,0,insufficient_blocks,,5,False,False,False
+All,matched_long_delay_5s,7_days,7,-0.7679400366521574,0.0,basis points per matched pair,signal return exceeds matched non-signal return,675,27,27,,,,0,insufficient_blocks,,5,False,False,False
+All,matched_long_delay_15s,7_days,7,-1.2429962636647767,0.0,basis points per matched pair,signal return exceeds matched non-signal return,675,27,27,,,,0,insufficient_blocks,,5,False,False,False
+All,matched_long_delay_30s,7_days,7,-1.5188725947783337,0.0,basis points per matched pair,signal return exceeds matched non-signal return,675,27,27,,,,0,insufficient_blocks,,5,False,False,False
+All,matched_long_delay_60s,7_days,7,-1.0256932742518836,0.0,basis points per matched pair,signal return exceeds matched non-signal return,675,27,27,,,,0,insufficient_blocks,,5,False,False,False
+All,matched_long_delay_1s,28_days,28,-0.7385651833406311,0.0,basis points per matched pair,signal return exceeds matched non-signal return,675,27,27,,,,0,insufficient_blocks,,5,False,False,False
+All,matched_long_delay_5s,28_days,28,-0.7679400366521574,0.0,basis points per matched pair,signal return exceeds matched non-signal return,675,27,27,,,,0,insufficient_blocks,,5,False,False,False
+All,matched_long_delay_15s,28_days,28,-1.2429962636647767,0.0,basis points per matched pair,signal return exceeds matched non-signal return,675,27,27,,,,0,insufficient_blocks,,5,False,False,False
+All,matched_long_delay_30s,28_days,28,-1.5188725947783337,0.0,basis points per matched pair,signal return exceeds matched non-signal return,675,27,27,,,,0,insufficient_blocks,,5,False,False,False
+All,matched_long_delay_60s,28_days,28,-1.0256932742518836,0.0,basis points per matched pair,signal return exceeds matched non-signal return,675,27,27,,,,0,insufficient_blocks,,5,False,False,False
+2026,matched_long_delay_1s,7_days,7,-0.7385651833406311,0.0,basis points per matched pair,signal return exceeds matched non-signal return,675,27,27,,,,0,insufficient_blocks,,5,False,False,False
+2026,matched_long_delay_5s,7_days,7,-0.7679400366521574,0.0,basis points per matched pair,signal return exceeds matched non-signal return,675,27,27,,,,0,insufficient_blocks,,5,False,False,False
+2026,matched_long_delay_15s,7_days,7,-1.2429962636647767,0.0,basis points per matched pair,signal return exceeds matched non-signal return,675,27,27,,,,0,insufficient_blocks,,5,False,False,False
+2026,matched_long_delay_30s,7_days,7,-1.5188725947783337,0.0,basis points per matched pair,signal return exceeds matched non-signal return,675,27,27,,,,0,insufficient_blocks,,5,False,False,False
+2026,matched_long_delay_60s,7_days,7,-1.0256932742518836,0.0,basis points per matched pair,signal return exceeds matched non-signal return,675,27,27,,,,0,insufficient_blocks,,5,False,False,False
+2026,matched_long_delay_1s,28_days,28,-0.7385651833406311,0.0,basis points per matched pair,signal return exceeds matched non-signal return,675,27,27,,,,0,insufficient_blocks,,5,False,False,False
+2026,matched_long_delay_5s,28_days,28,-0.7679400366521574,0.0,basis points per matched pair,signal return exceeds matched non-signal return,675,27,27,,,,0,insufficient_blocks,,5,False,False,False
+2026,matched_long_delay_15s,28_days,28,-1.2429962636647767,0.0,basis points per matched pair,signal return exceeds matched non-signal return,675,27,27,,,,0,insufficient_blocks,,5,False,False,False
+2026,matched_long_delay_30s,28_days,28,-1.5188725947783337,0.0,basis points per matched pair,signal return exceeds matched non-signal return,675,27,27,,,,0,insufficient_blocks,,5,False,False,False
+2026,matched_long_delay_60s,28_days,28,-1.0256932742518836,0.0,basis points per matched pair,signal return exceeds matched non-signal return,675,27,27,,,,0,insufficient_blocks,,5,False,False,False

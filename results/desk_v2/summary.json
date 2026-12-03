@@ -1,0 +1,217 @@
+{
+  "status": "COMPLETE",
+  "generated_at": "2026-12-03T10:45:44.184026Z",
+  "quality": {
+    "generated_at": "2026-12-03T10:24:53.025784Z",
+    "software_version": "1.5.0",
+    "schema_version": "1",
+    "request": {
+      "market": "binance_spot",
+      "symbol": "BTCUSDT",
+      "interval": "1s",
+      "start": "2023-01-01T00:00:00Z",
+      "end_exclusive": "2026-11-06T00:00:00Z",
+      "base_url": "https://data-api.binance.vision"
+    },
+    "quality_status": "WARNING",
+    "ready_for_analysis": true,
+    "expected_partitions": 1405,
+    "trusted_partitions": 1405,
+    "expected_seconds": 121392000,
+    "observed_rows": 121387182,
+    "observed_unique_seconds": 121387182,
+    "missing_seconds": 4818,
+    "known_missing_seconds": 4818,
+    "unexpected_missing_seconds": 0,
+    "coverage_fraction": 0.9999603103993674,
+    "zero_volume_seconds": 8833704,
+    "violations": {
+      "duplicate_seconds": 0,
+      "out_of_window_rows": 0,
+      "off_grid_rows": 0,
+      "out_of_order_rows": 0,
+      "null_rows": 0,
+      "non_finite_rows": 0,
+      "non_positive_price_rows": 0,
+      "negative_volume_rows": 0,
+      "negative_trade_count_rows": 0,
+      "ohlc_violation_rows": 0,
+      "close_time_violation_rows": 0,
+      "taker_volume_violation_rows": 0,
+      "trade_volume_inconsistency_rows": 0
+    },
+    "artifact_issues": [],
+    "warnings": [
+      {
+        "partition_date": "2023-03-24",
+        "start_utc": "2023-03-24T12:39:42Z",
+        "end_exclusive_utc": "2023-03-24T14:00:00Z",
+        "missing_seconds": 4818,
+        "status": "WARNING",
+        "reason": "Documented Binance spot trading halt on 2023-03-24; original records remain missing."
+      }
+    ]
+  },
+  "provenance": {
+    "source": "Audited Binance Spot BTCUSDT one-second Parquet partitions",
+    "start": "2023-01-01T00:00:00Z",
+    "end_exclusive": "2026-11-06T00:00:00Z",
+    "source_partitions": 1405,
+    "observed_seconds": 121387182,
+    "minute_rows": 2023120,
+    "decision_rows": 404623,
+    "receipt_sha256": "1129ac4d88cf047d242cc32c1afe8e3a5f85406b8b5cdd92aca69ec489fc0af6",
+    "decision_step_minutes": 5,
+    "cache_reused": false,
+    "boundary_context_rows": 0,
+    "boundary_context_last_second": null,
+    "raw_data_changed": false,
+    "execution_price": "Delayed second open, used only as a hypothetical price proxy"
+  },
+  "run": {
+    "recorded_at": "2026-12-03T10:16:44.102579Z",
+    "design_version": "2.0",
+    "git_commit": "f9a9a61f7b0ff9efc7cb37e468e3360fcff72336",
+    "working_tree_dirty": true,
+    "code_sha256": {
+      "desk.py": "8387d9b7c8a7bc113c4e4c1a511295d418fa7578883b23d2d2e69417cb6b001a",
+      "desk_data.py": "b99f91fed7c569d6f1da1981fb9b6be75b9d11d51402c1d931a74ac83f6ed6cb",
+      "desk_flow.py": "4446530398ccf9d7c513e7b397fe770c08613f737208eda82ac0dc744d37bfe8",
+      "desk_charts.py": "52f968d154c45064eaec614be5204e6fb80acb80f9ffe1ae87c5b40d9c30e965",
+      "desk_holdout.py": "b2c33493a3a841ef93584de3ac9d10969fcd1bfbaa3a731104cfa5225593f65e",
+      "desk_momentum.py": "e69dd9b9021ada1c2469db012a1ab538e232e81e77714c29c643e2149af80716",
+      "analysis.py": "b856a726f96d3d4ffb642ad12eeedd6c1817d2c1c22b2d450fdc6e0205732ea5",
+      "quality.py": "dc368557ed50da4f1723b0f637dff262a3e8a856d490e0bae6bdcafaa9a21657",
+      "download.py": "3539c703912dc66a48c96eb4a49881126fbd5e267f2d3aecc3f35b7694920cc1",
+      "run.py": "c29d93afa7d2fb93e39b218393d732018d3de67a9199bd428505dd722100d06d"
+    },
+    "packages": {
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "pyarrow": "14.0.2",
+      "matplotlib": "3.9.2",
+      "requests": "2.32.3"
+    },
+    "settings": {
+      "design_version": "2.0",
+      "historical_end_exclusive": "2026-11-06T00:00:00Z",
+      "decision_step_minutes": 5,
+      "horizons_minutes": [
+        5,
+        15,
+        30,
+        60
+      ],
+      "primary_horizon_minutes": 15,
+      "order_notionals_usdt": [
+        100000,
+        500000,
+        1000000,
+        5000000,
+        10000000
+      ],
+      "participation_rates": [
+        0.01,
+        0.03,
+        0.05,
+        0.1
+      ],
+      "primary_order_notional_usdt": 1000000,
+      "primary_participation_rate": 0.05,
+      "fit_days": 180,
+      "calibration_days": 28,
+      "min_fit_rows": 200,
+      "min_calibration_rows": 100,
+      "seasonal_shrinkage": 30,
+      "capacity_models": [
+        "unconditional",
+        "seasonal",
+        "persistence",
+        "turnover_ewma",
+        "seasonal_recent",
+        "seasonal_activity"
+      ],
+      "risk_models": [
+        "unconditional",
+        "seasonal",
+        "recent",
+        "ewma",
+        "har",
+        "har_activity"
+      ],
+      "capacity_state_model": "seasonal_recent",
+      "risk_state_model": "har_activity",
+      "state_threshold_quantiles": [
+        0.4,
+        0.5,
+        0.6
+      ],
+      "flow_horizons_seconds": [
+        5,
+        15,
+        30,
+        60,
+        300
+      ],
+      "delays_seconds": [
+        1,
+        5,
+        15,
+        30,
+        60
+      ],
+      "round_trip_costs_bps": [
+        0,
+        1,
+        2,
+        5,
+        10
+      ],
+      "economic_horizon_seconds": 60,
+      "bootstrap_draws": 1999,
+      "block_days": [
+        7,
+        28
+      ],
+      "seed": 42,
+      "forecast_family_size": 72,
+      "flow_interaction_family_size": 15,
+      "flow_control_family_size": 5,
+      "flow_matched_family_size": 5,
+      "momentum_lookbacks_days": [
+        1,
+        7,
+        28
+      ],
+      "momentum_primary_cost_bps": 2,
+      "momentum_execution_minute": 1,
+      "momentum_family_size": 9,
+      "matching_max_days": 7,
+      "decision_min_completion_probability": 0.8,
+      "decision_max_adverse_bps": 30,
+      "decision_case_times": [
+        "2026-10-05T08:00:00Z",
+        "2026-10-05T14:00:00Z",
+        "2026-10-10T08:00:00Z",
+        "2026-10-10T14:00:00Z"
+      ],
+      "holdout_start": "2026-11-06T00:00:00Z",
+      "holdout_end_exclusive": "2026-12-03T00:00:00Z",
+      "holdout_case_times": [
+        "2026-11-06T14:00:00Z",
+        "2026-11-07T14:00:00Z",
+        "2026-11-08T14:00:00Z",
+        "2026-11-09T14:00:00Z"
+      ]
+    }
+  },
+  "monthly_folds": 40,
+  "evaluation_start": "2023-08-01T00:00:00+00:00",
+  "evaluation_end_exclusive": "2026-11-06T00:00:00+00:00",
+  "decision_samples_primary_horizon": 343504,
+  "figure_count": 12,
+  "table_count": 44,
+  "fresh_holdout_evaluated": false,
+  "raw_data_changed": false,
+  "validation_scope": "Retrospective walk-forward evaluation on previously inspected data"
+}
